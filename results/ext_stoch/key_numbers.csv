@@ -1,0 +1,52 @@
+metric,mean,median,min,max,share_positive,description
+VSS_pct (SAA50 - mean-param DP),0.006092196067909211,0.0,-1.682501556477423,0.7979598313225934,0.17261904761904762,"value of the stochastic solution, % of E[oracle]"
+VSS_nominal_pct (SAA50 - nominal DP),0.7075682553632326,0.4903332910726591,-0.5691424428048178,3.793397352770564,0.8630952380952381,"gain of SAA over the nominal plan, % of E[oracle]"
+EVPI_pct (oracle - SAA50),1.1808429090416148,1.0913069093880359,0.11897822916840672,3.9632694314890093,1.0,"expected value of perfect information, % of E[oracle]"
+EVPI_abs (oracle - SAA50),0.09964314281968416,0.08921783071293099,0.007928212403556678,0.36367841766420916,1.0,"absolute, objective units (impressions + lam*views)"
+VSS_abs (SAA50 - mean-param DP),0.00038968273410173407,0.0,-0.1505095348055363,0.06938816677614135,0.17261904761904762,"absolute, objective units"
+SAA50_minus_even_pct,3.294848093507869,3.2221119314241857,0.05498230949758667,6.791205530054816,1.0,"SAA vs even spacing, % of E[oracle]"
+PoR_expected_loss_pct (Max-min S=50),0.9812381444964192,0.78602232216479,-0.11749233751818242,3.65795167709935,0.9226190476190477,"expected-value loss vs SAA50, % of E[oracle]"
+p95_regret_change (Max-min S=50),0.48728399009058976,0.383358162769623,-6.191648188778622,5.21716606467394,0.6785714285714286,"per-video p95 regret, robust minus SAA50 (pct points)"
+max_regret_change (Max-min S=50),0.15847759462951655,0.19960840414156067,-10.534736352401321,6.4624133107260775,0.5476190476190477,"per-video max regret, robust minus SAA50 (pct points)"
+PoR_expected_loss_pct (Min-max regret S=50),0.5452798214049659,0.40481947229925663,-0.5954422797229905,2.4004573595585006,0.9166666666666666,"expected-value loss vs SAA50, % of E[oracle]"
+p95_regret_change (Min-max regret S=50),-0.2884876882152467,-0.058984837832183334,-6.308861154435098,1.4800626771006558,0.38095238095238093,"per-video p95 regret, robust minus SAA50 (pct points)"
+max_regret_change (Min-max regret S=50),-0.9929289267828658,-0.5694668214652814,-9.609920886843105,2.3983648425550115,0.17857142857142858,"per-video max regret, robust minus SAA50 (pct points)"
+PoR_expected_loss_pct (Min-max regret S=10),0.48278999464443184,0.32865411939536404,-0.9048491355168998,3.145304531360674,0.8630952380952381,"expected-value loss vs SAA50, % of E[oracle]"
+p95_regret_change (Min-max regret S=10),0.1740463132701879,0.03238403177046556,-6.755679760142298,8.28962938866521,0.5178571428571429,"per-video p95 regret, robust minus SAA50 (pct points)"
+max_regret_change (Min-max regret S=10),-0.03758185222794171,0.0,-11.65682521820749,12.595267116829724,0.44642857142857145,"per-video max regret, robust minus SAA50 (pct points)"
+PoR_expected_loss_pct (Viewer-type min-max regret),0.11972884902438904,0.05209655238608375,-1.2554846207487043,1.280809200686447,0.6904761904761905,"expected-value loss vs SAA50, % of E[oracle]"
+p95_regret_change (Viewer-type min-max regret),-0.16484732443959133,0.0,-6.638537346579458,3.490772585231945,0.3392857142857143,"per-video p95 regret, robust minus SAA50 (pct points)"
+max_regret_change (Viewer-type min-max regret),-0.3732539067435018,0.0,-10.516851952729034,7.452065902501447,0.30952380952380953,"per-video max regret, robust minus SAA50 (pct points)"
+identical_plan (SAA S=50 == Nominal DP),0.1130952380952381,0.0,0.0,1.0,0.1130952380952381,share of videos with the identical plan
+identical_plan (SAA S=50 == Mean-parameter DP),0.6190476190476191,1.0,0.0,1.0,0.6190476190476191,share of videos with the identical plan
+identical_plan (Min-max regret S=50 == SAA S=50),0.05952380952380952,0.0,0.0,1.0,0.05952380952380952,share of videos with the identical plan
+"bnb_time_s (exp, T=100)",0.10378112670279215,0.06514808300562436,0.004139791999477893,1.1275637919898145,1.0,"B&B solve time incl. per-scenario DPs, all S"
+"bnb_nodes (exp, T=100)",39.345408163265304,9.0,0.0,6741.0,0.8562074829931973,B&B nodes
+"bnb_proved_optimal (exp, T=100)",1.0,1.0,1.0,1.0,1.0,share of solves proved optimal
+"bnb_time_s (maxmin, T=100)",0.047150979684548,0.005453937497804873,0.0012412500072969124,1.8787609999999404,1.0,"B&B solve time incl. per-scenario DPs, all S"
+"bnb_nodes (maxmin, T=100)",221.69642857142858,8.0,0.0,10205.0,0.8511904761904762,B&B nodes
+"bnb_proved_optimal (maxmin, T=100)",1.0,1.0,1.0,1.0,1.0,share of solves proved optimal
+"bnb_time_s (regret, T=100)",0.03690686446156005,0.0061813329957658425,0.0003568340034689754,2.5297067499923287,1.0,"B&B solve time incl. per-scenario DPs, all S"
+"bnb_nodes (regret, T=100)",187.1875,19.0,1.0,11876.0,1.0,B&B nodes
+"bnb_proved_optimal (regret, T=100)",1.0,1.0,1.0,1.0,1.0,share of solves proved optimal
+MMW_gap_pct S=1,2.460746948044191,2.10323840582088,0.2592281509190226,6.544385406336744,1.0,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=1,2.4281534930183546,2.320880540187348,0.5003104227583433,5.345398637853971,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=5,0.4707339604996096,0.36787563039443194,-1.3775636141122773,3.407582560545261,0.7797619047619048,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=5,1.3849058292271084,1.3115904348815544,0.14905055000480338,5.058850308162888,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=10,0.23231624275362073,0.21359955845055756,-0.845015550088714,2.0753081997308507,0.7261904761904762,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=10,1.263486675066908,1.1475572987245275,0.11897822916839829,4.3367897790783205,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=20,0.10448487385825468,0.1042024610947563,-0.9169539381704545,1.4430866667909217,0.6309523809523809,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=20,1.206883071793621,1.1339063297677032,0.11897822916839829,4.2664616735313965,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=50,0.05562582382451165,0.03827944230863418,-1.0008410737247444,1.6286523343881263,0.5416666666666666,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=50,1.1701701724147022,1.101215729806887,0.11897822916839829,4.135515383658184,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=100,0.011258749298214413,0.014032882599057477,-1.323055264715367,1.12188306838625,0.5535714285714286,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=100,1.1579072142033588,1.0900553359245058,0.11897822916839829,4.036726126037471,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+MMW_gap_pct S=200,-0.005725529741570844,-0.02923625893898603,-1.070351633653329,1.180077959712487,0.4583333333333333,"mean_r in-sample SAA optimum minus mean_r OOS value, % of E[oracle]"
+SAA_oos_regret_pct S=200,1.153483923658204,1.094453727239686,0.11897822916839829,4.068910787498559,1.0,"E[oracle] minus OOS value of SAA plan, % of E[oracle]"
+viewer_types mean/worst-type regret (DP for Cliffhanger viewers),1.1996796916540597,,,3.0781449741985805,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (DP for Natural-break viewers),1.0549729748679975,,,2.5641084989042033,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (DP for Neutral viewers),0.5521596910489609,,,1.3815897142658553,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (Even spacing (K ads)),3.781454583898613,,,5.038717002568428,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (SAA S=50 (random draws)),0.5950831445912395,,,1.3207511409710926,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (Viewer-type SAA (3 types)),0.520114474840893,,,1.1983108769305528,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"
+viewer_types mean/worst-type regret (Viewer-type min-max regret),0.6427930558707879,,,0.9641817550603372,,"mean over videos of (mean over 3 types, worst type) regret %; 'max' column = worst-type"

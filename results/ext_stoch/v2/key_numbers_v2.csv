@@ -1,0 +1,53 @@
+set,metric,videos,channels,mean,median,p05,p95,min,max,share_gt_1pt,share_lt_minus_1pt,share_gt_0,share_lt_0
+U1,VSS,1200,202,0.05126149054476977,0.0,-0.28480359210331985,0.6560052863306216,-3.4305179128064522,4.0746478392546415,0.029166666666666667,0.013333333333333334,0.17833333333333334,0.15666666666666668
+U1,EVPI,1200,202,3.6891102511946756,3.479131524830076,1.2296396171560486,6.9555882201645804,0.17386836148547413,11.40609564695999,0.9708333333333333,0.0,1.0,0.0
+U1,SAA - nominal,1200,202,2.4303298101902815,1.5959480941788784,0.0,7.724658526081913,-3.4305179128064522,18.037216696277557,0.6066666666666667,0.0025,0.7983333333333333,0.0325
+U1,pooled worst draw regret (gain-share pts): Nominal DP,1200,202,121.61875368055436,,,,,,,,,
+U1,pooled worst draw regret (% of oracle): Nominal DP,1200,202,35.64450830617054,,,,,,,,,
+U1,pooled worst draw regret (gain-share pts): Mean-parameter DP,1200,202,115.59733530465594,,,,,,,,,
+U1,pooled worst draw regret (% of oracle): Mean-parameter DP,1200,202,30.671472735615723,,,,,,,,,
+U1,pooled worst draw regret (gain-share pts): SAA S=50,1200,202,88.79005512186374,,,,,,,,,
+U1,pooled worst draw regret (% of oracle): SAA S=50,1200,202,23.110873351080585,,,,,,,,,
+U1,pooled worst draw regret (gain-share pts): Min-max regret S=50,1200,202,43.92796493296606,,,,,,,,,
+U1,pooled worst draw regret (% of oracle): Min-max regret S=50,1200,202,13.161808781683416,,,,,,,,,
+U1,pooled worst draw regret (gain-share pts): Even spacing,1200,202,90.89280624299573,,,,,,,,,
+U1,pooled worst draw regret (% of oracle): Even spacing,1200,202,28.04989309061393,,,,,,,,,
+U2,VSS,1200,202,0.05093826748050881,0.0,-0.4079298764051242,0.8099476556972395,-2.602228209777313,4.973132710135553,0.03916666666666667,0.014166666666666666,0.1975,0.16916666666666666
+U2,EVPI,1200,202,4.763675465987085,4.635552660367765,2.307684949689126,7.888431984232425,0.8604811302637128,10.717163079280123,0.9991666666666666,0.0,1.0,0.0
+U2,SAA - nominal,1200,202,2.3831682316027134,1.5492076659435305,-0.0001614709964570157,7.832777121390542,-2.2042415401084536,16.56233494834327,0.5875,0.004166666666666667,0.7791666666666667,0.05
+U2,pooled worst draw regret (gain-share pts): Nominal DP,1200,202,118.59508163187988,,,,,,,,,
+U2,pooled worst draw regret (% of oracle): Nominal DP,1200,202,34.09688711027715,,,,,,,,,
+U2,pooled worst draw regret (gain-share pts): Mean-parameter DP,1200,202,106.55687170201517,,,,,,,,,
+U2,pooled worst draw regret (% of oracle): Mean-parameter DP,1200,202,26.894969945673807,,,,,,,,,
+U2,pooled worst draw regret (gain-share pts): SAA S=50,1200,202,81.6568760131341,,,,,,,,,
+U2,pooled worst draw regret (% of oracle): SAA S=50,1200,202,22.947007994374324,,,,,,,,,
+U2,pooled worst draw regret (gain-share pts): Min-max regret S=50,1200,202,70.78153186448837,,,,,,,,,
+U2,pooled worst draw regret (% of oracle): Min-max regret S=50,1200,202,19.79672958593346,,,,,,,,,
+U2,pooled worst draw regret (gain-share pts): Even spacing,1200,202,92.98056448441126,,,,,,,,,
+U2,pooled worst draw regret (% of oracle): Even spacing,1200,202,30.143387817698773,,,,,,,,,
+U3,VSS,1200,202,-0.01910337138001562,0.0,-0.647239520985457,0.4328658046195858,-3.15945573714298,3.9914936285855185,0.024166666666666666,0.03,0.16333333333333333,0.2025
+U3,EVPI,1200,202,4.891234643466358,4.758086807792022,2.4143914589012887,7.743861357620154,0.8627695764620968,12.280987455504977,0.9983333333333333,0.0,1.0,0.0
+U3,SAA - nominal,1200,202,2.2863605528590405,1.478181426130859,-0.07652869765675974,7.616535514951793,-2.1890839319664512,15.977952730038968,0.5733333333333334,0.009166666666666667,0.7625,0.060833333333333336
+U3,pooled worst draw regret (gain-share pts): Nominal DP,1200,202,129.06624463914147,,,,,,,,,
+U3,pooled worst draw regret (% of oracle): Nominal DP,1200,202,34.875494609092705,,,,,,,,,
+U3,pooled worst draw regret (gain-share pts): Mean-parameter DP,1200,202,128.35736934433086,,,,,,,,,
+U3,pooled worst draw regret (% of oracle): Mean-parameter DP,1200,202,28.59722868452498,,,,,,,,,
+U3,pooled worst draw regret (gain-share pts): SAA S=50,1200,202,118.86130037913931,,,,,,,,,
+U3,pooled worst draw regret (% of oracle): SAA S=50,1200,202,28.59513091400212,,,,,,,,,
+U3,pooled worst draw regret (gain-share pts): Min-max regret S=50,1200,202,89.66007900377498,,,,,,,,,
+U3,pooled worst draw regret (% of oracle): Min-max regret S=50,1200,202,26.232315208830947,,,,,,,,,
+U3,pooled worst draw regret (gain-share pts): Even spacing,1200,202,112.7344773995205,,,,,,,,,
+U3,pooled worst draw regret (% of oracle): Even spacing,1200,202,31.732483405138957,,,,,,,,,
+U4,VSS,1200,202,-0.000183011405774397,0.0,0.0,0.0,-0.06885803571312632,0.007739190826472342,0.0,0.0,0.004166666666666667,0.009166666666666667
+U4,EVPI,1200,202,0.0075407590429565075,9.971103920314306e-06,-4.440892098500626e-14,0.044337756026670554,-1.5543122344752192e-13,0.13988661252249956,0.0,0.0,0.5091666666666667,0.0
+U4,SAA - nominal,1200,202,1.5769664295662837,0.9571450395307934,0.0,5.15032926811725,-0.054773644276573386,12.482953259307617,0.4925,0.0,0.805,0.0025
+U4,pooled worst draw regret (gain-share pts): Nominal DP,1200,202,13.003997624951563,,,,,,,,,
+U4,pooled worst draw regret (% of oracle): Nominal DP,1200,202,3.2400297972343006,,,,,,,,,
+U4,pooled worst draw regret (gain-share pts): Mean-parameter DP,1200,202,1.4864532844270888,,,,,,,,,
+U4,pooled worst draw regret (% of oracle): Mean-parameter DP,1200,202,0.36606743393773344,,,,,,,,,
+U4,pooled worst draw regret (gain-share pts): SAA S=50,1200,202,1.4864532844270888,,,,,,,,,
+U4,pooled worst draw regret (% of oracle): SAA S=50,1200,202,0.36606743393773344,,,,,,,,,
+U4,pooled worst draw regret (gain-share pts): Min-max regret S=50,1200,202,1.2758568647354014,,,,,,,,,
+U4,pooled worst draw regret (% of oracle): Min-max regret S=50,1200,202,0.33163979582842007,,,,,,,,,
+U4,pooled worst draw regret (gain-share pts): Even spacing,1200,202,22.105177923810864,,,,,,,,,
+U4,pooled worst draw regret (% of oracle): Even spacing,1200,202,7.4597690928134615,,,,,,,,,

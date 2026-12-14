@@ -1,0 +1,31 @@
+setting,check,subset,n_videos,n_channels,mean,ci_lo,ci_hi
+alpha=-1.5,watch loss pct-points: Optimal minus Every 4 minutes,all,7500,214,-0.637172,-0.884649,-0.381373
+alpha=-1.5,watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes,all,7500,214,-0.704206,-0.942712,-0.452598
+alpha=-1.5,gain share: Chapter breaks minus Even spacing,8-12 min,990,129,0.0815194,0.0683993,0.0906799
+alpha=-1.5,gain share: Chapter breaks minus Even spacing,12-20 min,1900,176,0.0572884,0.0466021,0.0676027
+alpha=-1.5,gain share: Chapter breaks minus Even spacing,20-30 min,1568,174,-0.0184348,-0.0388516,-0.000932853
+alpha=-1.5,gain share: Chapter breaks minus Even spacing,30+ min,1358,144,-0.0611521,-0.0819,-0.0430528
+alpha=0,watch loss pct-points: Optimal minus Every 4 minutes,all,7500,214,0.707685,0.527721,0.886241
+alpha=0,watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes,all,7500,214,0.642996,0.46855,0.817909
+alpha=0,gain share: Chapter breaks minus Even spacing,8-12 min,990,129,0.0868446,0.0751288,0.0954335
+alpha=0,gain share: Chapter breaks minus Even spacing,12-20 min,1900,176,0.0624305,0.0530111,0.0719171
+alpha=0,gain share: Chapter breaks minus Even spacing,20-30 min,1568,174,-0.0101248,-0.0296711,0.00706708
+alpha=0,gain share: Chapter breaks minus Even spacing,30+ min,1358,144,-0.0552222,-0.0757266,-0.0381466
+alpha=1.5,watch loss pct-points: Optimal minus Every 4 minutes,all,7500,214,-0.620957,-0.847424,-0.382968
+alpha=1.5,watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes,all,7500,214,-0.694113,-0.912603,-0.46329
+alpha=1.5,gain share: Chapter breaks minus Even spacing,8-12 min,990,129,0.0894809,0.0773402,0.0980574
+alpha=1.5,gain share: Chapter breaks minus Even spacing,12-20 min,1900,176,0.0667137,0.0572094,0.0761801
+alpha=1.5,gain share: Chapter breaks minus Even spacing,20-30 min,1568,174,0.00187618,-0.0165065,0.0179674
+alpha=1.5,gain share: Chapter breaks minus Even spacing,30+ min,1358,144,-0.040403,-0.060296,-0.0243961
+"eta=0, alpha=0",watch loss pct-points: Optimal minus Every 4 minutes,all,7500,214,2.3707,2.28844,2.45058
+"eta=0, alpha=0",watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes,all,7500,214,2.32056,2.24286,2.3964
+"eta=0, alpha=0",gain share: Chapter breaks minus Even spacing,8-12 min,990,129,0.0270293,0.0159232,0.0351352
+"eta=0, alpha=0",gain share: Chapter breaks minus Even spacing,12-20 min,1900,176,-0.00482601,-0.0136197,0.00408623
+"eta=0, alpha=0",gain share: Chapter breaks minus Even spacing,20-30 min,1568,174,-0.0831223,-0.101016,-0.0670336
+"eta=0, alpha=0",gain share: Chapter breaks minus Even spacing,30+ min,1358,144,-0.135648,-0.154352,-0.120032
+mean-params,watch loss pct-points: Optimal minus Every 4 minutes,all,7500,214,0.368426,0.136909,0.600889
+mean-params,watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes,all,7500,214,0.295445,0.0701245,0.528113
+mean-params,gain share: Chapter breaks minus Even spacing,8-12 min,990,129,0.103375,0.0914543,0.111986
+mean-params,gain share: Chapter breaks minus Even spacing,12-20 min,1900,176,0.0807954,0.071426,0.0902255
+mean-params,gain share: Chapter breaks minus Even spacing,20-30 min,1568,174,0.0108289,-0.00865219,0.028006
+mean-params,gain share: Chapter breaks minus Even spacing,30+ min,1358,144,-0.0328967,-0.0535218,-0.0159224

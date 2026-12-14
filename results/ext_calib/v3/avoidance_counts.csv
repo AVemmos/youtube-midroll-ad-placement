@@ -1,0 +1,8 @@
+item,n
+n_total,5626
+n_short,2097
+excluded: < 30 clean s in the post window,1194
+excluded:   ... kept in the extended sample with a one-sided baseline,649
+excluded: < 15 clean s in the landing window,11
+excluded: < 30 clean s in the pre window,149
+excluded: opening bin or past end,25

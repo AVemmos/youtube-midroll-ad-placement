@@ -1,0 +1,112 @@
+[      1s] scale_flow v0 T25 milp_wall_s=0.1 milp_status=0 ok=True
+[      1s] scale_flow v0 T50 milp_wall_s=0.5 milp_status=0 ok=True
+[      2s] scale_flow v0 T100 milp_wall_s=0.6 milp_status=0 ok=True
+[      2s] scale_flow v0 T150 milp_wall_s=0.8 milp_status=0 ok=True
+[      2s] scale_mc v0 T25 milp_wall_s=0.0 milp_status=0 ok=True
+[      3s] scale_flow v0 T200 milp_wall_s=1.0 milp_status=0 ok=True
+[      3s] scale_mc v0 T50 milp_wall_s=0.6 milp_status=0 ok=True
+[     26s] scale_mc v0 T100 milp_wall_s=22.6 milp_status=0 ok=True
+[     26s] scale_flow v33 T25 milp_wall_s=0.1 milp_status=0 ok=True
+[     28s] scale_flow v33 T50 milp_wall_s=1.0 milp_status=0 ok=True
+[     28s] scale_flow v33 T100 milp_wall_s=0.6 milp_status=0 ok=True
+[     30s] scale_flow v33 T150 milp_wall_s=0.7 milp_status=0 ok=True
+[     31s] scale_flow v33 T200 milp_wall_s=1.4 milp_status=0 ok=True
+[     32s] scale_mc v33 T25 milp_wall_s=0.1 milp_status=0 ok=True
+[     34s] scale_mc v33 T50 milp_wall_s=1.3 milp_status=0 ok=True
+[     64s] scale_mc v0 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[     79s] scale_mc v33 T100 milp_wall_s=43.8 milp_status=0 ok=True
+[     80s] scale_flow v67 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[     84s] scale_flow v67 T50 milp_wall_s=2.8 milp_status=0 ok=True
+[     86s] scale_flow v67 T100 milp_wall_s=1.4 milp_status=0 ok=True
+[     88s] scale_flow v67 T150 milp_wall_s=1.6 milp_status=0 ok=True
+[     91s] scale_flow v67 T200 milp_wall_s=1.8 milp_status=0 ok=True
+[     92s] scale_mc v67 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[     95s] scale_mc v67 T50 milp_wall_s=1.7 milp_status=0 ok=True
+[    125s] scale_mc v33 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[    134s] scale_mc v67 T100 milp_wall_s=38.6 milp_status=0 ok=True
+[    135s] scale_flow v100 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    137s] scale_flow v100 T50 milp_wall_s=1.1 milp_status=0 ok=True
+[    139s] scale_flow v100 T100 milp_wall_s=1.3 milp_status=0 ok=True
+[    142s] scale_flow v100 T150 milp_wall_s=1.8 milp_status=0 ok=True
+[    146s] scale_flow v100 T200 milp_wall_s=2.5 milp_status=0 ok=True
+[    147s] scale_mc v100 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    148s] scale_mc v100 T50 milp_wall_s=0.5 milp_status=0 ok=True
+[    186s] scale_mc v67 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[    209s] scale_mc v100 T100 milp_wall_s=60.0 milp_status=1 ok=True
+[    210s] scale_flow v134 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    214s] scale_flow v134 T50 milp_wall_s=2.9 milp_status=0 ok=True
+[    217s] scale_flow v134 T100 milp_wall_s=1.9 milp_status=0 ok=True
+[    219s] scale_flow v134 T150 milp_wall_s=1.8 milp_status=0 ok=True
+[    222s] scale_flow v134 T200 milp_wall_s=2.3 milp_status=0 ok=True
+[    223s] scale_mc v134 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    225s] scale_mc v134 T50 milp_wall_s=0.8 milp_status=0 ok=True
+[    247s] scale_mc v100 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[    275s] scale_mc v134 T100 milp_wall_s=48.7 milp_status=0 ok=True
+[    276s] scale_flow v167 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    280s] scale_flow v167 T50 milp_wall_s=3.2 milp_status=0 ok=True
+[    283s] scale_flow v167 T100 milp_wall_s=1.6 milp_status=0 ok=True
+[    285s] scale_flow v167 T150 milp_wall_s=1.6 milp_status=0 ok=True
+[    288s] scale_flow v167 T200 milp_wall_s=2.2 milp_status=0 ok=True
+[    289s] scale_mc v167 T25 milp_wall_s=0.2 milp_status=0 ok=True
+[    292s] scale_mc v167 T50 milp_wall_s=2.1 milp_status=0 ok=True
+[    308s] scale_mc v134 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[    335s] scale_mc v167 T100 milp_wall_s=41.3 milp_status=0 ok=True
+[    343s] c1_mc v0 eps0.03 milp_wall_s=6.9 milp_status=0 ok=True
+[    369s] scale_mc v167 T150 milp_wall_s=60.0 milp_status=1 ok=True
+[    383s] c1_flow v0 eps0.03 milp_wall_s=28.6 milp_status=0 ok=True
+[    394s] c1_mc v0 eps0.05 milp_wall_s=24.5 milp_status=0 ok=True
+[    415s] c1_flow v0 eps0.05 milp_wall_s=21.1 milp_status=0 ok=True
+[    426s] c1_flow v0 eps0.08 milp_wall_s=4.0 milp_status=0 ok=True
+[    432s] c1_mc v24 eps0.03 milp_wall_s=5.1 milp_status=0 ok=True
+[    455s] c1_mc v0 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[    503s] c1_flow v24 eps0.03 milp_wall_s=53.0 milp_status=0 ok=True
+[    516s] c1_mc v24 eps0.05 milp_wall_s=59.1 milp_status=0 ok=True
+[    525s] c1_flow v24 eps0.05 milp_wall_s=9.2 milp_status=0 ok=True
+[    577s] c1_mc v24 eps0.08 milp_wall_s=60.1 milp_status=1 ok=True
+[    581s] c1_mc v48 eps0.03 milp_wall_s=3.6 milp_status=0 ok=True
+[    597s] c1_flow v24 eps0.08 milp_wall_s=60.2 milp_status=1 ok=True
+[    643s] c1_mc v48 eps0.05 milp_wall_s=44.7 milp_status=0 ok=True
+[    652s] c1_flow v48 eps0.03 milp_wall_s=36.9 milp_status=0 ok=True
+[    713s] c1_mc v48 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[    726s] c1_flow v48 eps0.05 milp_wall_s=55.5 milp_status=0 ok=True
+[    742s] c1_mc v72 eps0.03 milp_wall_s=15.1 milp_status=0 ok=True
+[    777s] c1_flow v72 eps0.03 milp_wall_s=27.8 milp_status=0 ok=True
+[    779s] c1_flow v48 eps0.08 milp_wall_s=42.8 milp_status=0 ok=True
+[    794s] c1_flow v72 eps0.05 milp_wall_s=9.5 milp_status=0 ok=True
+[    838s] c1_mc v72 eps0.05 milp_wall_s=60.0 milp_status=1 ok=True
+[    846s] c1_flow v72 eps0.08 milp_wall_s=2.9 milp_status=0 ok=True
+[    851s] c1_mc v95 eps0.03 milp_wall_s=3.6 milp_status=0 ok=True
+[    855s] c1_mc v72 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[    872s] c1_flow v95 eps0.03 milp_wall_s=13.1 milp_status=0 ok=True
+[    886s] c1_flow v95 eps0.05 milp_wall_s=6.8 milp_status=0 ok=True
+[    913s] c1_mc v95 eps0.05 milp_wall_s=57.2 milp_status=0 ok=True
+[    946s] c1_flow v95 eps0.08 milp_wall_s=26.6 milp_status=0 ok=True
+[    947s] c1_mc v95 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[    972s] c1_mc v119 eps0.03 milp_wall_s=25.8 milp_status=0 ok=True
+[   1032s] c1_flow v119 eps0.03 milp_wall_s=56.4 milp_status=0 ok=True
+[   1033s] c1_mc v119 eps0.05 milp_wall_s=60.0 milp_status=1 ok=True
+[   1094s] c1_mc v119 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[   1119s] c1_flow v119 eps0.05 milp_wall_s=60.2 milp_status=1 ok=True
+[   1131s] c1_mc v143 eps0.03 milp_wall_s=10.3 milp_status=0 ok=True
+[   1136s] c1_flow v119 eps0.08 milp_wall_s=20.5 milp_status=0 ok=True
+[   1176s] c1_flow v143 eps0.03 milp_wall_s=32.2 milp_status=0 ok=True
+[   1197s] c1_mc v143 eps0.05 milp_wall_s=60.0 milp_status=1 ok=True
+[   1223s] c1_flow v143 eps0.05 milp_wall_s=35.3 milp_status=0 ok=True
+[   1240s] c1_flow v143 eps0.08 milp_wall_s=10.4 milp_status=0 ok=True
+[   1244s] c1_mc v167 eps0.03 milp_wall_s=3.2 milp_status=0 ok=True
+[   1258s] c1_flow v167 eps0.03 milp_wall_s=9.3 milp_status=0 ok=True
+[   1258s] c1_mc v143 eps0.08 milp_wall_s=60.1 milp_status=1 ok=True
+[   1319s] c1_mc v167 eps0.05 milp_wall_s=60.0 milp_status=1 ok=True
+[   1323s] c1_flow v167 eps0.05 milp_wall_s=60.5 milp_status=1 ok=True
+[   1380s] c1_mc v167 eps0.08 milp_wall_s=60.0 milp_status=1 ok=True
+[   1387s] c1_flow v167 eps0.08 milp_wall_s=60.4 milp_status=1 ok=True
+[   1441s] c2_mc v0 milp_wall_s=60.0 milp_status=1 ok=True
+[   1448s] c2_mc v30 milp_wall_s=60.0 milp_status=1 ok=True
+[   1502s] c2_mc v53 milp_wall_s=60.0 milp_status=1 ok=True
+[   1509s] c2_mc v73 milp_wall_s=60.0 milp_status=1 ok=True
+[   1536s] c2_mc v93 milp_wall_s=33.5 milp_status=0 ok=True
+[   1570s] c2_mc v115 milp_wall_s=60.0 milp_status=1 ok=True
+[   1597s] c2_mc v136 milp_wall_s=60.0 milp_status=1 ok=True
+[   1631s] c2_mc v167 milp_wall_s=60.0 milp_status=1 ok=True
+milp_runs_v2: 110 jobs; status==1 with wall < 0.98*limit: 0
+== milps done in 1631s

@@ -1,0 +1,24 @@
+<section id="dp" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Beyond the course, part 1</p><h2>Dynamic programming</h2></div>
+<div class="row" style="align-items:center">
+<div class="col" style="flex:1">
+<p style="font-size:40px;font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;line-height:1.2">After an ad, everything later scales with the audience left.</p>
+<div class="box"><p class="math">State = <b>(slot of the last ad, ads left)</b></p><p class="small">Fill the table backwards from the end of the video.</p></div>
+<div class="kpis"><div class="kpi"><span class="num">Exact</span><span class="lbl">same optimum as the integer program</span></div><div class="kpi"><span class="num">ms</span><span class="lbl">per video</span></div></div>
+</div>
+<div class="figcard">
+<svg aria-label="Sketch of the dynamic-programming table: rows are ads left, columns are the slot of the last ad, filled right to left" width="700" height="470" viewBox="0 0 720 480">
+<g font-family="Inter, Arial" font-size="22" fill="#4A5568"><text x="400" y="470" text-anchor="middle">slot of the last ad →</text><text x="24" y="210" text-anchor="middle" transform="rotate(-90 24 210)">ads left</text></g>
+<g stroke="#14213D" stroke-width="2"><rect x="80" y="40" width="640" height="360" fill="#FFFFFF"/>
+<line x1="80" y1="130" x2="720" y2="130"/><line x1="80" y1="220" x2="720" y2="220"/><line x1="80" y1="310" x2="720" y2="310"/>
+<line x1="160" y1="40" x2="160" y2="400"/><line x1="240" y1="40" x2="240" y2="400"/><line x1="320" y1="40" x2="320" y2="400"/><line x1="400" y1="40" x2="400" y2="400"/><line x1="480" y1="40" x2="480" y2="400"/><line x1="560" y1="40" x2="560" y2="400"/><line x1="640" y1="40" x2="640" y2="400"/></g>
+<g fill="#2563B8" opacity="0.25"><rect x="561" y="41" width="158" height="358"/><rect x="401" y="131" width="158" height="268"/></g>
+<g font-family="Inter, Arial" font-size="22" fill="#14213D" text-anchor="middle"><text x="60" y="92">3</text><text x="60" y="182">2</text><text x="60" y="272">1</text><text x="60" y="362">0</text></g>
+<path d="M690 430 L420 430" stroke="#C2362C" stroke-width="5" fill="none"/><path d="M420 430 L440 418 L440 442 Z" fill="#C2362C"/>
+</svg>
+<p class="cap">Table filled right to left.</p>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>6 / 14</span></div>
+</section>

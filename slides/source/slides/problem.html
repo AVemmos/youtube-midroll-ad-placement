@@ -1,0 +1,21 @@
+<section id="problem" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">The model</p><h2>The optimization problem</h2></div>
+<div class="row" style="align-items:stretch">
+<div class="box" style="flex:1.3;justify-content:center">
+<p class="math">decision: <b>x<sub>t</sub> ∈ {0,1}</b>: an ad starts in slot t, t = 1…100</p>
+<p class="math">after the ad: a<sub>t</sub> = y<sub>t</sub> (1 − q<sub>t</sub> x<sub>t</sub>)</p>
+<p class="math">next slot: y<sub>t+1</sub> = (1 − h<sub>t</sub>) a<sub>t</sub>,  y<sub>1</sub> = 1</p>
+<p class="math">maximize <b>Σ<sub>t</sub> y<sub>t</sub> x<sub>t</sub> + λ · (1/T) Σ<sub>t</sub> a<sub>t</sub></b></p>
+<p class="math">s.t. Σ<sub>t</sub> x<sub>t</sub> ≤ K, at least 2 minutes between ads</p>
+</div>
+<div class="panel" style="flex:1">
+<p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:40px;font-weight:700;color:#E8B04B">Impressions + λ × watch time</p>
+<p class="small">λ = how many ad views one full watch is worth to the creator.</p>
+<p class="small">q<sub>t</sub>: share who leave at an ad. Lower before an interesting moment, at a chapter break or late in the video; higher right after another ad.</p>
+<p class="small">h<sub>t</sub>: share who leave in each slot anyway. Higher when the content is dull.</p>
+</div>
+</div>
+<p class="note">q<sub>t</sub> and h<sub>t</sub> use assumed viewer parameters, not measurements.</p>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>4 / 14</span></div>
+</section>

@@ -1,0 +1,793 @@
+lam,genre,metric,n_videos,n_channels,mean,ci_lo,ci_hi
+0.5,all,ads_per_10min,7500,214,3.60257,3.49076,3.70934
+0.5,all,impressions,7500,214,3.66594,3.58442,3.7477
+0.5,all,watch_loss_pct,7500,214,21.2184,20.7425,21.6591
+0.5,all,n_ads,7500,214,7.11627,6.968,7.25053
+0.5,Beauty & fashion,ads_per_10min,139,8,3.52363,2.85881,4.07354
+0.5,Beauty & fashion,impressions,139,8,3.73012,3.36218,4.10174
+0.5,Beauty & fashion,watch_loss_pct,139,8,21.3676,19.4224,22.6092
+0.5,Beauty & fashion,n_ads,139,8,7.36691,6.71622,7.82488
+0.5,Cars,ads_per_10min,414,11,3.53705,3.16246,3.82621
+0.5,Cars,impressions,414,11,3.83686,3.68222,4.00968
+0.5,Cars,watch_loss_pct,414,11,21.9369,20.9062,23.0566
+0.5,Cars,n_ads,414,11,7.50483,7.2459,7.76608
+0.5,Comedy & sketch,ads_per_10min,151,9,3.32211,2.60964,3.88334
+0.5,Comedy & sketch,impressions,151,9,3.82572,3.45077,4.23096
+0.5,Comedy & sketch,watch_loss_pct,151,9,21.9333,19.6556,23.8139
+0.5,Comedy & sketch,n_ads,151,9,7.3245,6.68869,7.8309
+0.5,Education & how-to,ads_per_10min,181,12,3.89994,3.61617,4.22415
+0.5,Education & how-to,impressions,181,12,3.4535,3.09553,3.72217
+0.5,Education & how-to,watch_loss_pct,181,12,20.2632,17.8249,22.1519
+0.5,Education & how-to,n_ads,181,12,6.82873,6.05707,7.38099
+0.5,Engineering & making,ads_per_10min,527,11,4.02549,3.80625,4.22734
+0.5,Engineering & making,impressions,527,11,3.45546,3.24158,3.66333
+0.5,Engineering & making,watch_loss_pct,527,11,20.5468,19.2332,21.8375
+0.5,Engineering & making,n_ads,527,11,6.94497,6.5114,7.362
+0.5,Entertainment,ads_per_10min,586,12,3.33907,2.87404,3.77222
+0.5,Entertainment,impressions,586,12,3.82234,3.43889,4.127
+0.5,Entertainment,watch_loss_pct,586,12,22.6106,20.0584,24.4598
+0.5,Entertainment,n_ads,586,12,7.3959,6.64804,7.85074
+0.5,Finance & business,ads_per_10min,578,12,3.45413,3.02786,3.87594
+0.5,Finance & business,impressions,578,12,3.93112,3.74783,4.10955
+0.5,Finance & business,watch_loss_pct,578,12,22.5138,21.9612,23.0547
+0.5,Finance & business,n_ads,578,12,7.68512,7.4945,7.8504
+0.5,Fitness & health,ads_per_10min,361,10,3.97521,3.70207,4.23017
+0.5,Fitness & health,impressions,361,10,3.4419,3.19541,3.6757
+0.5,Fitness & health,watch_loss_pct,361,10,20.9726,19.2609,22.5776
+0.5,Fitness & health,n_ads,361,10,6.87535,6.42185,7.29268
+0.5,Food,ads_per_10min,359,8,3.52563,2.85188,4.26072
+0.5,Food,impressions,359,8,3.74804,3.2057,4.1117
+0.5,Food,watch_loss_pct,359,8,22.0081,18.7033,24.1164
+0.5,Food,n_ads,359,8,7.26462,6.35185,7.85354
+0.5,Gaming,ads_per_10min,549,11,3.35579,2.91126,3.79591
+0.5,Gaming,impressions,549,11,3.74998,3.36623,4.09028
+0.5,Gaming,watch_loss_pct,549,11,21.2252,19.1197,23.1073
+0.5,Gaming,n_ads,549,11,7.08925,6.37077,7.68017
+0.5,History & geography,ads_per_10min,353,10,3.42194,2.92625,3.92044
+0.5,History & geography,impressions,353,10,3.82151,3.39713,4.16033
+0.5,History & geography,watch_loss_pct,353,10,21.3691,19.2106,22.5989
+0.5,History & geography,n_ads,353,10,7.31445,6.55836,7.79095
+0.5,Kids-safe science,ads_per_10min,183,10,3.9376,3.47628,4.3904
+0.5,Kids-safe science,impressions,183,10,3.33417,2.86083,3.74585
+0.5,Kids-safe science,watch_loss_pct,183,10,19.5854,17.026,21.78
+0.5,Kids-safe science,n_ads,183,10,6.54098,5.63519,7.33462
+0.5,Music,ads_per_10min,294,8,3.87941,3.52156,4.26389
+0.5,Music,impressions,294,8,3.39526,2.99712,3.74746
+0.5,Music,watch_loss_pct,294,8,20.3161,17.8815,22.8743
+0.5,Music,n_ads,294,8,6.69048,5.92754,7.39757
+0.5,Music analysis,ads_per_10min,135,8,3.7532,3.2166,4.27441
+0.5,Music analysis,impressions,135,8,3.55007,3.07811,3.94802
+0.5,Music analysis,watch_loss_pct,135,8,20.7263,18.3271,22.5658
+0.5,Music analysis,n_ads,135,8,6.98519,6.11721,7.68095
+0.5,News & commentary,ads_per_10min,195,10,3.86303,3.42571,4.29909
+0.5,News & commentary,impressions,195,10,3.4625,3.034,3.83132
+0.5,News & commentary,watch_loss_pct,195,10,20.0481,17.0327,22.4817
+0.5,News & commentary,n_ads,195,10,6.74872,5.81818,7.51671
+0.5,Science,ads_per_10min,750,16,3.63311,3.28045,3.95432
+0.5,Science,impressions,750,16,3.67565,3.46389,3.91745
+0.5,Science,watch_loss_pct,750,16,21.8272,20.5163,23.0929
+0.5,Science,n_ads,750,16,7.14933,6.77156,7.52197
+0.5,Sports,ads_per_10min,172,8,3.07102,2.16472,4.04974
+0.5,Sports,impressions,172,8,3.81457,3.13296,4.41345
+0.5,Sports,watch_loss_pct,172,8,20.1767,17.5499,22.0723
+0.5,Sports,n_ads,172,8,6.94767,5.94855,7.72501
+0.5,Tech,ads_per_10min,587,14,4.06462,3.66049,4.36898
+0.5,Tech,impressions,587,14,3.27902,2.947,3.62127
+0.5,Tech,watch_loss_pct,587,14,19.2747,17.2811,21.1701
+0.5,Tech,n_ads,587,14,6.44293,5.79919,7.07188
+0.5,Travel,ads_per_10min,208,9,2.63323,2.13644,3.1118
+0.5,Travel,impressions,208,9,4.2663,4.07377,4.47538
+0.5,Travel,watch_loss_pct,208,9,22.9003,22.0493,23.5632
+0.5,Travel,n_ads,208,9,7.91346,7.80603,8
+0.5,Video essays,ads_per_10min,340,8,3.39987,2.62944,4.25408
+0.5,Video essays,impressions,340,8,3.67532,2.91749,4.20893
+0.5,Video essays,watch_loss_pct,340,8,20.3635,16.0561,23.1555
+0.5,Video essays,n_ads,340,8,6.91471,5.4849,7.83418
+0.5,Vlog & lifestyle,ads_per_10min,438,9,3.58038,2.96996,4.11543
+0.5,Vlog & lifestyle,impressions,438,9,3.69519,3.35867,4.10353
+0.5,Vlog & lifestyle,watch_loss_pct,438,9,21.0991,19.565,22.8198
+0.5,Vlog & lifestyle,n_ads,438,9,7.16895,6.66353,7.76437
+1,all,ads_per_10min,7500,214,3.60257,3.49076,3.70934
+1,all,impressions,7500,214,3.66052,3.57923,3.74188
+1,all,watch_loss_pct,7500,214,19.9546,19.5755,20.3172
+1,all,n_ads,7500,214,7.11627,6.968,7.25053
+1,Beauty & fashion,ads_per_10min,139,8,3.52363,2.85881,4.07354
+1,Beauty & fashion,impressions,139,8,3.72434,3.35741,4.09729
+1,Beauty & fashion,watch_loss_pct,139,8,20.0449,18.3349,21.1276
+1,Beauty & fashion,n_ads,139,8,7.36691,6.71622,7.82488
+1,Cars,ads_per_10min,414,11,3.53705,3.16246,3.82621
+1,Cars,impressions,414,11,3.83099,3.67673,4.00081
+1,Cars,watch_loss_pct,414,11,20.5746,19.7713,21.3408
+1,Cars,n_ads,414,11,7.50483,7.2459,7.76608
+1,Comedy & sketch,ads_per_10min,151,9,3.32211,2.60964,3.88334
+1,Comedy & sketch,impressions,151,9,3.81936,3.44694,4.22164
+1,Comedy & sketch,watch_loss_pct,151,9,20.4762,18.5931,21.883
+1,Comedy & sketch,n_ads,151,9,7.3245,6.68869,7.8309
+1,Education & how-to,ads_per_10min,181,12,3.89994,3.61617,4.22415
+1,Education & how-to,impressions,181,12,3.44956,3.09345,3.71693
+1,Education & how-to,watch_loss_pct,181,12,19.3097,17.1137,20.9236
+1,Education & how-to,n_ads,181,12,6.82873,6.05707,7.38099
+1,Engineering & making,ads_per_10min,527,11,4.02549,3.80625,4.22734
+1,Engineering & making,impressions,527,11,3.45073,3.23761,3.65735
+1,Engineering & making,watch_loss_pct,527,11,19.4158,18.3587,20.4607
+1,Engineering & making,n_ads,527,11,6.94497,6.5114,7.362
+1,Entertainment,ads_per_10min,586,12,3.33907,2.87404,3.77222
+1,Entertainment,impressions,586,12,3.81538,3.43418,4.11847
+1,Entertainment,watch_loss_pct,586,12,20.994,18.8109,22.467
+1,Entertainment,n_ads,586,12,7.3959,6.64804,7.85074
+1,Finance & business,ads_per_10min,578,12,3.45413,3.02786,3.87594
+1,Finance & business,impressions,578,12,3.92565,3.74396,4.10197
+1,Finance & business,watch_loss_pct,578,12,21.2016,20.8028,21.6296
+1,Finance & business,n_ads,578,12,7.68512,7.4945,7.8504
+1,Fitness & health,ads_per_10min,361,10,3.97521,3.70207,4.23017
+1,Fitness & health,impressions,361,10,3.43724,3.19234,3.66971
+1,Fitness & health,watch_loss_pct,361,10,19.9252,18.5076,21.1865
+1,Fitness & health,n_ads,361,10,6.87535,6.42185,7.29268
+1,Food,ads_per_10min,359,8,3.52563,2.85188,4.26072
+1,Food,impressions,359,8,3.74201,3.20359,4.10425
+1,Food,watch_loss_pct,359,8,20.6473,17.9692,22.3135
+1,Food,n_ads,359,8,7.26462,6.35185,7.85354
+1,Gaming,ads_per_10min,549,11,3.35579,2.91126,3.79591
+1,Gaming,impressions,549,11,3.7439,3.36253,4.08333
+1,Gaming,watch_loss_pct,549,11,19.7844,18.0562,21.2771
+1,Gaming,n_ads,549,11,7.08925,6.37077,7.68017
+1,History & geography,ads_per_10min,353,10,3.42194,2.92625,3.92044
+1,History & geography,impressions,353,10,3.81538,3.39307,4.15136
+1,History & geography,watch_loss_pct,353,10,19.9268,18.2151,21.0968
+1,History & geography,n_ads,353,10,7.31445,6.55836,7.79095
+1,Kids-safe science,ads_per_10min,183,10,3.9376,3.47628,4.3904
+1,Kids-safe science,impressions,183,10,3.33029,2.85875,3.7401
+1,Kids-safe science,watch_loss_pct,183,10,18.7051,16.6254,20.5093
+1,Kids-safe science,n_ads,183,10,6.54098,5.63519,7.33462
+1,Music,ads_per_10min,294,8,3.87941,3.52156,4.26389
+1,Music,impressions,294,8,3.39044,2.99427,3.74122
+1,Music,watch_loss_pct,294,8,19.2039,17.199,21.2698
+1,Music,n_ads,294,8,6.69048,5.92754,7.39757
+1,Music analysis,ads_per_10min,135,8,3.7532,3.2166,4.27441
+1,Music analysis,impressions,135,8,3.54612,3.07581,3.94279
+1,Music analysis,watch_loss_pct,135,8,19.7897,17.7741,21.4134
+1,Music analysis,n_ads,135,8,6.98519,6.11721,7.68095
+1,News & commentary,ads_per_10min,195,10,3.86303,3.42571,4.29909
+1,News & commentary,impressions,195,10,3.45811,3.032,3.82502
+1,News & commentary,watch_loss_pct,195,10,19.0064,16.4713,21.0369
+1,News & commentary,n_ads,195,10,6.74872,5.81818,7.51671
+1,Science,ads_per_10min,750,16,3.63311,3.28045,3.95432
+1,Science,impressions,750,16,3.67005,3.45935,3.91088
+1,Science,watch_loss_pct,750,16,20.5346,19.4853,21.5352
+1,Science,n_ads,750,16,7.14933,6.77156,7.52197
+1,Sports,ads_per_10min,172,8,3.07102,2.16472,4.04974
+1,Sports,impressions,172,8,3.81002,3.13151,4.40804
+1,Sports,watch_loss_pct,172,8,19.1419,17.1639,20.4903
+1,Sports,n_ads,172,8,6.94767,5.94855,7.72501
+1,Tech,ads_per_10min,587,14,4.06462,3.66049,4.36898
+1,Tech,impressions,587,14,3.27555,2.94494,3.61545
+1,Tech,watch_loss_pct,587,14,18.4658,16.8665,20.0103
+1,Tech,n_ads,587,14,6.44293,5.79919,7.07188
+1,Travel,ads_per_10min,208,9,2.63323,2.13644,3.1118
+1,Travel,impressions,208,9,4.25705,4.06489,4.46645
+1,Travel,watch_loss_pct,208,9,20.7657,20.2064,21.2571
+1,Travel,n_ads,208,9,7.91346,7.80603,8
+1,Video essays,ads_per_10min,340,8,3.39987,2.62944,4.25408
+1,Video essays,impressions,340,8,3.67094,2.91483,4.20318
+1,Video essays,watch_loss_pct,340,8,19.3329,15.6843,21.6888
+1,Video essays,n_ads,340,8,6.91471,5.4849,7.83418
+1,Vlog & lifestyle,ads_per_10min,438,9,3.58038,2.96996,4.11543
+1,Vlog & lifestyle,impressions,438,9,3.68905,3.35396,4.09395
+1,Vlog & lifestyle,watch_loss_pct,438,9,19.6478,18.5821,20.8006
+1,Vlog & lifestyle,n_ads,438,9,7.16895,6.66353,7.76437
+2,all,ads_per_10min,7500,214,3.60257,3.49076,3.70934
+2,all,impressions,7500,214,3.63992,3.55969,3.71992
+2,all,watch_loss_pct,7500,214,17.5515,17.3126,17.7917
+2,all,n_ads,7500,214,7.11627,6.968,7.25053
+2,Beauty & fashion,ads_per_10min,139,8,3.52363,2.85881,4.07354
+2,Beauty & fashion,impressions,139,8,3.70028,3.34258,4.06914
+2,Beauty & fashion,watch_loss_pct,139,8,17.2007,16.3858,17.9272
+2,Beauty & fashion,n_ads,139,8,7.36691,6.71622,7.82488
+2,Cars,ads_per_10min,414,11,3.53705,3.16246,3.82621
+2,Cars,impressions,414,11,3.80728,3.65787,3.97384
+2,Cars,watch_loss_pct,414,11,17.7977,17.2251,18.2906
+2,Cars,n_ads,414,11,7.50483,7.2459,7.76608
+2,Comedy & sketch,ads_per_10min,151,9,3.32211,2.60964,3.88334
+2,Comedy & sketch,impressions,151,9,3.7973,3.42984,4.19426
+2,Comedy & sketch,watch_loss_pct,151,9,17.8865,16.6202,18.7403
+2,Comedy & sketch,n_ads,151,9,7.3245,6.68869,7.8309
+2,Education & how-to,ads_per_10min,181,12,3.89994,3.61617,4.22415
+2,Education & how-to,impressions,181,12,3.43313,3.0814,3.69354
+2,Education & how-to,watch_loss_pct,181,12,17.3681,15.9108,18.5795
+2,Education & how-to,n_ads,181,12,6.82873,6.05707,7.38099
+2,Engineering & making,ads_per_10min,527,11,4.02549,3.80625,4.22734
+2,Engineering & making,impressions,527,11,3.43413,3.22661,3.63905
+2,Engineering & making,watch_loss_pct,527,11,17.4601,16.8601,18.0935
+2,Engineering & making,n_ads,527,11,6.94497,6.5114,7.362
+2,Entertainment,ads_per_10min,586,12,3.33907,2.87404,3.77222
+2,Entertainment,impressions,586,12,3.7897,3.41347,4.08925
+2,Entertainment,watch_loss_pct,586,12,17.9974,16.5434,18.988
+2,Entertainment,n_ads,586,12,7.3959,6.64804,7.85074
+2,Finance & business,ads_per_10min,578,12,3.45413,3.02786,3.87594
+2,Finance & business,impressions,578,12,3.90308,3.72304,4.07825
+2,Finance & business,watch_loss_pct,578,12,18.5801,18.0834,19.1756
+2,Finance & business,n_ads,578,12,7.68512,7.4945,7.8504
+2,Fitness & health,ads_per_10min,361,10,3.97521,3.70207,4.23017
+2,Fitness & health,impressions,361,10,3.41941,3.17972,3.64713
+2,Fitness & health,watch_loss_pct,361,10,17.9027,17.0551,18.6667
+2,Fitness & health,n_ads,361,10,6.87535,6.42185,7.29268
+2,Food,ads_per_10min,359,8,3.52563,2.85188,4.26072
+2,Food,impressions,359,8,3.71954,3.19238,4.07732
+2,Food,watch_loss_pct,359,8,18.0201,16.3971,19.1826
+2,Food,n_ads,359,8,7.26462,6.35185,7.85354
+2,Gaming,ads_per_10min,549,11,3.35579,2.91126,3.79591
+2,Gaming,impressions,549,11,3.72214,3.34599,4.0544
+2,Gaming,watch_loss_pct,549,11,17.2258,16.1563,18.1807
+2,Gaming,n_ads,549,11,7.08925,6.37077,7.68017
+2,History & geography,ads_per_10min,353,10,3.42194,2.92625,3.92044
+2,History & geography,impressions,353,10,3.79279,3.37551,4.12481
+2,History & geography,watch_loss_pct,353,10,17.2659,16.1016,18.2852
+2,History & geography,n_ads,353,10,7.31445,6.55836,7.79095
+2,Kids-safe science,ads_per_10min,183,10,3.9376,3.47628,4.3904
+2,Kids-safe science,impressions,183,10,3.3132,2.84999,3.71646
+2,Kids-safe science,watch_loss_pct,183,10,16.7393,15.5587,17.8453
+2,Kids-safe science,n_ads,183,10,6.54098,5.63519,7.33462
+2,Music,ads_per_10min,294,8,3.87941,3.52156,4.26389
+2,Music,impressions,294,8,3.37296,2.98305,3.71614
+2,Music,watch_loss_pct,294,8,17.2121,15.8509,18.5878
+2,Music,n_ads,294,8,6.69048,5.92754,7.39757
+2,Music analysis,ads_per_10min,135,8,3.7532,3.2166,4.27441
+2,Music analysis,impressions,135,8,3.52368,3.05841,3.91674
+2,Music analysis,watch_loss_pct,135,8,17.148,15.6288,18.3164
+2,Music analysis,n_ads,135,8,6.98519,6.11721,7.68095
+2,News & commentary,ads_per_10min,195,10,3.86303,3.42571,4.29909
+2,News & commentary,impressions,195,10,3.44105,3.02117,3.80292
+2,News & commentary,watch_loss_pct,195,10,16.9941,15.1061,18.5619
+2,News & commentary,n_ads,195,10,6.74872,5.81818,7.51671
+2,Science,ads_per_10min,750,16,3.63311,3.28045,3.95432
+2,Science,impressions,750,16,3.64907,3.44282,3.88464
+2,Science,watch_loss_pct,750,16,18.1062,17.5352,18.7032
+2,Science,n_ads,750,16,7.14933,6.77156,7.52197
+2,Sports,ads_per_10min,172,8,3.07102,2.16472,4.04974
+2,Sports,impressions,172,8,3.79425,3.12179,4.38846
+2,Sports,watch_loss_pct,172,8,17.2742,15.849,18.1487
+2,Sports,n_ads,172,8,6.94767,5.94855,7.72501
+2,Tech,ads_per_10min,587,14,4.06462,3.66049,4.36898
+2,Tech,impressions,587,14,3.26063,2.93483,3.5946
+2,Tech,watch_loss_pct,587,14,16.764,15.7858,17.6797
+2,Tech,n_ads,587,14,6.44293,5.79919,7.07188
+2,Travel,ads_per_10min,208,9,2.63323,2.13644,3.1118
+2,Travel,impressions,208,9,4.23167,4.04115,4.4423
+2,Travel,watch_loss_pct,208,9,17.7461,17.1322,18.4508
+2,Travel,n_ads,208,9,7.91346,7.80603,8
+2,Video essays,ads_per_10min,340,8,3.39987,2.62944,4.25408
+2,Video essays,impressions,340,8,3.64851,2.90265,4.17538
+2,Video essays,watch_loss_pct,340,8,16.7426,14.5229,18.0326
+2,Video essays,n_ads,340,8,6.91471,5.4849,7.83418
+2,Vlog & lifestyle,ads_per_10min,438,9,3.58038,2.96996,4.11543
+2,Vlog & lifestyle,impressions,438,9,3.66836,3.34062,4.06408
+2,Vlog & lifestyle,watch_loss_pct,438,9,17.2002,16.7974,17.6252
+2,Vlog & lifestyle,n_ads,438,9,7.16895,6.66353,7.76437
+5,all,ads_per_10min,7500,214,3.60249,3.49069,3.70933
+5,all,impressions,7500,214,3.56997,3.49136,3.64873
+5,all,watch_loss_pct,7500,214,13.7475,13.5737,13.9047
+5,all,n_ads,7500,214,7.11613,6.96786,7.25053
+5,Beauty & fashion,ads_per_10min,139,8,3.52363,2.85881,4.07354
+5,Beauty & fashion,impressions,139,8,3.63802,3.28261,4.0079
+5,Beauty & fashion,watch_loss_pct,139,8,13.8376,13.1804,14.6536
+5,Beauty & fashion,n_ads,139,8,7.36691,6.71622,7.82488
+5,Cars,ads_per_10min,414,11,3.53565,3.16246,3.82276
+5,Cars,impressions,414,11,3.73158,3.58961,3.89116
+5,Cars,watch_loss_pct,414,11,13.6691,12.9939,14.2523
+5,Cars,n_ads,414,11,7.50242,7.24329,7.76607
+5,Comedy & sketch,ads_per_10min,151,9,3.32211,2.60964,3.88334
+5,Comedy & sketch,impressions,151,9,3.72657,3.36701,4.12005
+5,Comedy & sketch,watch_loss_pct,151,9,13.9494,13.0037,14.8295
+5,Comedy & sketch,n_ads,151,9,7.3245,6.68869,7.8309
+5,Education & how-to,ads_per_10min,181,12,3.89994,3.61617,4.22415
+5,Education & how-to,impressions,181,12,3.36694,3.02115,3.62542
+5,Education & how-to,watch_loss_pct,181,12,13.7935,12.737,14.6912
+5,Education & how-to,n_ads,181,12,6.82873,6.05707,7.38099
+5,Engineering & making,ads_per_10min,527,11,4.02549,3.80625,4.22734
+5,Engineering & making,impressions,527,11,3.37057,3.16787,3.57135
+5,Engineering & making,watch_loss_pct,527,11,13.9903,13.5607,14.4734
+5,Engineering & making,n_ads,527,11,6.94497,6.5114,7.362
+5,Entertainment,ads_per_10min,586,12,3.33907,2.87404,3.77222
+5,Entertainment,impressions,586,12,3.71419,3.34833,4.01016
+5,Entertainment,watch_loss_pct,586,12,13.8186,12.8622,14.5599
+5,Entertainment,n_ads,586,12,7.3959,6.64804,7.85074
+5,Finance & business,ads_per_10min,578,12,3.45413,3.02786,3.87594
+5,Finance & business,impressions,578,12,3.82624,3.64844,3.99682
+5,Finance & business,watch_loss_pct,578,12,14.3099,13.601,15.0761
+5,Finance & business,n_ads,578,12,7.68512,7.4945,7.8504
+5,Fitness & health,ads_per_10min,361,10,3.97521,3.70207,4.23017
+5,Fitness & health,impressions,361,10,3.35116,3.12019,3.57088
+5,Fitness & health,watch_loss_pct,361,10,14.1411,13.6958,14.5893
+5,Fitness & health,n_ads,361,10,6.87535,6.42185,7.29268
+5,Food,ads_per_10min,359,8,3.52563,2.85188,4.26072
+5,Food,impressions,359,8,3.65087,3.14065,4.01425
+5,Food,watch_loss_pct,359,8,14.2039,13.4648,14.8061
+5,Food,n_ads,359,8,7.26462,6.35185,7.85354
+5,Gaming,ads_per_10min,549,11,3.35579,2.91126,3.79591
+5,Gaming,impressions,549,11,3.65029,3.28294,3.9758
+5,Gaming,watch_loss_pct,549,11,13.4422,12.6281,14.1435
+5,Gaming,n_ads,549,11,7.08925,6.37077,7.68017
+5,History & geography,ads_per_10min,353,10,3.42194,2.92625,3.92044
+5,History & geography,impressions,353,10,3.72162,3.31298,4.05134
+5,History & geography,watch_loss_pct,353,10,13.467,12.4826,14.4429
+5,History & geography,n_ads,353,10,7.31445,6.55836,7.79095
+5,Kids-safe science,ads_per_10min,183,10,3.9376,3.47628,4.3904
+5,Kids-safe science,impressions,183,10,3.24749,2.79209,3.6401
+5,Kids-safe science,watch_loss_pct,183,10,13.2264,12.5834,13.831
+5,Kids-safe science,n_ads,183,10,6.54098,5.63519,7.33462
+5,Music,ads_per_10min,294,8,3.87941,3.52156,4.26389
+5,Music,impressions,294,8,3.30887,2.92725,3.64276
+5,Music,watch_loss_pct,294,8,13.7234,12.9837,14.3674
+5,Music,n_ads,294,8,6.69048,5.92754,7.39757
+5,Music analysis,ads_per_10min,135,8,3.7532,3.2166,4.27441
+5,Music analysis,impressions,135,8,3.4649,3.00389,3.84047
+5,Music analysis,watch_loss_pct,135,8,14.0062,13.0043,15.107
+5,Music analysis,n_ads,135,8,6.98519,6.11721,7.68095
+5,News & commentary,ads_per_10min,195,10,3.86303,3.42571,4.29909
+5,News & commentary,impressions,195,10,3.37212,2.96219,3.72256
+5,News & commentary,watch_loss_pct,195,10,13.2766,12.0137,14.6226
+5,News & commentary,n_ads,195,10,6.74872,5.81818,7.51671
+5,Science,ads_per_10min,750,16,3.63311,3.28045,3.95432
+5,Science,impressions,750,16,3.57166,3.37065,3.7988
+5,Science,watch_loss_pct,750,16,13.8542,13.5525,14.1329
+5,Science,n_ads,750,16,7.14933,6.77156,7.52197
+5,Sports,ads_per_10min,172,8,3.07102,2.16472,4.04974
+5,Sports,impressions,172,8,3.73634,3.05887,4.33556
+5,Sports,watch_loss_pct,172,8,14.1835,12.7089,15.1544
+5,Sports,n_ads,172,8,6.94767,5.94855,7.72501
+5,Tech,ads_per_10min,587,14,4.06462,3.66049,4.36898
+5,Tech,impressions,587,14,3.19228,2.87591,3.51622
+5,Tech,watch_loss_pct,587,14,13.2235,12.5259,13.9627
+5,Tech,n_ads,587,14,6.44293,5.79919,7.07188
+5,Travel,ads_per_10min,208,9,2.63323,2.13644,3.1118
+5,Travel,impressions,208,9,4.15542,3.96252,4.37195
+5,Travel,watch_loss_pct,208,9,13.5022,12.9102,14.1732
+5,Travel,n_ads,208,9,7.91346,7.80603,8
+5,Video essays,ads_per_10min,340,8,3.39987,2.62944,4.25408
+5,Video essays,impressions,340,8,3.58111,2.84697,4.1023
+5,Video essays,watch_loss_pct,340,8,13.0728,11.8297,13.7321
+5,Video essays,n_ads,340,8,6.91471,5.4849,7.83418
+5,Vlog & lifestyle,ads_per_10min,438,9,3.58038,2.96996,4.11543
+5,Vlog & lifestyle,impressions,438,9,3.60715,3.28694,3.99753
+5,Vlog & lifestyle,watch_loss_pct,438,9,13.8382,13.2849,14.4067
+5,Vlog & lifestyle,n_ads,438,9,7.16895,6.66353,7.76437
+10,all,ads_per_10min,7500,214,3.51657,3.41165,3.61804
+10,all,impressions,7500,214,3.46633,3.38673,3.54452
+10,all,watch_loss_pct,7500,214,11.3578,11.2126,11.4952
+10,all,n_ads,7500,214,6.98133,6.82835,7.12545
+10,Beauty & fashion,ads_per_10min,139,8,3.42882,2.81477,3.9225
+10,Beauty & fashion,impressions,139,8,3.52851,3.15892,3.89862
+10,Beauty & fashion,watch_loss_pct,139,8,11.3419,10.8991,11.7467
+10,Beauty & fashion,n_ads,139,8,7.21583,6.52313,7.74568
+10,Cars,ads_per_10min,414,11,3.46955,3.12832,3.72716
+10,Cars,impressions,414,11,3.63107,3.4844,3.78982
+10,Cars,watch_loss_pct,414,11,11.3172,10.7173,11.8567
+10,Cars,n_ads,414,11,7.39614,7.12924,7.69533
+10,Comedy & sketch,ads_per_10min,151,9,3.24366,2.57565,3.75623
+10,Comedy & sketch,impressions,151,9,3.61085,3.25974,4.01429
+10,Comedy & sketch,watch_loss_pct,151,9,11.2692,10.533,11.9729
+10,Comedy & sketch,n_ads,151,9,7.19868,6.58702,7.78126
+10,Education & how-to,ads_per_10min,181,12,3.7878,3.53088,4.09405
+10,Education & how-to,impressions,181,12,3.25515,2.91874,3.5027
+10,Education & how-to,watch_loss_pct,181,12,11.2356,10.3657,11.8376
+10,Education & how-to,n_ads,181,12,6.65193,5.86695,7.20653
+10,Engineering & making,ads_per_10min,527,11,3.89898,3.70096,4.08228
+10,Engineering & making,impressions,527,11,3.25967,3.05122,3.46338
+10,Engineering & making,watch_loss_pct,527,11,11.4975,11.1125,11.8732
+10,Engineering & making,n_ads,527,11,6.74383,6.29571,7.17566
+10,Entertainment,ads_per_10min,586,12,3.28177,2.83668,3.71191
+10,Entertainment,impressions,586,12,3.61943,3.26127,3.91043
+10,Entertainment,watch_loss_pct,586,12,11.6057,10.8798,12.2176
+10,Entertainment,n_ads,586,12,7.30205,6.5532,7.78867
+10,Finance & business,ads_per_10min,578,12,3.36195,2.97777,3.74994
+10,Finance & business,impressions,578,12,3.71518,3.52963,3.89224
+10,Finance & business,watch_loss_pct,578,12,11.7887,11.2681,12.3711
+10,Finance & business,n_ads,578,12,7.52768,7.29633,7.73269
+10,Fitness & health,ads_per_10min,361,10,3.86222,3.6034,4.10063
+10,Fitness & health,impressions,361,10,3.24843,3.01124,3.47727
+10,Fitness & health,watch_loss_pct,361,10,11.8077,11.3978,12.3216
+10,Fitness & health,n_ads,361,10,6.70083,6.22481,7.14743
+10,Food,ads_per_10min,359,8,3.45452,2.81162,4.16229
+10,Food,impressions,359,8,3.55351,3.04473,3.9044
+10,Food,watch_loss_pct,359,8,11.9577,11.3532,12.333
+10,Food,n_ads,359,8,7.15042,6.20744,7.76542
+10,Gaming,ads_per_10min,549,11,3.28357,2.86499,3.71301
+10,Gaming,impressions,549,11,3.53967,3.17406,3.86537
+10,Gaming,watch_loss_pct,549,11,10.8546,10.1624,11.4647
+10,Gaming,n_ads,549,11,6.98179,6.25227,7.59364
+10,History & geography,ads_per_10min,353,10,3.36615,2.89134,3.83272
+10,History & geography,impressions,353,10,3.62784,3.22195,3.95715
+10,History & geography,watch_loss_pct,353,10,11.2596,10.378,12.0671
+10,History & geography,n_ads,353,10,7.21813,6.44575,7.71239
+10,Kids-safe science,ads_per_10min,183,10,3.86213,3.40591,4.32268
+10,Kids-safe science,impressions,183,10,3.16018,2.71833,3.54574
+10,Kids-safe science,watch_loss_pct,183,10,11.1831,10.6201,11.7372
+10,Kids-safe science,n_ads,183,10,6.42623,5.52501,7.21604
+10,Music,ads_per_10min,294,8,3.77508,3.39702,4.16393
+10,Music,impressions,294,8,3.20512,2.83403,3.5173
+10,Music,watch_loss_pct,294,8,11.3144,10.7895,11.7374
+10,Music,n_ads,294,8,6.53401,5.78961,7.24433
+10,Music analysis,ads_per_10min,135,8,3.64763,3.15547,4.14512
+10,Music analysis,impressions,135,8,3.34882,2.90289,3.72385
+10,Music analysis,watch_loss_pct,135,8,11.1891,10.4572,11.9692
+10,Music analysis,n_ads,135,8,6.81481,5.95234,7.51035
+10,News & commentary,ads_per_10min,195,10,3.79401,3.36557,4.22773
+10,News & commentary,impressions,195,10,3.28712,2.87973,3.63429
+10,News & commentary,watch_loss_pct,195,10,11.3437,10.1512,12.6291
+10,News & commentary,n_ads,195,10,6.64615,5.74802,7.37654
+10,Science,ads_per_10min,750,16,3.54769,3.22655,3.83901
+10,Science,impressions,750,16,3.46917,3.26327,3.70549
+10,Science,watch_loss_pct,750,16,11.4653,11.1915,11.7439
+10,Science,n_ads,750,16,7.01867,6.61282,7.43513
+10,Sports,ads_per_10min,172,8,2.99086,2.13824,3.91376
+10,Sports,impressions,172,8,3.62672,2.94883,4.2355
+10,Sports,watch_loss_pct,172,8,11.6868,10.468,12.6852
+10,Sports,n_ads,172,8,6.8314,5.81959,7.63816
+10,Tech,ads_per_10min,587,14,3.96211,3.58646,4.26185
+10,Tech,impressions,587,14,3.09404,2.77925,3.41865
+10,Tech,watch_loss_pct,587,14,11.0058,10.5121,11.5465
+10,Tech,n_ads,587,14,6.2862,5.64993,6.91041
+10,Travel,ads_per_10min,208,9,2.60153,2.13006,3.04869
+10,Travel,impressions,208,9,4.06467,3.86348,4.28693
+10,Travel,watch_loss_pct,208,9,11.3423,10.8833,11.8763
+10,Travel,n_ads,208,9,7.86058,7.68961,7.99115
+10,Video essays,ads_per_10min,340,8,3.34312,2.60049,4.16582
+10,Video essays,impressions,340,8,3.48159,2.76465,3.99537
+10,Video essays,watch_loss_pct,340,8,10.7085,9.674,11.273
+10,Video essays,n_ads,340,8,6.82647,5.41509,7.75933
+10,Vlog & lifestyle,ads_per_10min,438,9,3.45161,2.90988,3.9152
+10,Vlog & lifestyle,impressions,438,9,3.48415,3.14705,3.8934
+10,Vlog & lifestyle,watch_loss_pct,438,9,11.0907,10.8054,11.3707
+10,Vlog & lifestyle,n_ads,438,9,6.97489,6.3871,7.6808
+20,all,ads_per_10min,7500,214,3.12621,3.05203,3.19603
+20,all,impressions,7500,214,3.15201,3.06491,3.23785
+20,all,watch_loss_pct,7500,214,7.56868,7.42752,7.71691
+20,all,n_ads,7500,214,6.4068,6.2323,6.58265
+20,Beauty & fashion,ads_per_10min,139,8,3.10168,2.6289,3.47948
+20,Beauty & fashion,impressions,139,8,3.24651,2.85634,3.63533
+20,Beauty & fashion,watch_loss_pct,139,8,7.91061,7.31926,8.39412
+20,Beauty & fashion,n_ads,139,8,6.67626,5.88609,7.40047
+20,Cars,ads_per_10min,414,11,3.10599,2.88974,3.267
+20,Cars,impressions,414,11,3.32675,3.13485,3.53048
+20,Cars,watch_loss_pct,414,11,7.59741,7.29174,7.85388
+20,Cars,n_ads,414,11,6.80676,6.38667,7.27701
+20,Comedy & sketch,ads_per_10min,151,9,2.92953,2.42701,3.2911
+20,Comedy & sketch,impressions,151,9,3.33198,2.96783,3.74784
+20,Comedy & sketch,watch_loss_pct,151,9,7.93612,7.37405,8.55615
+20,Comedy & sketch,n_ads,151,9,6.72848,5.99967,7.50751
+20,Education & how-to,ads_per_10min,181,12,3.31575,3.1365,3.54234
+20,Education & how-to,impressions,181,12,2.92216,2.57565,3.1743
+20,Education & how-to,watch_loss_pct,181,12,7.24667,6.53,7.77981
+20,Education & how-to,n_ads,181,12,5.96685,5.17878,6.53575
+20,Engineering & making,ads_per_10min,527,11,3.39186,3.2662,3.50715
+20,Engineering & making,impressions,527,11,2.91758,2.69646,3.13783
+20,Engineering & making,watch_loss_pct,527,11,7.37863,6.91303,7.85164
+20,Engineering & making,n_ads,527,11,5.97913,5.51095,6.45293
+20,Entertainment,ads_per_10min,586,12,2.96187,2.61764,3.24715
+20,Entertainment,impressions,586,12,3.33032,2.93825,3.62723
+20,Entertainment,watch_loss_pct,586,12,8.15388,7.25706,8.84998
+20,Entertainment,n_ads,586,12,6.82765,5.99502,7.44295
+20,Finance & business,ads_per_10min,578,12,3.01414,2.75183,3.26804
+20,Finance & business,impressions,578,12,3.39605,3.15157,3.61658
+20,Finance & business,watch_loss_pct,578,12,7.91113,7.51131,8.22572
+20,Finance & business,n_ads,578,12,6.9308,6.46129,7.33832
+20,Fitness & health,ads_per_10min,361,10,3.34586,3.18343,3.49551
+20,Fitness & health,impressions,361,10,2.89613,2.63857,3.14977
+20,Fitness & health,watch_loss_pct,361,10,7.55465,6.97721,8.12515
+20,Fitness & health,n_ads,361,10,5.94183,5.40543,6.45503
+20,Food,ads_per_10min,359,8,3.05324,2.57859,3.51539
+20,Food,impressions,359,8,3.20132,2.64154,3.57108
+20,Food,watch_loss_pct,359,8,7.72724,6.62039,8.65117
+20,Food,n_ads,359,8,6.55153,5.3513,7.34081
+20,Gaming,ads_per_10min,549,11,2.9754,2.67187,3.29404
+20,Gaming,impressions,549,11,3.24094,2.86169,3.57591
+20,Gaming,watch_loss_pct,549,11,7.30892,6.74952,7.77509
+20,Gaming,n_ads,549,11,6.54645,5.76034,7.25047
+20,History & geography,ads_per_10min,353,10,3.03439,2.71877,3.3491
+20,History & geography,impressions,353,10,3.33656,2.8964,3.71985
+20,History & geography,watch_loss_pct,353,10,7.74535,6.94237,8.29944
+20,History & geography,n_ads,353,10,6.71388,5.86656,7.40085
+20,Kids-safe science,ads_per_10min,183,10,3.33498,3.04237,3.62921
+20,Kids-safe science,impressions,183,10,2.80985,2.33105,3.24847
+20,Kids-safe science,watch_loss_pct,183,10,6.85365,5.96435,7.71438
+20,Kids-safe science,n_ads,183,10,5.72678,4.70413,6.64122
+20,Music,ads_per_10min,294,8,3.32509,3.04191,3.59131
+20,Music,impressions,294,8,2.88589,2.48753,3.26005
+20,Music,watch_loss_pct,294,8,7.44924,6.65172,8.47482
+20,Music,n_ads,294,8,5.92177,5.07477,6.72189
+20,Music analysis,ads_per_10min,135,8,3.21789,2.92508,3.54606
+20,Music analysis,impressions,135,8,3.03725,2.54874,3.45825
+20,Music analysis,watch_loss_pct,135,8,7.33631,6.63991,7.93684
+20,Music analysis,n_ads,135,8,6.20741,5.1999,7.08727
+20,News & commentary,ads_per_10min,195,10,3.29549,3.02939,3.59878
+20,News & commentary,impressions,195,10,2.94095,2.53129,3.30243
+20,News & commentary,watch_loss_pct,195,10,7.2011,6.43536,7.8879
+20,News & commentary,n_ads,195,10,5.95897,5.04538,6.76047
+20,Science,ads_per_10min,750,16,3.16185,2.9456,3.35991
+20,Science,impressions,750,16,3.16746,2.93422,3.42303
+20,Science,watch_loss_pct,750,16,7.81951,7.44629,8.21618
+20,Science,n_ads,750,16,6.44133,5.94668,6.97397
+20,Sports,ads_per_10min,172,8,2.71402,2.01574,3.46697
+20,Sports,impressions,172,8,3.2769,2.63983,3.84861
+20,Sports,watch_loss_pct,172,8,7.50803,6.8473,8.12425
+20,Sports,n_ads,172,8,6.46512,5.30085,7.47718
+20,Tech,ads_per_10min,587,14,3.41654,3.16499,3.62283
+20,Tech,impressions,587,14,2.74055,2.41238,3.09635
+20,Tech,watch_loss_pct,587,14,6.74091,6.22661,7.23299
+20,Tech,n_ads,587,14,5.55026,4.85599,6.28125
+20,Travel,ads_per_10min,208,9,2.50027,2.11049,2.84954
+20,Travel,impressions,208,9,3.82681,3.61522,4.05003
+20,Travel,watch_loss_pct,208,9,8.48108,8.14116,8.76902
+20,Travel,n_ads,208,9,7.67788,7.33152,7.96226
+20,Video essays,ads_per_10min,340,8,3.03316,2.46643,3.63653
+20,Video essays,impressions,340,8,3.20214,2.44109,3.72152
+20,Video essays,watch_loss_pct,340,8,7.43941,6.30774,8.2456
+20,Video essays,n_ads,340,8,6.40294,4.82382,7.47881
+20,Vlog & lifestyle,ads_per_10min,438,9,3.08935,2.73335,3.41083
+20,Vlog & lifestyle,impressions,438,9,3.1891,2.80975,3.64711
+20,Vlog & lifestyle,watch_loss_pct,438,9,7.48299,6.92755,8.05886
+20,Vlog & lifestyle,n_ads,438,9,6.45205,5.68391,7.37173
+50,all,ads_per_10min,7500,214,2.40233,2.364,2.44021
+50,all,impressions,7500,214,2.40334,2.31787,2.48827
+50,all,watch_loss_pct,7500,214,3.57951,3.46364,3.69717
+50,all,n_ads,7500,214,5.1508,4.96405,5.34401
+50,Beauty & fashion,ads_per_10min,139,8,2.36138,2.13427,2.56677
+50,Beauty & fashion,impressions,139,8,2.44053,2.06037,2.88162
+50,Beauty & fashion,watch_loss_pct,139,8,3.55083,3.04108,4.14592
+50,Beauty & fashion,n_ads,139,8,5.30216,4.41332,6.32981
+50,Cars,ads_per_10min,414,11,2.44685,2.33098,2.52944
+50,Cars,impressions,414,11,2.62458,2.39936,2.86938
+50,Cars,watch_loss_pct,414,11,3.94757,3.60304,4.32371
+50,Cars,n_ads,414,11,5.52415,5.02303,6.09719
+50,Comedy & sketch,ads_per_10min,151,9,2.2593,2.0395,2.42071
+50,Comedy & sketch,impressions,151,9,2.5458,2.13726,3.02279
+50,Comedy & sketch,watch_loss_pct,151,9,3.72514,3.10843,4.4109
+50,Comedy & sketch,n_ads,151,9,5.5298,4.59768,6.6739
+50,Education & how-to,ads_per_10min,181,12,2.44776,2.32062,2.59793
+50,Education & how-to,impressions,181,12,2.13148,1.84826,2.36419
+50,Education & how-to,watch_loss_pct,181,12,3.11584,2.71301,3.46623
+50,Education & how-to,n_ads,181,12,4.55801,3.92299,5.04146
+50,Engineering & making,ads_per_10min,527,11,2.52439,2.43881,2.60241
+50,Engineering & making,impressions,527,11,2.14379,1.94942,2.34733
+50,Engineering & making,watch_loss_pct,527,11,3.26624,2.95271,3.61204
+50,Engineering & making,n_ads,527,11,4.53131,4.11849,4.95423
+50,Entertainment,ads_per_10min,586,12,2.27741,2.11324,2.44027
+50,Entertainment,impressions,586,12,2.49475,2.14735,2.82534
+50,Entertainment,watch_loss_pct,586,12,3.70916,3.22383,4.19325
+50,Entertainment,n_ads,586,12,5.48976,4.67858,6.27892
+50,Finance & business,ads_per_10min,578,12,2.37737,2.26895,2.48566
+50,Finance & business,impressions,578,12,2.66903,2.39213,2.92809
+50,Finance & business,watch_loss_pct,578,12,4.00717,3.62836,4.36824
+50,Finance & business,n_ads,578,12,5.66609,5.02359,6.29281
+50,Fitness & health,ads_per_10min,361,10,2.44698,2.33865,2.5596
+50,Fitness & health,impressions,361,10,2.07842,1.87104,2.28111
+50,Fitness & health,watch_loss_pct,361,10,3.14859,2.8559,3.46276
+50,Fitness & health,n_ads,361,10,4.45983,4.01121,4.91717
+50,Food,ads_per_10min,359,8,2.34267,2.1178,2.58282
+50,Food,impressions,359,8,2.44039,1.91526,2.86907
+50,Food,watch_loss_pct,359,8,3.62672,2.87588,4.15906
+50,Food,n_ads,359,8,5.2507,3.97166,6.30786
+50,Gaming,ads_per_10min,549,11,2.36986,2.20286,2.54183
+50,Gaming,impressions,549,11,2.57424,2.21588,2.91032
+50,Gaming,watch_loss_pct,549,11,3.81635,3.34575,4.26012
+50,Gaming,n_ads,549,11,5.51002,4.71246,6.27088
+50,History & geography,ads_per_10min,353,10,2.39798,2.2406,2.57132
+50,History & geography,impressions,353,10,2.61594,2.17064,3.05009
+50,History & geography,watch_loss_pct,353,10,3.92784,3.29716,4.49282
+50,History & geography,n_ads,353,10,5.54391,4.55549,6.42267
+50,Kids-safe science,ads_per_10min,183,10,2.56157,2.40804,2.70392
+50,Kids-safe science,impressions,183,10,2.13044,1.68032,2.52729
+50,Kids-safe science,watch_loss_pct,183,10,3.21223,2.54968,3.81979
+50,Kids-safe science,n_ads,183,10,4.55738,3.55519,5.45853
+50,Music,ads_per_10min,294,8,2.44925,2.31318,2.57558
+50,Music,impressions,294,8,2.0988,1.73249,2.40577
+50,Music,watch_loss_pct,294,8,3.13759,2.5454,3.64597
+50,Music,n_ads,294,8,4.53741,3.72958,5.19848
+50,Music analysis,ads_per_10min,135,8,2.44852,2.30977,2.60484
+50,Music analysis,impressions,135,8,2.30001,1.82305,2.75074
+50,Music analysis,watch_loss_pct,135,8,3.41986,2.73815,4.14773
+50,Music analysis,n_ads,135,8,4.93333,3.89979,5.91651
+50,News & commentary,ads_per_10min,195,10,2.51561,2.36315,2.70023
+50,News & commentary,impressions,195,10,2.20362,1.8605,2.52745
+50,News & commentary,watch_loss_pct,195,10,3.24556,2.77656,3.70434
+50,News & commentary,n_ads,195,10,4.68718,3.86311,5.44308
+50,Science,ads_per_10min,750,16,2.37049,2.26612,2.46387
+50,Science,impressions,750,16,2.35307,2.10208,2.63696
+50,Science,watch_loss_pct,750,16,3.52743,3.14214,3.94849
+50,Science,n_ads,750,16,5.048,4.49874,5.67861
+50,Sports,ads_per_10min,172,8,2.14198,1.79106,2.50842
+50,Sports,impressions,172,8,2.56893,1.88081,3.17436
+50,Sports,watch_loss_pct,172,8,3.48904,2.64727,4.19208
+50,Sports,n_ads,172,8,5.67442,4.03552,7.13227
+50,Tech,ads_per_10min,587,14,2.60331,2.48747,2.71306
+50,Tech,impressions,587,14,2.07886,1.75693,2.45236
+50,Tech,watch_loss_pct,587,14,3.18564,2.70608,3.73114
+50,Tech,n_ads,587,14,4.36286,3.66931,5.1611
+50,Travel,ads_per_10min,208,9,2.07477,1.90136,2.21272
+50,Travel,impressions,208,9,3.03625,2.72762,3.33935
+50,Travel,watch_loss_pct,208,9,4.34366,4.06911,4.58696
+50,Travel,n_ads,208,9,6.69231,5.95716,7.43175
+50,Video essays,ads_per_10min,340,8,2.37237,2.07345,2.69455
+50,Video essays,impressions,340,8,2.48909,1.7719,3.02098
+50,Video essays,watch_loss_pct,340,8,3.64322,2.7667,4.26407
+50,Video essays,n_ads,340,8,5.33824,3.72724,6.60686
+50,Vlog & lifestyle,ads_per_10min,438,9,2.41678,2.2403,2.57247
+50,Vlog & lifestyle,impressions,438,9,2.46487,2.07302,2.92905
+50,Vlog & lifestyle,watch_loss_pct,438,9,3.64826,3.09602,4.30236
+50,Vlog & lifestyle,n_ads,438,9,5.27854,4.38311,6.30034
+100,all,ads_per_10min,7500,214,1.57922,1.55598,1.60347
+100,all,impressions,7500,214,1.4553,1.3979,1.51558
+100,all,watch_loss_pct,7500,214,1.23379,1.17912,1.29021
+100,all,n_ads,7500,214,3.4316,3.29628,3.57515
+100,Beauty & fashion,ads_per_10min,139,8,1.60696,1.45554,1.74821
+100,Beauty & fashion,impressions,139,8,1.55924,1.25341,1.86768
+100,Beauty & fashion,watch_loss_pct,139,8,1.32457,1.01991,1.61125
+100,Beauty & fashion,n_ads,139,8,3.66187,2.90515,4.44185
+100,Cars,ads_per_10min,414,11,1.56673,1.51177,1.6256
+100,Cars,impressions,414,11,1.54054,1.37774,1.75161
+100,Cars,watch_loss_pct,414,11,1.30097,1.14038,1.49915
+100,Cars,n_ads,414,11,3.57488,3.21916,4.05363
+100,Comedy & sketch,ads_per_10min,151,9,1.5424,1.37796,1.65973
+100,Comedy & sketch,impressions,151,9,1.58787,1.33339,1.88546
+100,Comedy & sketch,watch_loss_pct,151,9,1.33113,1.11157,1.57722
+100,Comedy & sketch,n_ads,151,9,3.76159,3.14275,4.54388
+100,Education & how-to,ads_per_10min,181,12,1.65659,1.58055,1.74826
+100,Education & how-to,impressions,181,12,1.33613,1.12859,1.51377
+100,Education & how-to,watch_loss_pct,181,12,1.15892,0.961019,1.35509
+100,Education & how-to,n_ads,181,12,3.13812,2.64761,3.53567
+100,Engineering & making,ads_per_10min,527,11,1.65863,1.58706,1.73259
+100,Engineering & making,impressions,527,11,1.26177,1.1458,1.37689
+100,Engineering & making,watch_loss_pct,527,11,1.0431,0.936224,1.14813
+100,Engineering & making,n_ads,527,11,2.96395,2.7035,3.23219
+100,Entertainment,ads_per_10min,586,12,1.50166,1.40361,1.62623
+100,Entertainment,impressions,586,12,1.52747,1.28086,1.81248
+100,Entertainment,watch_loss_pct,586,12,1.26783,1.04929,1.52795
+100,Entertainment,n_ads,586,12,3.67918,3.07799,4.36494
+100,Finance & business,ads_per_10min,578,12,1.54892,1.48637,1.61379
+100,Finance & business,impressions,578,12,1.60686,1.4126,1.78983
+100,Finance & business,watch_loss_pct,578,12,1.3887,1.20378,1.55873
+100,Finance & business,n_ads,578,12,3.73183,3.26586,4.1719
+100,Fitness & health,ads_per_10min,361,10,1.62629,1.51151,1.72911
+100,Fitness & health,impressions,361,10,1.25605,1.12461,1.40828
+100,Fitness & health,watch_loss_pct,361,10,1.08096,0.963505,1.22344
+100,Fitness & health,n_ads,361,10,2.95291,2.65918,3.30449
+100,Food,ads_per_10min,359,8,1.5276,1.39506,1.69366
+100,Food,impressions,359,8,1.464,1.13161,1.78945
+100,Food,watch_loss_pct,359,8,1.24846,0.952211,1.53093
+100,Food,n_ads,359,8,3.46518,2.652,4.27294
+100,Gaming,ads_per_10min,549,11,1.53344,1.45149,1.61657
+100,Gaming,impressions,549,11,1.55852,1.30284,1.79646
+100,Gaming,watch_loss_pct,549,11,1.32543,1.10112,1.5343
+100,Gaming,n_ads,549,11,3.6612,3.05896,4.25307
+100,History & geography,ads_per_10min,353,10,1.57758,1.48274,1.70131
+100,History & geography,impressions,353,10,1.58538,1.30503,1.86941
+100,History & geography,watch_loss_pct,353,10,1.38728,1.13282,1.66076
+100,History & geography,n_ads,353,10,3.69688,3.04533,4.34546
+100,Kids-safe science,ads_per_10min,183,10,1.69033,1.56062,1.81915
+100,Kids-safe science,impressions,183,10,1.26888,1.00502,1.52091
+100,Kids-safe science,watch_loss_pct,183,10,1.04741,0.831223,1.25501
+100,Kids-safe science,n_ads,183,10,2.97814,2.37327,3.57047
+100,Music,ads_per_10min,294,8,1.60261,1.48264,1.71302
+100,Music,impressions,294,8,1.2431,1.01566,1.45291
+100,Music,watch_loss_pct,294,8,1.01538,0.812294,1.19258
+100,Music,n_ads,294,8,2.97959,2.44261,3.49886
+100,Music analysis,ads_per_10min,135,8,1.60786,1.49092,1.72258
+100,Music analysis,impressions,135,8,1.36744,1.06536,1.6448
+100,Music analysis,watch_loss_pct,135,8,1.1221,0.856274,1.37286
+100,Music analysis,n_ads,135,8,3.24444,2.55219,3.89134
+100,News & commentary,ads_per_10min,195,10,1.67145,1.56879,1.77652
+100,News & commentary,impressions,195,10,1.34856,1.08133,1.59799
+100,News & commentary,watch_loss_pct,195,10,1.15871,0.936922,1.38567
+100,News & commentary,n_ads,195,10,3.14872,2.52847,3.73793
+100,Science,ads_per_10min,750,16,1.5294,1.44856,1.6096
+100,Science,impressions,750,16,1.39558,1.23349,1.57626
+100,Science,watch_loss_pct,750,16,1.17331,1.02222,1.3365
+100,Science,n_ads,750,16,3.30933,2.93393,3.74097
+100,Sports,ads_per_10min,172,8,1.47041,1.32092,1.62963
+100,Sports,impressions,172,8,1.73325,1.16434,2.25167
+100,Sports,watch_loss_pct,172,8,1.49261,0.987147,1.98182
+100,Sports,n_ads,172,8,4.17442,2.77749,5.46925
+100,Tech,ads_per_10min,587,14,1.69703,1.60566,1.79382
+100,Tech,impressions,587,14,1.21195,1.02813,1.43756
+100,Tech,watch_loss_pct,587,14,1.02256,0.867192,1.21631
+100,Tech,n_ads,587,14,2.84668,2.40971,3.3579
+100,Travel,ads_per_10min,208,9,1.41848,1.33329,1.49568
+100,Travel,impressions,208,9,1.95642,1.69896,2.24716
+100,Travel,watch_loss_pct,208,9,1.65936,1.42385,1.93298
+100,Travel,n_ads,208,9,4.65865,4.03378,5.34596
+100,Video essays,ads_per_10min,340,8,1.57535,1.42871,1.76491
+100,Video essays,impressions,340,8,1.53559,1.05079,1.97459
+100,Video essays,watch_loss_pct,340,8,1.33105,0.919626,1.71695
+100,Video essays,n_ads,340,8,3.64118,2.47208,4.7066
+100,Vlog & lifestyle,ads_per_10min,438,9,1.6109,1.50953,1.69656
+100,Vlog & lifestyle,impressions,438,9,1.51837,1.24699,1.83537
+100,Vlog & lifestyle,watch_loss_pct,438,9,1.29338,1.03956,1.59137
+100,Vlog & lifestyle,n_ads,438,9,3.56393,2.92285,4.3131
+200,all,ads_per_10min,7500,214,0.886239,0.87277,0.900538
+200,all,impressions,7500,214,0.735438,0.706529,0.765146
+200,all,watch_loss_pct,7500,214,0.296402,0.282552,0.31058
+200,all,n_ads,7500,214,1.92947,1.85447,2.00492
+200,Beauty & fashion,ads_per_10min,139,8,0.920507,0.859039,0.966746
+200,Beauty & fashion,impressions,139,8,0.819737,0.640971,1.00719
+200,Beauty & fashion,watch_loss_pct,139,8,0.347283,0.255747,0.442654
+200,Beauty & fashion,n_ads,139,8,2.13669,1.67745,2.63419
+200,Cars,ads_per_10min,414,11,0.891212,0.855099,0.930557
+200,Cars,impressions,414,11,0.792787,0.703414,0.904972
+200,Cars,watch_loss_pct,414,11,0.326586,0.282287,0.383918
+200,Cars,n_ads,414,11,2.06039,1.84023,2.34001
+200,Comedy & sketch,ads_per_10min,151,9,0.898269,0.771672,1.0029
+200,Comedy & sketch,impressions,151,9,0.835776,0.726412,0.9713
+200,Comedy & sketch,watch_loss_pct,151,9,0.344275,0.299638,0.39264
+200,Comedy & sketch,n_ads,151,9,2.17881,1.88566,2.53965
+200,Education & how-to,ads_per_10min,181,12,0.924736,0.855178,0.98807
+200,Education & how-to,impressions,181,12,0.650873,0.543506,0.728022
+200,Education & how-to,watch_loss_pct,181,12,0.262994,0.21426,0.30146
+200,Education & how-to,n_ads,181,12,1.71823,1.44338,1.91483
+200,Engineering & making,ads_per_10min,527,11,0.928552,0.913446,0.948817
+200,Engineering & making,impressions,527,11,0.642486,0.569498,0.715967
+200,Engineering & making,watch_loss_pct,527,11,0.247462,0.207225,0.286679
+200,Engineering & making,n_ads,527,11,1.68311,1.50298,1.86693
+200,Entertainment,ads_per_10min,586,12,0.861823,0.804274,0.937841
+200,Entertainment,impressions,586,12,0.800231,0.678979,0.939643
+200,Entertainment,watch_loss_pct,586,12,0.322709,0.267414,0.383174
+200,Entertainment,n_ads,586,12,2.10922,1.79256,2.48038
+200,Finance & business,ads_per_10min,578,12,0.84886,0.804429,0.895067
+200,Finance & business,impressions,578,12,0.786815,0.693892,0.875685
+200,Finance & business,watch_loss_pct,578,12,0.331274,0.289953,0.371028
+200,Finance & business,n_ads,578,12,2.04671,1.7985,2.28052
+200,Fitness & health,ads_per_10min,361,10,0.887872,0.830792,0.930622
+200,Fitness & health,impressions,361,10,0.613009,0.546229,0.686678
+200,Fitness & health,watch_loss_pct,361,10,0.2416,0.212697,0.277959
+200,Fitness & health,n_ads,361,10,1.62327,1.44724,1.81771
+200,Food,ads_per_10min,359,8,0.854297,0.773682,0.964714
+200,Food,impressions,359,8,0.743467,0.5685,0.919316
+200,Food,watch_loss_pct,359,8,0.310785,0.234367,0.387711
+200,Food,n_ads,359,8,1.94986,1.49056,2.41866
+200,Gaming,ads_per_10min,549,11,0.864195,0.818109,0.911501
+200,Gaming,impressions,549,11,0.788596,0.650173,0.92342
+200,Gaming,watch_loss_pct,549,11,0.314706,0.243257,0.384099
+200,Gaming,n_ads,549,11,2.07104,1.71324,2.4253
+200,History & geography,ads_per_10min,353,10,0.868039,0.817385,0.933271
+200,History & geography,impressions,353,10,0.785488,0.644838,0.919004
+200,History & geography,watch_loss_pct,353,10,0.335844,0.267079,0.405357
+200,History & geography,n_ads,353,10,2.04816,1.68551,2.38316
+200,Kids-safe science,ads_per_10min,183,10,0.951369,0.89926,1.01602
+200,Kids-safe science,impressions,183,10,0.650617,0.490826,0.812337
+200,Kids-safe science,watch_loss_pct,183,10,0.251188,0.170939,0.333664
+200,Kids-safe science,n_ads,183,10,1.71038,1.30516,2.12231
+200,Music,ads_per_10min,294,8,0.932762,0.856021,1.00627
+200,Music,impressions,294,8,0.660547,0.55009,0.780515
+200,Music,watch_loss_pct,294,8,0.255484,0.201764,0.309073
+200,Music,n_ads,294,8,1.7415,1.45894,2.046
+200,Music analysis,ads_per_10min,135,8,0.940703,0.889175,0.993879
+200,Music analysis,impressions,135,8,0.726766,0.567838,0.884612
+200,Music analysis,watch_loss_pct,135,8,0.288998,0.208613,0.365102
+200,Music analysis,n_ads,135,8,1.91111,1.49982,2.30895
+200,News & commentary,ads_per_10min,195,10,0.913934,0.852579,0.991333
+200,News & commentary,impressions,195,10,0.655603,0.531888,0.76783
+200,News & commentary,watch_loss_pct,195,10,0.26972,0.222487,0.314317
+200,News & commentary,n_ads,195,10,1.71282,1.39854,2
+200,Science,ads_per_10min,750,16,0.865938,0.825519,0.911709
+200,Science,impressions,750,16,0.707262,0.620323,0.799025
+200,Science,watch_loss_pct,750,16,0.275076,0.232801,0.320275
+200,Science,n_ads,750,16,1.868,1.63962,2.10955
+200,Sports,ads_per_10min,172,8,0.794376,0.676122,0.923801
+200,Sports,impressions,172,8,0.828311,0.556818,1.08086
+200,Sports,watch_loss_pct,172,8,0.310877,0.204596,0.416215
+200,Sports,n_ads,172,8,2.21512,1.47411,2.89156
+200,Tech,ads_per_10min,587,14,0.957258,0.902083,1.00795
+200,Tech,impressions,587,14,0.609642,0.509675,0.72237
+200,Tech,watch_loss_pct,587,14,0.230084,0.188248,0.278313
+200,Tech,n_ads,587,14,1.60477,1.35459,1.89387
+200,Travel,ads_per_10min,208,9,0.791946,0.741471,0.832143
+200,Travel,impressions,208,9,0.997229,0.860923,1.13649
+200,Travel,watch_loss_pct,208,9,0.422118,0.365025,0.480435
+200,Travel,n_ads,208,9,2.59615,2.24056,2.96787
+200,Video essays,ads_per_10min,340,8,0.874533,0.790857,0.994294
+200,Video essays,impressions,340,8,0.762923,0.51007,0.976711
+200,Video essays,watch_loss_pct,340,8,0.317523,0.211306,0.406491
+200,Video essays,n_ads,340,8,2.00294,1.35046,2.5621
+200,Vlog & lifestyle,ads_per_10min,438,9,0.890786,0.830115,0.946873
+200,Vlog & lifestyle,impressions,438,9,0.758181,0.631964,0.907927
+200,Vlog & lifestyle,watch_loss_pct,438,9,0.309475,0.255383,0.374597
+200,Vlog & lifestyle,n_ads,438,9,1.97945,1.65139,2.36563

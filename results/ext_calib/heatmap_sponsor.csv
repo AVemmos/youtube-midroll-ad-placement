@@ -1,0 +1,23 @@
+stat,value
+"videos (first sponsor read with full 2-min windows; interior reads only, a selected subset)",817.0
+channels,85.0
+median replay level 2 min before (0-1 scale),0.16293902190834036
+median replay level inside read,0.13515936331847173
+median replay level first 30 s after read,0.4574909828028229
+median replay level 2 min after,0.26513748831635103
+median video mean level,0.19106365976485845
+share of videos inside < before_2m,0.605875152998776
+share of videos inside < after_2m,0.828641370869033
+share of videos after_30s > inside,0.9314565483476133
+channels with median(before_2m - inside) > 0,46.0
+channels with nonzero median (before),85.0
+sign test p on channel medians (before_2m - inside),0.5154257318839001
+"cluster-bootstrap 95% CI lo, mean(before_2m - inside)",0.010747330764317187
+"cluster-bootstrap 95% CI hi, mean(before_2m - inside)",0.04027828970070756
+channels with median(after_2m - inside) > 0,78.0
+channels with nonzero median (after),85.0
+sign test p on channel medians (after_2m - inside),2.7959374761947534e-16
+"cluster-bootstrap 95% CI lo, mean(after_2m - inside)",0.09529620494763677
+"cluster-bootstrap 95% CI hi, mean(after_2m - inside)",0.1429331335085269
+"Spearman(dip vs before, level 1 min after) [descriptive, video-level]",0.05233755195973102
+Spearman p [assumes independent videos; descriptive only],0.13499029819973632

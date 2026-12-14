@@ -1,0 +1,432 @@
+key,value,ci_lo,ci_hi,n_videos,n_channels,label,source_csv,row_filter
+n_videos,7500.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=videos
+n_channels,214.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=channels
+n_genres,21.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=genres
+orig_in_snap,168.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=original 168 in snapshot
+share_chapters,77.54666666666667,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=share with chapters (>=1 start after 0 s)
+share_sponsor,50.4,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=share with SponsorBlock sponsor segment
+dur_p10,10.233333333333333,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=duration_min p10
+dur_p50,20.266666666666666,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=duration_min p50
+dur_p90,40.86833333333334,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=duration_min p90
+subs_p50,3.9349999999999996,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=subscribers (per channel) p50
+subs_p10,0.8601,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=subscribers (per channel) p10
+subs_p90,18.389999999999997,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=subscribers (per channel) p90
+subs_n,210.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=subscribers (per channel) n
+views_p50,1.051104,,,,,measured,results/ext_scale/dataset_audit.csv,section=distribution; item=views p50
+skip_noheat,14.477157360406093,,,,,measured,results/ext_scale/dataset_audit.csv,section=skips; item=no heatmap | share of tried v3 videos
+skip_members,3.269035532994924,,,,,measured,results/ext_scale/dataset_audit.csv,section=skips; item=members-only | share of tried v3 videos
+tried_v3,4925.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=skips; item=tried v3 videos (saved v3 + skipped)
+from_big,3466.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=videos from videos_big (seed)
+new_v3,4034.0,,,,,measured,results/ext_scale/dataset_audit.csv,section=overall; item=videos new in v3
+skip_genre_min,3.214285714285714,,,,,measured,results/ext_scale/dataset_audit.csv,min over 'skips by genre' shares
+skip_genre_max,34.02061855670103,,,,,measured,results/ext_scale/dataset_audit.csv,max over 'skips by genre' shares
+handles,255,,,,,documented,notes/data_v3.md,Method: 255 handles
+per_channel_cap,60,,,,,documented,notes/data_v3.md,Method: until 60 have a heatmap
+snap_sha,788866f0665b33dd5b79739024b002374bf388fa26c0f22be385d1094e703729,,,,,documented,results/ext_scale/dataset_audit.csv,item=id sha256
+sb_any,4830.0,,,,,measured,results/ext_calib/v3/data_counts.csv,item=videos with >=1 SponsorBlock segment (sponsor or selfpromo)
+n_reads,5626.0,,,,,measured,results/ext_calib/v3/data_counts.csv,item=sponsor reads
+read_videos,3780.0,,,,,measured,results/ext_calib/v3/data_counts.csv,item=videos with >=1 sponsor read
+read_channels,178.0,,,,,measured,results/ext_calib/v3/data_counts.csv,item=channels with >=1 sponsor read
+transcripts_doc,104,,,,,documented,EXPANSION.md section 1,integrator count (not a round-2 CSV)
+reg_pre,0.1970899470899471,0.14223797439064498,0.2564320841791649,3780,178,measured,results/ext_calib/v3/regimes.csv,group=all; unit=first read per video; threshold_s=60.0
+reg_mid,0.5952380952380952,0.5293171856867989,0.6641192747533403,3780,178,measured,results/ext_calib/v3/regimes.csv,group=all; unit=first read per video; threshold_s=60.0
+reg_end,0.20767195767195767,0.146557334839795,0.2713807041451321,3780,178,measured,results/ext_calib/v3/regimes.csv,group=all; unit=first read per video; threshold_s=60.0
+end_short,0.3651685393258427,,,890,104,measured,results/ext_calib/v3/regimes.csv,group=dur_bin; level=8-15 min; unit=first read per video; threshold_s=60.0
+end_long,0.10124826629680998,,,1442,129,measured,results/ext_calib/v3/regimes.csv,group=dur_bin; level=25-60 min; unit=first read per video; threshold_s=60.0
+modal,0.8208994708994709,,,3780,178,measured,results/ext_calib/v3/choice_fits.csv,stage=1; param=share of videos in their channel's modal regime
+modal_perm,0.600784656084656,,,3780,178,measured,results/ext_calib/v3/choice_fits.csv,"stage=1; param=same, regimes permuted across videos (mean of 500)"
+chap_end,0.3532823010902343,0.29127342138309237,0.42023310699784794,2884,167,measured,results/ext_calib/v3/chapter_alignment.csv,sample=all reads in videos with chapters; boundary=chapter within 5 s of read end
+chap_end_chance,0.05340269079099977,0.046856877754581305,0.059846903270702856,2884,167,measured,results/ext_calib/v3/chapter_alignment.csv,sample=all reads in videos with chapters; boundary=chapter within 5 s of read end
+chap_start,0.15495244722802134,0.1256042648628918,0.18872403883879346,2884,167,measured,results/ext_calib/v3/chapter_alignment.csv,sample=all reads in videos with chapters; boundary=chapter within 5 s of read start
+chap_start_chance,0.058499420088146604,0.051960102064486195,0.06541405706332637,2884,167,measured,results/ext_calib/v3/chapter_alignment.csv,sample=all reads in videos with chapters; boundary=chapter within 5 s of read start
+spike,0.28691764356142635,0.26466156675639213,0.30736051701550066,2069,152,measured,results/ext_calib/v3/placebo.csv,sample=primary: two-sided baseline; outcome=spike; reference=within-video placebo (5 per read)
+dip,-0.14597768779105955,-0.19753417752544092,-0.09309397379746656,2069,152,measured,results/ext_calib/v3/placebo.csv,sample=primary: two-sided baseline; outcome=dip; reference=within-video placebo (5 per read)
+spike_noseg,0.28951514823597174,0.26683454299481363,0.30902233597720313,2076,152,measured,results/ext_calib/v3/placebo.csv,sample=primary: two-sided baseline; outcome=spike; reference=matched placebo in no-segment videos
+spike_ext,0.21462474035616044,0.17751082346419592,0.24784935846202474,2674,161,measured,results/ext_calib/v3/placebo.csv,sample=extended: one- or two-sided baseline; outcome=spike; reference=within-video placebo (5 per read)
+spike_reads,2140.0,,,2069,152,measured,results/ext_calib/v3/placebo.csv,sample=primary: two-sided baseline; outcome=spike; reference=within-video placebo (5 per read)
+spike_chneg,13.0,,,2069,152,measured,results/ext_calib/v3/placebo.csv,sample=primary: two-sided baseline; outcome=spike; reference=within-video placebo (5 per read)
+alpha_sym,0.04238232471996853,0.014341212813511663,0.06991918370266913,2250,153,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,stage=2; sample=real; construction=sym; chapters=all; model=struct_re; param=alpha (+row predicate)
+alpha_mask,-0.0009573132410657606,-0.041258973477056295,0.0312287679969801,2250,153,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,stage=2; sample=real; construction=mask; chapters=all; model=struct_re; param=alpha (+row predicate)
+alpha_nomask,0.45439309689655344,0.36311246927948065,0.5698375151029339,2250,153,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,stage=2; sample=real; construction=nomask; chapters=all; model=struct_re; param=alpha (+row predicate)
+rho_sym,0.7285915765568424,0.5942747286190426,0.8564232056350995,2250,153,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,stage=2; sample=real; construction=sym; chapters=all; model=struct_re; param=rho (+row predicate)
+rho_neg,0.99,,,2670,184,model-based (negative control),results/ext_calib/v3/choice_fits.csv,stage=2; sample=neg; construction=sym; chapters=all; model=struct_re; param=rho
+lamq0,0.884006549377806,0.8455200201435119,0.9314605555154799,2250,153,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,stage=2; sample=real; construction=sym; chapters=all; model=struct_re; param=lam*q0 (+row predicate)
+lamq0_min,0.4761446007430803,,,,,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,"struct_re sym all lam*q0, rows without bootstrap (retention grid)"
+lamq0_max,1.559225173747913,,,,,model-based (creator choices),results/ext_calib/v3/choice_fits.csv,"struct_re sym all lam*q0, rows without bootstrap (retention grid)"
+ev_alpha,0.05654336151146974,-0.008342772295884468,0.12142949531882395,,,measured,results/ext_calib/v3/param_evidence.csv, (+row predicate)
+ev_eta,-0.003154166968825308,-0.11028073608969008,0.10397240215203946,,,measured,results/ext_calib/v3/param_evidence.csv, (+row predicate)
+ev_rho,-0.1840195874686403,-0.4246669058186646,0.05662773088138401,,,measured,results/ext_calib/v3/param_evidence.csv, (+row predicate)
+ev_phi,0.028172330676079396,-0.08348847060840071,0.13983313196055952,,,measured,results/ext_calib/v3/param_evidence.csv, (+row predicate)
+gs_opt_a15,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal; metric=gain_share
+wl_opt_a15,7.21895,6.93351,7.49716,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal; metric=watch_loss_pct
+ads_opt_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal; metric=n_ads
+gs_ls_a15,0.994552,0.99417,0.994958,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Local search (1-swap); metric=gain_share
+wl_ls_a15,7.04433,6.74761,7.32886,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Local search (1-swap); metric=watch_loss_pct
+ads_ls_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Local search (1-swap); metric=n_ads
+gs_greedy_a15,0.993302,0.992904,0.993786,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Greedy; metric=gain_share
+wl_greedy_a15,6.81805,6.54311,7.09101,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Greedy; metric=watch_loss_pct
+ads_greedy_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Greedy; metric=n_ads
+gs_chap_a15,0.879283,0.867984,0.889105,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Chapter breaks; metric=gain_share
+wl_chap_a15,6.61099,6.24422,6.93711,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Chapter breaks; metric=watch_loss_pct
+ads_chap_a15,4.36107,4.14439,4.55011,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Chapter breaks; metric=n_ads
+gs_snap_a15,0.873897,0.871702,0.875873,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=1.5; subset_type=all; plan=Even, snapped to chapter; metric=gain_share"
+wl_snap_a15,8.20855,7.81902,8.56021,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=1.5; subset_type=all; plan=Even, snapped to chapter; metric=watch_loss_pct"
+ads_snap_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=1.5; subset_type=all; plan=Even, snapped to chapter; metric=n_ads"
+gs_even_a15,0.856377,0.853902,0.858771,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Even spacing; metric=gain_share
+wl_even_a15,8.65342,8.26471,9.0042,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Even spacing; metric=watch_loss_pct
+ads_even_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Even spacing; metric=n_ads
+gs_e4_a15,0.837262,0.830459,0.843238,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Every 4 minutes; metric=gain_share
+wl_e4_a15,7.83991,7.32827,8.34485,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Every 4 minutes; metric=watch_loss_pct
+ads_e4_a15,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Every 4 minutes; metric=n_ads
+gs_rand_a15,0.827183,0.825559,0.82894,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Random feasible (mean of 20); metric=gain_share
+wl_rand_a15,9.75358,9.2611,10.2014,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Random feasible (mean of 20); metric=watch_loss_pct
+ads_rand_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Random feasible (mean of 20); metric=n_ads
+gs_low_a15,0.763016,0.759502,0.766963,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Lowest-interest moments; metric=gain_share
+wl_low_a15,10.386,9.80825,10.9026,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Lowest-interest moments; metric=watch_loss_pct
+ads_low_a15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Lowest-interest moments; metric=n_ads
+gs_optm_a15,0.974213,0.969238,0.977959,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal at every-4-min count; metric=gain_share
+wl_optm_a15,7.14579,6.8522,7.43479,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal at every-4-min count; metric=watch_loss_pct
+ads_optm_a15,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=1.5; subset_type=all; plan=Optimal at every-4-min count; metric=n_ads
+gs_opt_a0,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal; metric=gain_share
+wl_opt_a0,8.39554,8.03634,8.74798,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal; metric=watch_loss_pct
+ads_opt_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal; metric=n_ads
+gs_ls_a0,0.996065,0.995778,0.996371,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Local search (1-swap); metric=gain_share
+wl_ls_a0,8.12275,7.75863,8.48341,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Local search (1-swap); metric=watch_loss_pct
+ads_ls_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Local search (1-swap); metric=n_ads
+gs_greedy_a0,0.99498,0.994581,0.995419,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Greedy; metric=gain_share
+wl_greedy_a0,7.83509,7.49202,8.1783,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Greedy; metric=watch_loss_pct
+ads_greedy_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Greedy; metric=n_ads
+gs_chap_a0,0.888382,0.877341,0.898206,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Chapter breaks; metric=gain_share
+wl_chap_a0,6.7641,6.39248,7.10863,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Chapter breaks; metric=watch_loss_pct
+ads_chap_a0,4.36107,4.14439,4.55011,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Chapter breaks; metric=n_ads
+gs_snap_a0,0.893816,0.891467,0.895816,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=gain_share"
+wl_snap_a0,8.07595,7.70178,8.43041,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=watch_loss_pct"
+ads_snap_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=n_ads"
+gs_even_a0,0.876002,0.87305,0.878929,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Even spacing; metric=gain_share
+wl_even_a0,8.52274,8.14596,8.87143,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Even spacing; metric=watch_loss_pct
+ads_even_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Even spacing; metric=n_ads
+gs_e4_a0,0.857244,0.849466,0.863762,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Every 4 minutes; metric=gain_share
+wl_e4_a0,7.68786,7.1908,8.18668,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Every 4 minutes; metric=watch_loss_pct
+ads_e4_a0,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Every 4 minutes; metric=n_ads
+gs_rand_a0,0.844886,0.843424,0.846371,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=gain_share
+wl_rand_a0,9.65876,9.17122,10.1125,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=watch_loss_pct
+ads_rand_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=n_ads
+gs_low_a0,0.824068,0.821458,0.826646,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Lowest-interest moments; metric=gain_share
+wl_low_a0,8.98129,8.49204,9.40636,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Lowest-interest moments; metric=watch_loss_pct
+ads_low_a0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Lowest-interest moments; metric=n_ads
+gs_optm_a0,0.973908,0.968927,0.97766,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=gain_share
+wl_optm_a0,8.33085,7.96401,8.68714,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=watch_loss_pct
+ads_optm_a0,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=n_ads
+gs_opt_am15,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal; metric=gain_share
+wl_opt_am15,7.47305,7.17273,7.77599,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal; metric=watch_loss_pct
+ads_opt_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal; metric=n_ads
+gs_ls_am15,0.994689,0.994309,0.99509,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Local search (1-swap); metric=gain_share
+wl_ls_am15,7.2297,6.92646,7.52547,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Local search (1-swap); metric=watch_loss_pct
+ads_ls_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Local search (1-swap); metric=n_ads
+gs_greedy_am15,0.993032,0.992615,0.993533,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Greedy; metric=gain_share
+wl_greedy_am15,7.04119,6.75042,7.33255,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Greedy; metric=watch_loss_pct
+ads_greedy_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Greedy; metric=n_ads
+gs_chap_am15,0.862914,0.851242,0.873453,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Chapter breaks; metric=gain_share
+wl_chap_am15,7.4346,7.01566,7.8207,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Chapter breaks; metric=watch_loss_pct
+ads_chap_am15,4.36107,4.14439,4.55011,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Chapter breaks; metric=n_ads
+gs_snap_am15,0.874037,0.871658,0.876395,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=-1.5; subset_type=all; plan=Even, snapped to chapter; metric=gain_share"
+wl_snap_am15,8.49547,8.08589,8.88914,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=-1.5; subset_type=all; plan=Even, snapped to chapter; metric=watch_loss_pct"
+ads_snap_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=alpha=-1.5; subset_type=all; plan=Even, snapped to chapter; metric=n_ads"
+gs_even_am15,0.854866,0.851911,0.857744,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Even spacing; metric=gain_share
+wl_even_am15,8.98105,8.57258,9.36888,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Even spacing; metric=watch_loss_pct
+ads_even_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Even spacing; metric=n_ads
+gs_e4_am15,0.837669,0.830655,0.843723,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Every 4 minutes; metric=gain_share
+wl_e4_am15,8.11022,7.56897,8.64769,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Every 4 minutes; metric=watch_loss_pct
+ads_e4_am15,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Every 4 minutes; metric=n_ads
+gs_rand_am15,0.822082,0.82023,0.824022,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Random feasible (mean of 20); metric=gain_share
+wl_rand_am15,10.1564,9.63271,10.6562,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Random feasible (mean of 20); metric=watch_loss_pct
+ads_rand_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Random feasible (mean of 20); metric=n_ads
+gs_low_am15,0.852052,0.84937,0.854522,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Lowest-interest moments; metric=gain_share
+wl_low_am15,7.96815,7.55586,8.32678,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Lowest-interest moments; metric=watch_loss_pct
+ads_low_am15,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Lowest-interest moments; metric=n_ads
+gs_optm_am15,0.974025,0.969088,0.977788,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal at every-4-min count; metric=gain_share
+wl_optm_am15,7.40602,7.1005,7.71577,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal at every-4-min count; metric=watch_loss_pct
+ads_optm_am15,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=alpha=-1.5; subset_type=all; plan=Optimal at every-4-min count; metric=n_ads
+gs_opt_mean,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal; metric=gain_share
+wl_opt_mean,9.73702,9.30691,10.154,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal; metric=watch_loss_pct
+ads_opt_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal; metric=n_ads
+gs_ls_mean,0.996499,0.996219,0.996801,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Local search (1-swap); metric=gain_share
+wl_ls_mean,9.62563,9.19305,10.0441,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Local search (1-swap); metric=watch_loss_pct
+ads_ls_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Local search (1-swap); metric=n_ads
+gs_greedy_mean,0.995779,0.995456,0.996121,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Greedy; metric=gain_share
+wl_greedy_mean,9.22559,8.79922,9.62807,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Greedy; metric=watch_loss_pct
+ads_greedy_mean,4.85973,4.62304,5.08044,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Greedy; metric=n_ads
+gs_chap_mean,0.896579,0.885729,0.906361,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Chapter breaks; metric=gain_share
+wl_chap_mean,8.03695,7.60675,8.43141,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Chapter breaks; metric=watch_loss_pct
+ads_chap_mean,4.36107,4.14439,4.55011,5816,209,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Chapter breaks; metric=n_ads
+gs_snap_mean,0.892275,0.890326,0.894223,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=mean-params; subset_type=all; plan=Even, snapped to chapter; metric=gain_share"
+wl_snap_mean,9.71165,9.26259,10.1382,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=mean-params; subset_type=all; plan=Even, snapped to chapter; metric=watch_loss_pct"
+ads_snap_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=mean-params; subset_type=all; plan=Even, snapped to chapter; metric=n_ads"
+gs_even_mean,0.868739,0.865587,0.871919,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Even spacing; metric=gain_share
+wl_even_mean,10.2699,9.81633,10.6881,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Even spacing; metric=watch_loss_pct
+ads_even_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Even spacing; metric=n_ads
+gs_e4_mean,0.853452,0.846066,0.859728,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Every 4 minutes; metric=gain_share
+wl_e4_mean,9.36859,8.78174,9.95504,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Every 4 minutes; metric=watch_loss_pct
+ads_e4_mean,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Every 4 minutes; metric=n_ads
+gs_rand_mean,0.837366,0.835344,0.839608,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Random feasible (mean of 20); metric=gain_share
+wl_rand_mean,11.352,10.7955,11.869,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Random feasible (mean of 20); metric=watch_loss_pct
+ads_rand_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Random feasible (mean of 20); metric=n_ads
+gs_low_mean,0.81975,0.817057,0.82266,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Lowest-interest moments; metric=gain_share
+wl_low_mean,10.5435,9.98159,11.033,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Lowest-interest moments; metric=watch_loss_pct
+ads_low_mean,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Lowest-interest moments; metric=n_ads
+gs_optm_mean,0.973609,0.968543,0.977416,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal at every-4-min count; metric=gain_share
+wl_optm_mean,9.66404,9.2291,10.0835,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal at every-4-min count; metric=watch_loss_pct
+ads_optm_mean,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,setting=mean-params; subset_type=all; plan=Optimal at every-4-min count; metric=n_ads
+gs_opt_e0,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal; metric=gain_share"
+wl_opt_e0,10.2169,9.77875,10.6436,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal; metric=watch_loss_pct"
+ads_opt_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal; metric=n_ads"
+gs_ls_e0,0.998395,0.998198,0.998584,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Local search (1-swap); metric=gain_share"
+wl_ls_e0,10.0808,9.65641,10.4899,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Local search (1-swap); metric=watch_loss_pct"
+ads_ls_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Local search (1-swap); metric=n_ads"
+gs_greedy_e0,0.998372,0.998183,0.998575,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Greedy; metric=gain_share"
+wl_greedy_e0,10.0856,9.66293,10.4977,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Greedy; metric=watch_loss_pct"
+ads_greedy_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Greedy; metric=n_ads"
+gs_chap_e0,0.848464,0.837024,0.85849,5816,209,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Chapter breaks; metric=gain_share"
+wl_chap_e0,9.03029,8.5576,9.4679,5816,209,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Chapter breaks; metric=watch_loss_pct"
+ads_chap_e0,4.36107,4.14439,4.55011,5816,209,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Chapter breaks; metric=n_ads"
+gs_snap_e0,0.898463,0.895684,0.900926,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=gain_share"
+wl_snap_e0,8.73294,8.34189,9.08851,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=watch_loss_pct"
+ads_snap_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even, snapped to chapter; metric=n_ads"
+gs_even_e0,0.899805,0.89698,0.902302,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even spacing; metric=gain_share"
+wl_even_e0,8.69112,8.30274,9.04743,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even spacing; metric=watch_loss_pct"
+ads_even_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Even spacing; metric=n_ads"
+gs_e4_e0,0.880983,0.873007,0.887798,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Every 4 minutes; metric=gain_share"
+wl_e4_e0,7.84622,7.34162,8.35148,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Every 4 minutes; metric=watch_loss_pct"
+ads_e4_e0,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Every 4 minutes; metric=n_ads"
+gs_rand_e0,0.867289,0.866667,0.867992,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=gain_share"
+wl_rand_e0,9.83914,9.33799,10.302,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=watch_loss_pct"
+ads_rand_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Random feasible (mean of 20); metric=n_ads"
+gs_low_e0,0.847682,0.845392,0.849804,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Lowest-interest moments; metric=gain_share"
+wl_low_e0,9.10127,8.60274,9.54436,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Lowest-interest moments; metric=watch_loss_pct"
+ads_low_e0,4.85987,4.62318,5.08045,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Lowest-interest moments; metric=n_ads"
+gs_optm_e0,0.973445,0.968403,0.977264,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=gain_share"
+wl_optm_e0,10.1668,9.72603,10.5969,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=watch_loss_pct"
+ads_optm_e0,4.7368,4.49487,4.96572,7500,214,simulated,results/ext_scale/bench_summary.csv,"setting=eta=0, alpha=0; subset_type=all; plan=Optimal at every-4-min count; metric=n_ads"
+up_tot_a15,12.8094,11.9438,13.8143,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_tot_a15,4.45492,4.37454,4.53898,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=total: optimal vs every 4 min; metric=obj change, % of every-4-min obj"
+up_cnt_a15,2.88164,2.18325,3.65628,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_cnt_a15,0.288513,0.214022,0.379233,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_pos_a15,9.92779,9.57847,10.3409,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=position effect: optimal vs even, same count; metric=impressions change, % of every-4-min impressions"
+obj_pos_a15,4.16641,4.05247,4.27114,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=position effect: optimal vs even, same count; metric=obj change, % of every-4-min obj"
+up_mat_a15,10.8406,10.1862,11.5955,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_mat_a15,3.89506,3.80031,3.98512,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_tot_a0,13.4619,12.5678,14.4613,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_tot_a0,3.67214,3.59947,3.74861,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=total: optimal vs every 4 min; metric=obj change, % of every-4-min obj"
+up_cnt_a0,2.86103,2.15485,3.63465,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_cnt_a0,0.267219,0.194395,0.353744,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_pos_a0,10.6008,10.2612,11.0074,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=position effect: optimal vs even, same count; metric=impressions change, % of every-4-min impressions"
+obj_pos_a0,3.40492,3.33186,3.4694,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=position effect: optimal vs even, same count; metric=obj change, % of every-4-min obj"
+up_mat_a0,11.5232,10.8381,12.2968,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_mat_a0,3.11519,3.05397,3.16941,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=0; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_tot_am15,12.6256,11.7536,13.6163,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_tot_am15,4.41309,4.311,4.51645,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=total: optimal vs every 4 min; metric=obj change, % of every-4-min obj"
+up_cnt_am15,2.85428,2.14547,3.61792,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_cnt_am15,0.234388,0.155566,0.323282,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_pos_am15,9.77135,9.40427,10.1868,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=position effect: optimal vs even, same count; metric=impressions change, % of every-4-min impressions"
+obj_pos_am15,4.1787,4.05522,4.29828,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=position effect: optimal vs even, same count; metric=obj change, % of every-4-min obj"
+up_mat_am15,10.6746,10.049,11.4136,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_mat_am15,3.85463,3.7369,3.96274,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=-1.5; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_tot_mean,12.805,11.9215,13.8066,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_tot_mean,3.70812,3.62156,3.8019,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=total: optimal vs every 4 min; metric=obj change, % of every-4-min obj"
+up_cnt_mean,2.88265,2.18276,3.64208,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_cnt_mean,0.209922,0.148246,0.288605,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_pos_mean,9.92233,9.58997,10.3126,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=position effect: optimal vs even, same count; metric=impressions change, % of every-4-min impressions"
+obj_pos_mean,3.4982,3.40038,3.58515,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=position effect: optimal vs even, same count; metric=obj change, % of every-4-min obj"
+up_mat_mean,10.895,10.2267,11.6665,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_mat_mean,3.16812,3.06999,3.25527,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=mean-params; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_tot_e0,14.7693,13.8412,15.7965,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_tot_e0,2.84076,2.78051,2.91077,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=total: optimal vs every 4 min; metric=obj change, % of every-4-min obj"
+up_cnt_e0,2.85134,2.14462,3.62255,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_cnt_e0,0.255421,0.184186,0.339047,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=ad-count effect: even at optimal count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_pos_e0,11.9179,11.5536,12.3502,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=position effect: optimal vs even, same count; metric=impressions change, % of every-4-min impressions"
+obj_pos_e0,2.58534,2.55721,2.61161,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=position effect: optimal vs even, same count; metric=obj change, % of every-4-min obj"
+up_mat_e0,12.8825,12.1962,13.6684,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=impressions change, % of every-4-min impressions"
+obj_mat_e0,2.28929,2.27486,2.30521,7500,214,simulated,results/ext_scale/uplift_decomposition.csv,"setting=eta=0, alpha=0; subset_type=all; component=matched count: optimal at every-4-min count vs every 4 min; metric=obj change, % of every-4-min obj"
+up_tot_168,10.5427,8.2658,13.1522,168,14,simulated,results/ext_scale/uplift_decomposition.csv,"setting=alpha=1.5; subset_type=sample; subset=original 168; component=total: optimal vs every 4 min; metric=impressions change, % of every-4-min impressions"
+wlm_a15,-0.694113,-0.912603,-0.46329,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes
+wlt_a15,-0.620957,-0.847424,-0.382968,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=watch loss pct-points: Optimal minus Every 4 minutes
+chdur_d1_a15,0.0894809,0.0773402,0.0980574,990,129,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=gain share: Chapter breaks minus Even spacing; subset=8-12 min
+chdur_d2_a15,0.0667137,0.0572094,0.0761801,1900,176,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=gain share: Chapter breaks minus Even spacing; subset=12-20 min
+chdur_d3_a15,0.00187618,-0.0165065,0.0179674,1568,174,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=gain share: Chapter breaks minus Even spacing; subset=20-30 min
+chdur_d4_a15,-0.040403,-0.060296,-0.0243961,1358,144,simulated,results/ext_scale/paired_checks.csv,setting=alpha=1.5; check=gain share: Chapter breaks minus Even spacing; subset=30+ min
+wlm_a0,0.642996,0.46855,0.817909,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes
+wlt_a0,0.707685,0.527721,0.886241,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=watch loss pct-points: Optimal minus Every 4 minutes
+chdur_d1_a0,0.0868446,0.0751288,0.0954335,990,129,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=8-12 min
+chdur_d2_a0,0.0624305,0.0530111,0.0719171,1900,176,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=12-20 min
+chdur_d3_a0,-0.0101248,-0.0296711,0.00706708,1568,174,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=20-30 min
+chdur_d4_a0,-0.0552222,-0.0757266,-0.0381466,1358,144,simulated,results/ext_scale/paired_checks.csv,setting=alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=30+ min
+wlm_am15,-0.704206,-0.942712,-0.452598,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes
+wlt_am15,-0.637172,-0.884649,-0.381373,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=watch loss pct-points: Optimal minus Every 4 minutes
+chdur_d1_am15,0.0815194,0.0683993,0.0906799,990,129,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=gain share: Chapter breaks minus Even spacing; subset=8-12 min
+chdur_d2_am15,0.0572884,0.0466021,0.0676027,1900,176,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=gain share: Chapter breaks minus Even spacing; subset=12-20 min
+chdur_d3_am15,-0.0184348,-0.0388516,-0.000932853,1568,174,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=gain share: Chapter breaks minus Even spacing; subset=20-30 min
+chdur_d4_am15,-0.0611521,-0.0819,-0.0430528,1358,144,simulated,results/ext_scale/paired_checks.csv,setting=alpha=-1.5; check=gain share: Chapter breaks minus Even spacing; subset=30+ min
+wlm_mean,0.295445,0.0701245,0.528113,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes
+wlt_mean,0.368426,0.136909,0.600889,7500,214,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=watch loss pct-points: Optimal minus Every 4 minutes
+chdur_d1_mean,0.103375,0.0914543,0.111986,990,129,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=gain share: Chapter breaks minus Even spacing; subset=8-12 min
+chdur_d2_mean,0.0807954,0.071426,0.0902255,1900,176,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=gain share: Chapter breaks minus Even spacing; subset=12-20 min
+chdur_d3_mean,0.0108289,-0.00865219,0.028006,1568,174,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=gain share: Chapter breaks minus Even spacing; subset=20-30 min
+chdur_d4_mean,-0.0328967,-0.0535218,-0.0159224,1358,144,simulated,results/ext_scale/paired_checks.csv,setting=mean-params; check=gain share: Chapter breaks minus Even spacing; subset=30+ min
+wlm_e0,2.32056,2.24286,2.3964,7500,214,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=watch loss pct-points: Optimal at every-4-min count minus Every 4 minutes"
+wlt_e0,2.3707,2.28844,2.45058,7500,214,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=watch loss pct-points: Optimal minus Every 4 minutes"
+chdur_d1_e0,0.0270293,0.0159232,0.0351352,990,129,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=8-12 min"
+chdur_d2_e0,-0.00482601,-0.0136197,0.00408623,1900,176,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=12-20 min"
+chdur_d3_e0,-0.0831223,-0.101016,-0.0670336,1568,174,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=20-30 min"
+chdur_d4_e0,-0.135648,-0.154352,-0.120032,1358,144,simulated,results/ext_scale/paired_checks.csv,"setting=eta=0, alpha=0; check=gain share: Chapter breaks minus Even spacing; subset=30+ min"
+ch_even_a15,0.0280978,0.0156928,0.0390347,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=1.5; kind=paired diff in gain share; plan=Chapter breaks minus Even spacing
+ch_snap_a15,0.00550486,-0.00598505,0.0158392,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=alpha=1.5; kind=paired diff in gain share; plan=Chapter breaks minus Even, snapped to chapter"
+low_rand_a15,-0.0644258,-0.0671337,-0.0614942,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=1.5; kind=paired diff in gain share; plan=Lowest-interest moments minus Random feasible (mean of 20)
+low_even_a15,-0.09332,-0.0980787,-0.0885238,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=1.5; kind=paired diff in gain share; plan=Lowest-interest moments minus Even spacing
+ch_even_a0,0.0195541,0.00616625,0.0313653,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=0; kind=paired diff in gain share; plan=Chapter breaks minus Even spacing
+ch_snap_a0,-0.00341736,-0.0159819,0.00769284,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=alpha=0; kind=paired diff in gain share; plan=Chapter breaks minus Even, snapped to chapter"
+low_rand_a0,-0.0212242,-0.0236439,-0.0187355,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=0; kind=paired diff in gain share; plan=Lowest-interest moments minus Random feasible (mean of 20)
+low_even_a0,-0.0516255,-0.0549302,-0.0479159,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=0; kind=paired diff in gain share; plan=Lowest-interest moments minus Even spacing
+ch_even_am15,0.0133428,-0.000554571,0.0256804,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=-1.5; kind=paired diff in gain share; plan=Chapter breaks minus Even spacing
+ch_snap_am15,-0.011379,-0.0246,0.000348874,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=alpha=-1.5; kind=paired diff in gain share; plan=Chapter breaks minus Even, snapped to chapter"
+low_rand_am15,0.0289811,0.0252925,0.0325321,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=-1.5; kind=paired diff in gain share; plan=Lowest-interest moments minus Random feasible (mean of 20)
+low_even_am15,-0.0027687,-0.0061542,0.000692369,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=alpha=-1.5; kind=paired diff in gain share; plan=Lowest-interest moments minus Even spacing
+ch_even_mean,0.0392294,0.026064,0.0509559,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=mean-params; kind=paired diff in gain share; plan=Chapter breaks minus Even spacing
+ch_snap_mean,0.0088798,-0.00322676,0.0197367,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=mean-params; kind=paired diff in gain share; plan=Chapter breaks minus Even, snapped to chapter"
+low_rand_mean,-0.0181256,-0.020246,-0.0159546,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=mean-params; kind=paired diff in gain share; plan=Lowest-interest moments minus Random feasible (mean of 20)
+low_even_mean,-0.0486038,-0.0519441,-0.0450172,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,setting=mean-params; kind=paired diff in gain share; plan=Lowest-interest moments minus Even spacing
+ch_even_e0,-0.0510584,-0.0637422,-0.039073,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=eta=0, alpha=0; kind=paired diff in gain share; plan=Chapter breaks minus Even spacing"
+ch_snap_e0,-0.0493276,-0.0621003,-0.0374548,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=eta=0, alpha=0; kind=paired diff in gain share; plan=Chapter breaks minus Even, snapped to chapter"
+low_rand_e0,-0.0197396,-0.0221701,-0.0173264,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=eta=0, alpha=0; kind=paired diff in gain share; plan=Lowest-interest moments minus Random feasible (mean of 20)"
+low_even_e0,-0.0518691,-0.0553382,-0.0481278,5816,209,simulated,results/ext_scale/sensitivity_alpha.csv,"setting=eta=0, alpha=0; kind=paired diff in gain share; plan=Lowest-interest moments minus Even spacing"
+ce_15_15,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=1.5; metric=gain_share
+ce_15_15_even,0.856377,0.853902,0.858771,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=1.5; metric=even_gain_share
+ce_15_0,0.983092,0.982203,0.983939,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=0; metric=gain_share
+ce_15_0_even,0.876002,0.87305,0.878929,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=0; metric=even_gain_share
+ce_15_m15,0.904885,0.900367,0.909262,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=-1.5; metric=gain_share
+ce_15_m15_even,0.854866,0.851911,0.857744,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=1.5; eval_under=alpha=-1.5; metric=even_gain_share
+ce_0_15,0.981949,0.980926,0.982994,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=1.5; metric=gain_share
+ce_0_15_even,0.856377,0.853902,0.858771,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=1.5; metric=even_gain_share
+ce_0_0,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=0; metric=gain_share
+ce_0_0_even,0.876002,0.87305,0.878929,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=0; metric=even_gain_share
+ce_0_m15,0.969082,0.966973,0.971073,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=-1.5; metric=gain_share
+ce_0_m15_even,0.854866,0.851911,0.857744,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=0; eval_under=alpha=-1.5; metric=even_gain_share
+ce_m15_15,0.927059,0.923819,0.930321,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=1.5; metric=gain_share
+ce_m15_15_even,0.856377,0.853902,0.858771,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=1.5; metric=even_gain_share
+ce_m15_0,0.981555,0.980632,0.982447,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=0; metric=gain_share
+ce_m15_0_even,0.876002,0.87305,0.878929,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=0; metric=even_gain_share
+ce_m15_m15,1.0,1.0,1.0,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=-1.5; metric=gain_share
+ce_m15_m15_even,0.854866,0.851911,0.857744,7500,214,simulated,results/ext_scale/cross_eval.csv,opt_under=alpha=-1.5; eval_under=alpha=-1.5; metric=even_gain_share
+disc_gs,0.977186,0.974502,0.979563,501,191,simulated,results/ext_scale/discretisation.csv,setting=alpha=1.5; metric=gain_share_mapped
+disc_loss,0.737606,0.649938,0.842629,501,191,simulated,results/ext_scale/discretisation.csv,setting=alpha=1.5; metric=loss_pct_obj
+par_ads_1,3.60257,3.49076,3.70934,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=1; genre=all; metric=ads_per_10min
+par_imp_1,3.66052,3.57923,3.74188,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=1; genre=all; metric=impressions
+par_wl_1,19.9546,19.5755,20.3172,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=1; genre=all; metric=watch_loss_pct
+par_ads_10,3.51657,3.41165,3.61804,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=10; genre=all; metric=ads_per_10min
+par_imp_10,3.46633,3.38673,3.54452,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=10; genre=all; metric=impressions
+par_wl_10,11.3578,11.2126,11.4952,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=10; genre=all; metric=watch_loss_pct
+par_ads_100,1.57922,1.55598,1.60347,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=100; genre=all; metric=ads_per_10min
+par_imp_100,1.4553,1.3979,1.51558,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=100; genre=all; metric=impressions
+par_wl_100,1.23379,1.17912,1.29021,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=100; genre=all; metric=watch_loss_pct
+par_ads_0.5,3.60257,3.49076,3.70934,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=0.5; genre=all; metric=ads_per_10min
+par_imp_0.5,3.66594,3.58442,3.7477,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=0.5; genre=all; metric=impressions
+par_wl_0.5,21.2184,20.7425,21.6591,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=0.5; genre=all; metric=watch_loss_pct
+par_ads_2,3.60257,3.49076,3.70934,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=2; genre=all; metric=ads_per_10min
+par_imp_2,3.63992,3.55969,3.71992,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=2; genre=all; metric=impressions
+par_wl_2,17.5515,17.3126,17.7917,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=2; genre=all; metric=watch_loss_pct
+par_ads_5,3.60249,3.49069,3.70933,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=5; genre=all; metric=ads_per_10min
+par_imp_5,3.56997,3.49136,3.64873,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=5; genre=all; metric=impressions
+par_wl_5,13.7475,13.5737,13.9047,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=5; genre=all; metric=watch_loss_pct
+par_ads_20,3.12621,3.05203,3.19603,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=20; genre=all; metric=ads_per_10min
+par_imp_20,3.15201,3.06491,3.23785,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=20; genre=all; metric=impressions
+par_wl_20,7.56868,7.42752,7.71691,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=20; genre=all; metric=watch_loss_pct
+par_ads_50,2.40233,2.364,2.44021,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=50; genre=all; metric=ads_per_10min
+par_imp_50,2.40334,2.31787,2.48827,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=50; genre=all; metric=impressions
+par_wl_50,3.57951,3.46364,3.69717,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=50; genre=all; metric=watch_loss_pct
+par_ads_200,0.886239,0.87277,0.900538,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=200; genre=all; metric=ads_per_10min
+par_imp_200,0.735438,0.706529,0.765146,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=200; genre=all; metric=impressions
+par_wl_200,0.296402,0.282552,0.31058,7500,214,simulated,results/ext_scale/pareto_v3.csv,lam=200; genre=all; metric=watch_loss_pct
+par_imp_drop,5.304983991345491,,,,,simulated,results/ext_scale/pareto_v3.csv,1 - imp(lam=10)/imp(lam=1)
+par_wl_cut,43.08179567618494,,,,,simulated,results/ext_scale/pareto_v3.csv,1 - wl(lam=10)/wl(lam=1)
+dpchk_n,384,,,384,166,algorithmic,results/ext_scale/dp_check.csv,rows
+dpchk_same,384,,,,,algorithmic,results/ext_scale/dp_check.csv,same_plan==True
+lp_err,3.552713678800501e-15,,,168,14,algorithmic,results/ext_flow/lp_exactness.csv,max abs_err_lp_dp
+lp_single,168,,,,,algorithmic,results/ext_flow/lp_exactness.csv,lp_positive_arcs==path_len
+lp_bell_err,3.552713678800501e-15,,,,,algorithmic,results/ext_flow/lp_exactness.csv,max |graph_dp_val-dp_val|
+sc_dp_py100,0.009674229004303925,,,6,6,algorithmic,results/ext_flow/v2/scaling_v2.csv,"median dp_s, T=100"
+sc_dp_vec100,0.00016662549751345068,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,"median dp_vec_s, T=100"
+sc_lp100,0.01487977099895943,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,"median lp_s, T=100"
+sc_mc100,31.128028312501556,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,"median mc_milp_s, T=100 (time limit 60 s)"
+sc_mc150_tl,6,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,T=150 mc_milp_status==1 (60 s limit)
+sc_mc150_n,6,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,T=150 rows
+sc_lp_over_vec,85.52747452561721,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,median lp_s/dp_vec_s at T=100
+sc_mc_over_lp,2248.801269920813,,,,,algorithmic,results/ext_flow/v2/scaling_v2.csv,median mc_milp_s/lp_s at T=100
+lg_concave,168,,,168,14,algorithmic,results/ext_flow/v2/lagr_cost.csv,concave_all==True
+lg_wgap_mean,9.420105705300735,,,,,algorithmic,results/ext_flow/v2/lagr_cost.csv,mean weighted_gap_rel
+lg_wgap_min,4.316061321708328,,,,,algorithmic,results/ext_flow/v2/lagr_cost.csv,min weighted_gap_rel
+lg_wgap_max,21.45217652283648,,,,,algorithmic,results/ext_flow/v2/lagr_cost.csv,max weighted_gap_rel
+lg_cells_ratio,13.444079928422308,,,,,algorithmic,results/ext_flow/v2/lagr_cost.csv,median ratio_weighted_over_layered
+rp_proved,486,,,168,14,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"C1_watch, lagrangian_ranked_paths, proven_optimal"
+rp_n,504,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"C1_watch, lagrangian_ranked_paths rows"
+rp_med_min,0.05537331249797717,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,min over eps of median s
+rp_med_max,0.15141354149818653,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,max over eps of median s
+mc_root_min,28.102799127057164,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"mccormick median root_gap, min over eps"
+mc_root_max,37.34365666393485,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"mccormick median root_gap, max over eps"
+fb_gap_3,1.0178497237340078,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"flow_lp_bound median gap, eps=0.03"
+fb_gap_5,0.3059741204510954,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"flow_lp_bound median gap, eps=0.05"
+fb_gap_8,5.125634865104962e-14,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,"flow_lp_bound median gap, eps=0.08"
+fm_proved,24,,,8,8,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,flow_milp proven_optimal
+fm_n,24,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,flow_milp rows
+fm_med,14.684619833496981,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,flow_milp median s
+mc_proved,15,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,mccormick proven_optimal (60 s limit)
+mc_n,24,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,mccormick rows
+mc_med,32.26113814600103,,,,,algorithmic,results/ext_flow/v2/side_constraints_v2.csv,mccormick median s
+brute_n,96,,,,,algorithmic,results/ext_stoch/brute_small.csv,rows
+brute_eq,96,,,,,algorithmic,results/ext_stoch/brute_small.csv,|rel_diff|<1e-9
+bb_solves,9600,,,1200,202,algorithmic,results/ext_stoch/v2/uncertainty_summary.csv,sum of videos over 'B&B limit hit' rows (4 sets x 2 objectives)
+bb_limits,0,,,,,algorithmic,results/ext_stoch/v2/uncertainty_summary.csv,sum of 'B&B limit hit' counts
+bb_maxnodes,25132,,,,,algorithmic,results/ext_stoch/v2/uncertainty_summary.csv,max of 'B&B nodes' max column
+bb_maxtime,0.97549195800093,,,,,algorithmic,results/ext_stoch/v2/uncertainty_summary.csv,max of 'B&B time' max column
+bb_medtime,0.015471115002583247,,,,,algorithmic,results/ext_stoch/v2/uncertainty_summary.csv,median of the U1-U3 'B&B time' median column
+smilp_25,18,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=25: milp_proved_exp+regret (120 s limit)
+smilp_25_n,18,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=25: n_exp+n_regret
+smilp_40,5,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=40: milp_proved_exp+regret (120 s limit)
+smilp_40_n,18,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=40: n_exp+n_regret
+smilp_50,0,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=50: milp_proved_exp+regret (120 s limit)
+smilp_50_n,18,,,,,algorithmic,results/ext_stoch/v2/exact_small_v2_table.csv,T=50: n_exp+n_regret
+vss_U1,0.05126149054476977,0.02674153043399615,0.07776729174032795,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U1; metric=VSS (SAA - mean-param DP); unit=gain share, pct points"
+saan_U1,2.4303298101902815,2.2331560194134035,2.6227228118034174,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U1; metric=SAA - nominal DP; unit=gain share, pct points"
+evpi_U1,3.6891102511946756,3.548584855652395,3.8344567768433584,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U1; metric=EVPI (oracle - SAA); unit=gain share, pct points"
+chs_mmr_U1,71.18282498184459,68.98225869419002,73.22517873447818,918,187,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=chapter share: Min-max regret S=50
+ugs_saa_U1,96.31088974880532,96.16554322315665,96.4514151443476,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=gain share: SAA S=50
+ugs_nom_U1,93.88055993861504,93.58989049835691,94.15920601698,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=gain share: Nominal DP
+ugs_even_U1,83.65432616839627,83.3943636819502,83.92186262875617,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=gain share: Even spacing
+ugs_mv_U1,96.25962825826055,96.10557294102374,96.40563691879836,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=gain share: Mean-parameter DP
+ugs_mmr_U1,94.3385685202473,94.12125178077076,94.55618434379957,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=gain share: Min-max regret S=50
+vss_U2,0.05093826748050881,0.026372316547126736,0.07973690506586972,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U2; metric=VSS (SAA - mean-param DP); unit=gain share, pct points"
+saan_U2,2.3831682316027134,2.1865968009083834,2.58217101990821,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U2; metric=SAA - nominal DP; unit=gain share, pct points"
+evpi_U2,4.763675465987085,4.636882845408346,4.8908653833397375,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U2; metric=EVPI (oracle - SAA); unit=gain share, pct points"
+chs_mmr_U2,62.53255005705986,60.54307241014571,64.66394100936664,918,187,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=chapter share: Min-max regret S=50
+ugs_saa_U2,95.23632453401292,95.10913461666027,95.36311715459166,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=gain share: SAA S=50
+ugs_nom_U2,92.85315630241021,92.58106908587412,93.11855610386921,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=gain share: Nominal DP
+ugs_even_U2,81.9042805758906,81.6126595571822,82.19559900141054,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=gain share: Even spacing
+ugs_mv_U2,95.1853862665324,95.04788795641554,95.31820383339058,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=gain share: Mean-parameter DP
+ugs_mmr_U2,92.69504381709393,92.51454631461472,92.89356797780995,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U2; metric=gain share: Min-max regret S=50
+vss_U3,-0.01910337138001562,-0.04509094483951888,0.009536594731459711,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U3; metric=VSS (SAA - mean-param DP); unit=gain share, pct points"
+saan_U3,2.2863605528590405,2.0920474286001918,2.4777509369127433,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U3; metric=SAA - nominal DP; unit=gain share, pct points"
+evpi_U3,4.891234643466358,4.759243244214627,5.014124922027948,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U3; metric=EVPI (oracle - SAA); unit=gain share, pct points"
+chs_mmr_U3,63.73651312376801,61.68077156348669,65.73501743489157,918,187,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=chapter share: Min-max regret S=50
+ugs_saa_U3,95.10876535653365,94.98587507797205,95.24075675578538,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=gain share: SAA S=50
+ugs_nom_U3,92.8224048036746,92.5550250396153,93.07907709453838,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=gain share: Nominal DP
+ugs_even_U3,81.8768741310531,81.58525122760847,82.17064697428872,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=gain share: Even spacing
+ugs_mv_U3,95.12786872791365,94.99965450728887,95.26235389701957,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=gain share: Mean-parameter DP
+ugs_mmr_U3,92.37842901905545,92.19895456712278,92.56891030641367,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U3; metric=gain share: Min-max regret S=50
+vss_U4,-0.000183011405774397,-0.00039224335362704845,-3.1128135873394246e-05,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U4; metric=VSS (SAA - mean-param DP); unit=gain share, pct points"
+saan_U4,1.5769664295662837,1.4431536486847965,1.722292055744052,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U4; metric=SAA - nominal DP; unit=gain share, pct points"
+evpi_U4,0.0075407590429565075,0.006571848841222243,0.008587542618739123,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,"set=U4; metric=EVPI (oracle - SAA); unit=gain share, pct points"
+chs_mmr_U4,57.51880381782342,55.059256824699816,59.8697855292934,918,187,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=chapter share: Min-max regret S=50
+ugs_saa_U4,99.99245924095706,99.99141245738127,99.99342815115878,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=gain share: SAA S=50
+ugs_nom_U4,98.41549281139076,98.27023450845819,98.54889160366862,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=gain share: Nominal DP
+ugs_even_U4,89.0878153599406,88.81337915107713,89.38947187141214,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=gain share: Even spacing
+ugs_mv_U4,99.99264225236283,99.99163097781098,99.99361220165237,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=gain share: Mean-parameter DP
+ugs_mmr_U4,99.98910715560017,99.98705986334714,99.99083608026157,1200,202,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U4; metric=gain share: Min-max regret S=50
+chs_nom,64.18430335097001,61.76982927736295,66.45275987066888,918,187,simulated,results/ext_stoch/v2/uncertainty_summary.csv,set=U1; metric=chapter share: Nominal DP

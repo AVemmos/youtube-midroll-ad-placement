@@ -1,0 +1,12 @@
+item,n
+snapshot videos,7500
+snapshot channels,214
+snapshot genres,21
+snapshot id sha256,788866f0665b33dd5b79739024b002374bf388fa26c0f22be385d1094e703729
+videos with >=1 SponsorBlock segment (sponsor or selfpromo),4830
+videos with no SponsorBlock segment,2670
+videos with >=1 sponsor read,3780
+channels with >=1 sponsor read,178
+genres with >=1 sponsor read,21
+sponsor reads,5626
+videos with a missing subscriber count,140

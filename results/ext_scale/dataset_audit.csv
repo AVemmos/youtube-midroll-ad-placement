@@ -1,0 +1,248 @@
+section,item,value
+overall,videos,7500
+overall,channels,214
+overall,genres,21
+overall,id sha256,788866f0665b33dd5b79739024b002374bf388fa26c0f22be385d1094e703729
+overall,videos from videos_big (seed),3466
+overall,videos new in v3,4034
+overall,original 168 in snapshot,168
+overall,share with chapters (>=1 start after 0 s),0.7754666666666666
+overall,share with SponsorBlock sponsor segment,0.504
+overall,share with transcript field,0.061066666666666665
+overall,upload_date min,20150924
+overall,upload_date max,20261209
+overall,channels with subscriber count,210
+distribution,duration_min p0,7.233333333333333
+distribution,duration_min p10,10.233333333333333
+distribution,duration_min p25,13.779166666666667
+distribution,duration_min p50,20.266666666666666
+distribution,duration_min p75,29.4
+distribution,duration_min p90,40.86833333333334
+distribution,duration_min p100,59.983333333333334
+distribution,duration_min n,7500
+distribution,views p0,51814.0
+distribution,views p10,183897.1
+distribution,views p25,398151.25
+distribution,views p50,1051104.0
+distribution,views p75,2897088.75
+distribution,views p90,8467092.200000007
+distribution,views p100,423249056.0
+distribution,views n,7500
+distribution,subscribers (per channel) p0,4.0
+distribution,subscribers (per channel) p10,860100.0
+distribution,subscribers (per channel) p25,1782500.0
+distribution,subscribers (per channel) p50,3935000.0
+distribution,subscribers (per channel) p75,8737500.0
+distribution,subscribers (per channel) p90,18389999.999999996
+distribution,subscribers (per channel) p100,530000000.0
+distribution,subscribers (per channel) n,210
+distribution,videos per channel p0,2.0
+distribution,videos per channel p10,12.3
+distribution,videos per channel p25,22.0
+distribution,videos per channel p50,35.0
+distribution,videos per channel p75,52.0
+distribution,videos per channel p90,55.0
+distribution,videos per channel p100,60.0
+distribution,videos per channel n,214
+distribution,heatmap bins p0,100.0
+distribution,heatmap bins p10,100.0
+distribution,heatmap bins p25,100.0
+distribution,heatmap bins p50,100.0
+distribution,heatmap bins p75,100.0
+distribution,heatmap bins p90,100.0
+distribution,heatmap bins p100,100.0
+distribution,heatmap bins n,7500
+genre,Beauty & fashion | videos,139
+genre,Beauty & fashion | channels,8
+genre,Beauty & fashion | share chapters,0.9136690647482014
+genre,Beauty & fashion | share sponsor,0.1079136690647482
+genre,Beauty & fashion | median minutes,21.166666666666668
+genre,Beauty & fashion | median views,470739.0
+genre,Cars | videos,414
+genre,Cars | channels,11
+genre,Cars | share chapters,0.8623188405797102
+genre,Cars | share sponsor,0.5434782608695652
+genre,Cars | median minutes,22.21666666666667
+genre,Cars | median views,576538.0
+genre,Comedy & sketch | videos,151
+genre,Comedy & sketch | channels,9
+genre,Comedy & sketch | share chapters,0.7417218543046358
+genre,Comedy & sketch | share sponsor,0.2185430463576159
+genre,Comedy & sketch | median minutes,22.95
+genre,Comedy & sketch | median views,1539470.0
+genre,Education & how-to | videos,181
+genre,Education & how-to | channels,12
+genre,Education & how-to | share chapters,0.8232044198895028
+genre,Education & how-to | share sponsor,0.4419889502762431
+genre,Education & how-to | median minutes,17.883333333333333
+genre,Education & how-to | median views,561506.0
+genre,Engineering & making | videos,527
+genre,Engineering & making | channels,11
+genre,Engineering & making | share chapters,0.8937381404174574
+genre,Engineering & making | share sponsor,0.6280834914611005
+genre,Engineering & making | median minutes,17.3
+genre,Engineering & making | median views,1790417.0
+genre,Entertainment | videos,586
+genre,Entertainment | channels,12
+genre,Entertainment | share chapters,0.6023890784982935
+genre,Entertainment | share sponsor,0.5170648464163823
+genre,Entertainment | median minutes,23.95
+genre,Entertainment | median views,9834824.0
+genre,Finance & business | videos,578
+genre,Finance & business | channels,12
+genre,Finance & business | share chapters,0.78719723183391
+genre,Finance & business | share sponsor,0.7837370242214533
+genre,Finance & business | median minutes,21.825
+genre,Finance & business | median views,1052411.5
+genre,Fitness & health | videos,361
+genre,Fitness & health | channels,10
+genre,Fitness & health | share chapters,0.7257617728531855
+genre,Fitness & health | share sponsor,0.21052631578947367
+genre,Fitness & health | median minutes,16.95
+genre,Fitness & health | median views,733904.0
+genre,Food | videos,359
+genre,Food | channels,8
+genre,Food | share chapters,0.6211699164345403
+genre,Food | share sponsor,0.3788300835654596
+genre,Food | median minutes,21.5
+genre,Food | median views,731343.0
+genre,Gaming | videos,549
+genre,Gaming | channels,11
+genre,Gaming | share chapters,0.819672131147541
+genre,Gaming | share sponsor,0.3533697632058288
+genre,Gaming | median minutes,23.483333333333334
+genre,Gaming | median views,1201528.0
+genre,History & geography | videos,353
+genre,History & geography | channels,10
+genre,History & geography | share chapters,0.7082152974504249
+genre,History & geography | share sponsor,0.5949008498583569
+genre,History & geography | median minutes,22.466666666666665
+genre,History & geography | median views,1041120.0
+genre,Kids-safe science | videos,183
+genre,Kids-safe science | channels,10
+genre,Kids-safe science | share chapters,0.8142076502732241
+genre,Kids-safe science | share sponsor,0.48633879781420764
+genre,Kids-safe science | median minutes,15.35
+genre,Kids-safe science | median views,716773.0
+genre,Music | videos,294
+genre,Music | channels,8
+genre,Music | share chapters,0.7346938775510204
+genre,Music | share sponsor,0.16326530612244897
+genre,Music | median minutes,16.883333333333333
+genre,Music | median views,267713.0
+genre,Music analysis | videos,135
+genre,Music analysis | channels,8
+genre,Music analysis | share chapters,0.9555555555555556
+genre,Music analysis | share sponsor,0.2814814814814815
+genre,Music analysis | median minutes,17.75
+genre,Music analysis | median views,287296.0
+genre,News & commentary | videos,195
+genre,News & commentary | channels,10
+genre,News & commentary | share chapters,0.7897435897435897
+genre,News & commentary | share sponsor,0.39487179487179486
+genre,News & commentary | median minutes,17.116666666666667
+genre,News & commentary | median views,481949.0
+genre,Science | videos,750
+genre,Science | channels,16
+genre,Science | share chapters,0.672
+genre,Science | share sponsor,0.49066666666666664
+genre,Science | median minutes,20.233333333333334
+genre,Science | median views,2031965.0
+genre,Sports | videos,172
+genre,Sports | channels,8
+genre,Sports | share chapters,0.7209302325581395
+genre,Sports | share sponsor,0.5988372093023255
+genre,Sports | median minutes,24.908333333333335
+genre,Sports | median views,568022.0
+genre,Tech | videos,587
+genre,Tech | channels,14
+genre,Tech | share chapters,0.82793867120954
+genre,Tech | share sponsor,0.5809199318568995
+genre,Tech | median minutes,14.816666666666666
+genre,Tech | median views,976526.0
+genre,Travel | videos,208
+genre,Travel | channels,9
+genre,Travel | share chapters,0.7740384615384616
+genre,Travel | share sponsor,0.5625
+genre,Travel | median minutes,32.55833333333334
+genre,Travel | median views,1557935.5
+genre,Video essays | videos,340
+genre,Video essays | channels,8
+genre,Video essays | share chapters,0.8235294117647058
+genre,Video essays | share sponsor,0.7029411764705882
+genre,Video essays | median minutes,21.96666666666667
+genre,Video essays | median views,613731.0
+genre,Vlog & lifestyle | videos,438
+genre,Vlog & lifestyle | channels,9
+genre,Vlog & lifestyle | share chapters,0.9223744292237442
+genre,Vlog & lifestyle | share sponsor,0.6940639269406392
+genre,Vlog & lifestyle | median minutes,20.858333333333334
+genre,Vlog & lifestyle | median views,1259111.5
+duration bin,8-12 min | videos,1316
+duration bin,12-20 min | videos,2356
+duration bin,20-30 min | videos,2062
+duration bin,30+ min | videos,1766
+build(),alpha=-1.5 | ok,7500
+build(),alpha=0 | ok,7500
+build(),alpha=1.5 | ok,7500
+build(),"eta=0, alpha=0 | ok",7500
+build(),mean-params | ok,7500
+skips,"cutoff (UTC, snapshot mtime)",2026-12-13T08:41:38
+skips,no heatmap | count,713
+skips,no heatmap | share of tried v3 videos,0.14477157360406093
+skips,members-only | count,161
+skips,members-only | share of tried v3 videos,0.03269035532994924
+skips,age-restricted | count,13
+skips,age-restricted | share of tried v3 videos,0.0026395939086294416
+skips,duration out of range | count,2
+skips,duration out of range | share of tried v3 videos,0.0004060913705583756
+skips,error:ERROR: [youtube] MBRi7Bz8LZk: This video requires payment to | count,1
+skips,error:ERROR: [youtube] MBRi7Bz8LZk: This video requires payment to | share of tried v3 videos,0.0002030456852791878
+skips,error:ERROR: [youtube] a-EC76gHQPQ: This video requires payment to | count,1
+skips,error:ERROR: [youtube] a-EC76gHQPQ: This video requires payment to | share of tried v3 videos,0.0002030456852791878
+skips,tried v3 videos (saved v3 + skipped),4925
+skips by genre,Beauty & fashion | tried,184
+skips by genre,Beauty & fashion | share skipped for no heatmap,0.24456521739130435
+skips by genre,Cars | tried,253
+skips by genre,Cars | share skipped for no heatmap,0.04743083003952569
+skips by genre,Comedy & sketch | tried,208
+skips by genre,Comedy & sketch | share skipped for no heatmap,0.10576923076923077
+skips by genre,Education & how-to | tried,291
+skips by genre,Education & how-to | share skipped for no heatmap,0.3402061855670103
+skips by genre,Engineering & making | tried,255
+skips by genre,Engineering & making | share skipped for no heatmap,0.1411764705882353
+skips by genre,Entertainment | tried,282
+skips by genre,Entertainment | share skipped for no heatmap,0.04609929078014184
+skips by genre,Finance & business | tried,280
+skips by genre,Finance & business | share skipped for no heatmap,0.03214285714285714
+skips by genre,Fitness & health | tried,232
+skips by genre,Fitness & health | share skipped for no heatmap,0.0603448275862069
+skips by genre,Food | tried,179
+skips by genre,Food | share skipped for no heatmap,0.19553072625698323
+skips by genre,Gaming | tried,256
+skips by genre,Gaming | share skipped for no heatmap,0.06640625
+skips by genre,History & geography | tried,212
+skips by genre,History & geography | share skipped for no heatmap,0.27358490566037735
+skips by genre,Kids-safe science | tried,234
+skips by genre,Kids-safe science | share skipped for no heatmap,0.21794871794871795
+skips by genre,Music | tried,183
+skips by genre,Music | share skipped for no heatmap,0.22404371584699453
+skips by genre,Music analysis | tried,186
+skips by genre,Music analysis | share skipped for no heatmap,0.27419354838709675
+skips by genre,News & commentary | tried,235
+skips by genre,News & commentary | share skipped for no heatmap,0.14468085106382977
+skips by genre,Science | tried,348
+skips by genre,Science | share skipped for no heatmap,0.06609195402298851
+skips by genre,Sports | tried,210
+skips by genre,Sports | share skipped for no heatmap,0.13333333333333333
+skips by genre,Tech | tried,285
+skips by genre,Tech | share skipped for no heatmap,0.14035087719298245
+skips by genre,Travel | tried,236
+skips by genre,Travel | share skipped for no heatmap,0.11864406779661017
+skips by genre,Video essays | tried,166
+skips by genre,Video essays | share skipped for no heatmap,0.16265060240963855
+skips by genre,Vlog & lifestyle | tried,210
+skips by genre,Vlog & lifestyle | share skipped for no heatmap,0.14285714285714285
+skips,skips with unmapped genre,0
+channels,channel listings failed (skip_reasons.csv),33
+selection,statement,"hand-picked popular channels (21 genres); the most recent 8-60 min uploads; only videos with a most-replayed heatmap, which YouTube shows only for videos with enough views"

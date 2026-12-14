@@ -1,0 +1,304 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>:root{--ink:#14213D;--navy:#0F1A33;--paper:#F7F8FB;--soft:#4A5568;--line:#D9DFE8;--accent:#C2362C;--blue:#2563B8;--gold:#E8B04B}
+section{padding:112px 128px 150px;color:var(--ink);font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column;gap:36px;background:radial-gradient(circle at 100% 0%,#DCE5F2 0,rgba(220,229,242,0) 42%),linear-gradient(180deg,#FAFBFD 0%,#EEF2F7 100%)}
+section.dark{background:radial-gradient(circle at 88% 18%,#2A4272 0,rgba(42,66,114,0) 50%),linear-gradient(135deg,#0D172E 0%,#1A2B50 100%);color:#F3F1EA}
+.topbar{position:absolute;left:0;top:0;width:1920px;height:12px;background:linear-gradient(90deg,#C2362C 0%,#C2362C 30%,#2563B8 30%,#2563B8 100%)}
+.foot{position:absolute;left:128px;bottom:56px;width:1664px;display:flex;justify-content:space-between;font-size:24px;color:#6B7689;border-top:2px solid var(--line);padding-top:16px}
+.dark .foot{color:#9FB0CC;border-top-color:#2E4370}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0;font-weight:700;letter-spacing:-0.015em}
+h1{font-size:112px;line-height:1.02}
+h2{font-size:60px;line-height:1.1}
+h3{font-size:28px;line-height:1.25}
+p{margin:0;font-size:28px;line-height:1.4}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent)}
+.dark .eyebrow{color:#F2A08F}
+.head{display:flex;flex-direction:column;gap:12px}
+.lead{color:var(--soft);font-size:28px}
+.dark .lead{color:#C9D3E3}
+.small{font-size:24px;color:var(--soft);line-height:1.4}
+.dark .small{color:#C9D3E3}
+.row{display:flex;gap:40px;flex:1;min-height:0}
+.col{display:flex;flex-direction:column;gap:24px}
+.figcard{background:#FFFFFF;border-radius:20px;padding:24px 28px 20px;box-shadow:0 14px 36px rgba(20,33,61,0.12);display:flex;flex-direction:column;gap:12px;align-items:center}
+.figcard img{object-fit:contain}
+.cap{font-size:24px;color:#6B7689;align-self:flex-start}
+.panel{background:var(--navy);color:#F3F1EA;border-radius:20px;padding:40px;display:flex;flex-direction:column;justify-content:center;gap:32px}
+.kpi{display:flex;flex-direction:column;gap:6px}
+.kpi .num{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1;color:var(--accent)}
+.panel .kpi .num{color:var(--gold)}
+.kpi .lbl{font-size:24px;color:var(--soft);line-height:1.35}
+.panel .kpi .lbl{color:#C9D3E3}
+.kpis{display:flex;gap:24px}
+.kpis .kpi{flex:1;background:#FFFFFF;border-radius:16px;padding:24px 28px;box-shadow:0 8px 24px rgba(20,33,61,0.08);border-left:6px solid var(--accent)}
+.box{background:#FFFFFF;border-radius:20px;padding:40px 48px;display:flex;flex-direction:column;gap:16px;box-shadow:0 14px 36px rgba(20,33,61,0.10)}
+.math{font-size:30px;line-height:1.5}
+.math b{color:var(--accent)}
+.note{font-size:24px;color:var(--soft);font-style:italic}
+.cards{display:flex;gap:32px}
+.card{flex:1;background:rgba(255,255,255,0.06);border:2px solid #2E4370;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:16px}
+.card .k{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;color:var(--gold);line-height:1}
+.card h3{font-size:32px;color:#F3F1EA}
+.card p{font-size:26px;color:#C9D3E3}
+table.verdict{border-collapse:collapse;width:100%;font-size:28px;background:#FFFFFF}
+table.verdict th{text-align:left;font-size:24px;text-transform:uppercase;letter-spacing:0.08em;color:#F3F1EA;background:var(--navy);padding:20px 28px}
+table.verdict td{padding:24px 28px;border-bottom:1px solid var(--line);vertical-align:top}
+table.verdict td.ok{color:#1F6B3A;font-weight:600}
+table.verdict td.mid{color:#8A5A00;font-weight:600}
+table.verdict td.no{color:var(--accent);font-weight:600}
+.rise{animation:rise .6s ease-out both}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.panel .small{color:#C9D3E3}
+.panel .small b{color:#F3F1EA}
+@page{size:1920px 1080px;margin:0}html,body{margin:0}section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;break-after:page}.rise{animation:none!important}</style></head><body><section id="cover" class="dark" style="justify-content:center">
+
+
+<svg aria-label="Decorative video progress bar with ad markers" width="760" height="430" viewBox="0 0 760 430" style="position:absolute;right:96px;top:325px">
+<rect x="0" y="0" width="760" height="428" rx="28" fill="#FFFFFF" fill-opacity="0.05" stroke="#3A5288" stroke-width="2"/>
+<path d="M330 154 L330 274 L434 214 Z" fill="#F3F1EA" fill-opacity="0.85"/>
+<rect x="40" y="368" width="680" height="10" rx="5" fill="#3A5288"/>
+<rect x="40" y="368" width="420" height="10" rx="5" fill="#2563B8"/>
+<rect x="196" y="358" width="14" height="30" rx="3" fill="#E8B04B"/>
+<rect x="352" y="358" width="14" height="30" rx="3" fill="#E8B04B"/>
+<rect x="560" y="358" width="14" height="30" rx="3" fill="#E8B04B"/>
+<circle cx="460" cy="373" r="14" fill="#C2362C"/>
+</svg>
+<div style="width:1000px;display:flex;flex-direction:column;gap:32px">
+<p class="eyebrow">IEOR 240 · Final project · Fall 2026</p>
+<h1 class="rise">Where should YouTube mid&#8209;roll ads go?</h1>
+<p class="lead rise d1" style="font-size:32px">Exact optimization of ad placement on 7,500 real videos</p>
+<p class="small rise d2" style="margin-top:40px;font-size:26px;color:#E6EBF3">Shivam Bhatt · Anastasios Vemmos · Benito Jimenez Jaso · Laura Nungo Pinzon · Daniel Nachum · Eloy Bonniol</p>
+</div>
+
+
+</section>
+<section id="tradeoff" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">The question</p><h2>The trade-off</h2></div>
+<p class="lead">Each ad earns a view from everyone still watching, but some viewers leave.</p>
+<div class="figcard" style="flex:1">
+<svg aria-label="Schematic: audience share falls slowly over the video and drops a little at each ad; an early ad reaches more viewers but loses more of them" width="1560" height="440" viewBox="0 0 1560 440">
+<line x1="80" y1="380" x2="1540" y2="380" stroke="#14213D" stroke-width="3"/>
+<line x1="80" y1="30" x2="80" y2="380" stroke="#14213D" stroke-width="3"/>
+<text x="810" y="428" font-family="Inter, Arial" font-size="24" fill="#4A5568" text-anchor="middle">time in the video</text>
+<text x="40" y="205" font-family="Inter, Arial" font-size="24" fill="#4A5568" text-anchor="middle" transform="rotate(-90 40 205)">audience watching</text>
+<path d="M80 60 L500 115 L1540 252" fill="none" stroke="#9AA7BA" stroke-width="3" stroke-dasharray="10 10"/>
+<path d="M80 60 L500 115 L500 185 L1060 250 L1060 290 L1540 335" fill="none" stroke="#2563B8" stroke-width="7" stroke-linejoin="round"/>
+<rect x="476" y="20" width="48" height="40" rx="8" fill="#C2362C"/><text x="500" y="48" font-family="Inter, Arial" font-size="22" font-weight="600" fill="#FBFBF8" text-anchor="middle">AD</text>
+<rect x="1036" y="160" width="48" height="40" rx="8" fill="#C2362C"/><text x="1060" y="188" font-family="Inter, Arial" font-size="22" font-weight="600" fill="#FBFBF8" text-anchor="middle">AD</text>
+<text x="530" y="230" font-family="Inter, Arial" font-size="26" fill="#14213D">early ad: many see it, more leave</text>
+<text x="1090" y="330" font-family="Inter, Arial" font-size="26" fill="#14213D">late ad: few see it, few leave</text>
+<text x="1250" y="205" font-family="Inter, Arial" font-size="24" fill="#6B7689">dashed: no ads</text>
+</svg>
+<p class="cap">Illustration only.</p>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>2 / 14</span></div>
+
+</section>
+<section id="data" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Data</p><h2>7,500 public videos, three public signals</h2></div>
+<div class="kpis">
+<div class="kpi"><span class="num">7,500</span><span class="lbl">videos, 8–60 min</span></div>
+<div class="kpi"><span class="num">214</span><span class="lbl">channels</span></div>
+<div class="kpi"><span class="num">21</span><span class="lbl">genres</span></div>
+<div class="kpi"><span class="num">~50%</span><span class="lbl">have a sponsor segment</span></div>
+</div>
+<div class="figcard">
+<img src="img/calib_place.png" alt="Where creators place their first sponsor read: histogram by position, shares by genre, and chapter alignment" style="width:1240px;height:416px">
+<p class="cap">Signals: “most replayed” heatmap · creator chapters · SponsorBlock. Popular channels (median ≈ 4M subscribers); the heatmap shows replays, not audience size.</p>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>3 / 14</span></div>
+
+</section>
+<section id="problem" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">The model</p><h2>The optimization problem</h2></div>
+<div class="row" style="align-items:stretch">
+<div class="box" style="flex:1.3;justify-content:center">
+<p class="math">decision: <b>x<sub>t</sub> ∈ {0,1}</b>: an ad starts in slot t, t = 1…100</p>
+<p class="math">after the ad: a<sub>t</sub> = y<sub>t</sub> (1 − q<sub>t</sub> x<sub>t</sub>)</p>
+<p class="math">next slot: y<sub>t+1</sub> = (1 − h<sub>t</sub>) a<sub>t</sub>,  y<sub>1</sub> = 1</p>
+<p class="math">maximize <b>Σ<sub>t</sub> y<sub>t</sub> x<sub>t</sub> + λ · (1/T) Σ<sub>t</sub> a<sub>t</sub></b></p>
+<p class="math">s.t. Σ<sub>t</sub> x<sub>t</sub> ≤ K, at least 2 minutes between ads</p>
+</div>
+<div class="panel" style="flex:1">
+<p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:40px;font-weight:700;color:#E8B04B">Impressions + λ × watch time</p>
+<p class="small">λ = how many ad views one full watch is worth to the creator.</p>
+<p class="small">q<sub>t</sub>: share who leave at an ad. Lower before an interesting moment, at a chapter break or late in the video; higher right after another ad.</p>
+<p class="small">h<sub>t</sub>: share who leave in each slot anyway. Higher when the content is dull.</p>
+</div>
+</div>
+<p class="note">q<sub>t</sub> and h<sub>t</sub> use assumed viewer parameters, not measurements.</p>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>4 / 14</span></div>
+
+</section>
+<section id="course" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Methods from the course</p><h2>Integer program, LP relaxation, branch and bound</h2></div>
+<div class="row" style="align-items:stretch;flex:none;height:440px">
+<div class="box" style="flex:1.2;justify-content:center">
+<h3>McCormick linearization of z<sub>t</sub> = y<sub>t</sub> · x<sub>t</sub></h3>
+<p class="math">z<sub>t</sub> ≤ x<sub>t</sub>     z<sub>t</sub> ≤ y<sub>t</sub></p>
+<p class="math">z<sub>t</sub> ≥ y<sub>t</sub> − (1 − x<sub>t</sub>)     z<sub>t</sub> ≥ 0</p>
+<p class="note">Not covered in the course. Exact because x<sub>t</sub> is binary.</p>
+</div>
+<div class="panel" style="flex:1">
+<div class="kpi"><span class="num">tens of s</span><span class="lbl">to solve at 100 slots (HiGHS via SciPy)</span></div>
+<div class="kpi"><span class="num">&gt; 60 s</span><span class="lbl">at 150 slots: optimality not proven within a minute</span></div>
+<p class="small">Why: the LP relaxation is weak.</p>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>5 / 14</span></div>
+
+</section>
+<section id="dp" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Beyond the course, part 1</p><h2>Dynamic programming</h2></div>
+<div class="row" style="align-items:center">
+<div class="col" style="flex:1">
+<p style="font-size:40px;font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;line-height:1.2">After an ad, everything later scales with the audience left.</p>
+<div class="box"><p class="math">State = <b>(slot of the last ad, ads left)</b></p><p class="small">Fill the table backwards from the end of the video.</p></div>
+<div class="kpis"><div class="kpi"><span class="num">Exact</span><span class="lbl">same optimum as the integer program</span></div><div class="kpi"><span class="num">ms</span><span class="lbl">per video</span></div></div>
+</div>
+<div class="figcard">
+<svg aria-label="Sketch of the dynamic-programming table: rows are ads left, columns are the slot of the last ad, filled right to left" width="700" height="470" viewBox="0 0 720 480">
+<g font-family="Inter, Arial" font-size="22" fill="#4A5568"><text x="400" y="470" text-anchor="middle">slot of the last ad →</text><text x="24" y="210" text-anchor="middle" transform="rotate(-90 24 210)">ads left</text></g>
+<g stroke="#14213D" stroke-width="2"><rect x="80" y="40" width="640" height="360" fill="#FFFFFF"/>
+<line x1="80" y1="130" x2="720" y2="130"/><line x1="80" y1="220" x2="720" y2="220"/><line x1="80" y1="310" x2="720" y2="310"/>
+<line x1="160" y1="40" x2="160" y2="400"/><line x1="240" y1="40" x2="240" y2="400"/><line x1="320" y1="40" x2="320" y2="400"/><line x1="400" y1="40" x2="400" y2="400"/><line x1="480" y1="40" x2="480" y2="400"/><line x1="560" y1="40" x2="560" y2="400"/><line x1="640" y1="40" x2="640" y2="400"/></g>
+<g fill="#2563B8" opacity="0.25"><rect x="561" y="41" width="158" height="358"/><rect x="401" y="131" width="158" height="268"/></g>
+<g font-family="Inter, Arial" font-size="22" fill="#14213D" text-anchor="middle"><text x="60" y="92">3</text><text x="60" y="182">2</text><text x="60" y="272">1</text><text x="60" y="362">0</text></g>
+<path d="M690 430 L420 430" stroke="#C2362C" stroke-width="5" fill="none"/><path d="M420 430 L440 418 L440 442 Z" fill="#C2362C"/>
+</svg>
+<p class="cap">Table filled right to left.</p>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>6 / 14</span></div>
+
+</section>
+<section id="network" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Beyond the course, part 2</p><h2>A network view: flow with gains</h2></div>
+<div class="row">
+<div class="figcard">
+<img src="img/flow_scaling_v2.png" alt="Solve time against number of slots, log scale: dynamic program and flow LP in milliseconds, McCormick integer program reaching the 60-second limit" style="width:840px;height:550px">
+<p class="cap">Solve time vs slots (log scale, median of 6 videos).</p>
+</div>
+<div class="panel" style="flex:1">
+<div class="kpi"><span class="num">168 / 168</span><span class="lbl">test videos: flow LP = DP to machine precision, always a single plan</span></div>
+<div class="kpi"><span class="num">~30% vs ~1%</span><span class="lbl">bound gap with a watch-time cap: integer-program relaxation vs flow LP</span></div>
+<div class="kpi"><span class="num">~0.1 s</span><span class="lbl">Lagrangian price + path ranking proves the capped optimum</span></div>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>7 / 14</span></div>
+
+</section>
+<section id="bench" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Benchmark · in simulation · 7,500 videos</p><h2>Against rules of thumb</h2></div>
+<div class="kpis">
+<div class="kpi"><span class="num">≈ 84%</span><span class="lbl">one ad every 4 minutes</span></div>
+<div class="kpi"><span class="num">≈ 86%</span><span class="lbl">even spacing</span></div>
+<div class="kpi"><span class="num">&gt; 99%</span><span class="lbl">greedy and local search</span></div>
+</div>
+<div class="figcard">
+<img src="img/scale_rules.png" alt="Gain share of each placement rule under five viewer-model settings; greedy and local search near 1.0, every 4 minutes around 0.84" style="width:1600px;height:410px">
+<p class="cap">Gain share = share of the possible improvement over no ads that a plan captures. Panels: viewer-model settings.</p>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>8 / 14</span></div>
+
+</section>
+<section id="headline" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">The headline · in simulation</p><h2>About 11% more impressions, same number of ads</h2></div>
+<div class="row">
+<div class="panel" style="width:440px">
+<div class="kpi"><span class="num" style="font-size:96px">+10.8%</span><span class="lbl">vs every 4 min, 95% CI [10.2, 11.6]</span></div>
+<p class="small">10.7–11.5% across viewer assumptions.</p>
+<p class="small"><b style="color:#F3F1EA">Watch time: no claim.</b> ±0.7 points depending on the assumption.</p>
+<p class="small">Free ad count: +4.5% in the combined objective.</p>
+</div>
+<div class="figcard" style="flex:1;justify-content:center">
+<img src="img/fig1_uplift.png" alt="Impression uplift of the optimum over one ad every 4 minutes, by viewer setting; matched ad count about 10.7 to 12.9 percent" style="width:1120px;height:441px">
+<p class="cap">Orange diamonds: same ad count as every 4 minutes.</p>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>9 / 14</span></div>
+
+</section>
+<section id="curve" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Trade-off · in simulation</p><h2>λ from 1 to 10: −5% impressions, lost watch time 20% → 11%</h2></div>
+<div class="figcard">
+<img src="img/scale_pareto.png" alt="Trade-off curves: ad impressions per view and ads per 10 minutes against percent watch time lost, one point per lambda" style="width:1500px;height:521px">
+<p class="cap">Blue: all videos with 95% CIs. Grey: one line per genre.</p>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>10 / 14</span></div>
+
+</section>
+<section id="reality" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Real data · no viewer model</p><h2>Viewers skip sponsor reads</h2></div>
+<div class="row">
+<div class="figcard" style="justify-content:center">
+<img src="img/fig2_avoidance.png" alt="Replay level around sponsor reads compared with two placebos: a sharp spike right after the read ends" style="width:1080px;height:409px">
+<p class="cap">Replay level around 2,150 sponsor reads vs two placebos.</p>
+</div>
+<div class="panel" style="flex:1;gap:24px">
+<div class="kpi"><span class="num">5,626</span><span class="lbl">sponsor reads in 3,780 videos</span></div>
+<div class="kpi"><span class="num">20 / 60 / 20</span><span class="lbl">% first min / mid / last min</span></div>
+<div class="kpi"><span class="num">82%</span><span class="lbl">follow their channel’s habit (60% by chance)</span></div>
+<div class="kpi"><span class="num">+0.29</span><span class="lbl">replay jump right after a read</span></div>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>11 / 14</span></div>
+
+</section>
+<section id="verdict" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Checking at scale</p><h2>Which of our original claims survived</h2></div>
+<div class="box" style="padding:0;overflow:hidden">
+<table class="verdict">
+<tr><th>Original claim</th><th>Verdict</th></tr>
+<tr><td>About 11% more impressions than every 4 minutes</td><td class="ok">Survives: in simulation, at the same ad count</td></tr>
+<tr><td>The optimal plan loses less watch time</td><td class="no">Dropped: sign depends on assumptions</td></tr>
+<tr><td>Chapter breaks are the best simple rule</td><td class="mid">Conditional on the assumed chapter effect</td></tr>
+<tr><td>Ads in the most boring moments are worst</td><td class="mid">Conditional on viewers liking cliffhangers</td></tr>
+<tr><td>Value of one full view, in ad views (λ)</td><td class="no">Withdrawn: not identified from data</td></tr>
+</table>
+</div>
+<p class="small">One survives, two are conditional, two are dropped.</p>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>12 / 14</span></div>
+
+</section>
+<section id="uncertainty" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Uncertainty · in simulation · 1,200 videos, 202 channels</p><h2>Planning for the average viewer is enough</h2></div>
+<div class="row">
+<div class="figcard">
+<img src="img/stoch_vss.png" alt="Value of the stochastic solution near zero; betting on one viewer type costs about 2.4 points; perfect information worth 3.7 to 4.9 points" style="width:960px;height:536px">
+<p class="cap">Blue: value of the stochastic solution. Orange: cost of planning for one viewer type.</p>
+</div>
+<div class="panel" style="flex:1">
+<div class="kpi"><span class="num">50</span><span class="lbl">viewer scenarios per video; exact scenario branch and bound, ~0.01 s each</span></div>
+<div class="kpi"><span class="num">0.05 pts</span><span class="lbl">stochastic plan vs average parameters: essentially nothing</span></div>
+<div class="kpi"><span class="num">2.4 pts</span><span class="lbl">cost of betting on one extreme viewer type</span></div>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>13 / 14</span></div>
+
+</section>
+<section id="takeaways" class="dark">
+
+<div class="head"><p class="eyebrow">Limitations and takeaways</p><h2>What we can and can’t say</h2></div>
+<div class="cards">
+<div class="card rise"><span class="k">1</span><h3>Exact and fast</h3><p>The dynamic program, or the equivalent flow LP, solves each video exactly in milliseconds.</p></div>
+<div class="card rise d1"><span class="k">2</span><h3>Every 4 minutes leaves about a sixth</h3><p>In simulation, a fixed schedule misses about 16% of the achievable gain.</p></div>
+<div class="card rise d2"><span class="k">3</span><h3>Rules need assumptions</h3><p>Content-based rules of thumb depend on viewer effects public data can’t confirm.</p></div>
+</div>
+<p class="small">Limitations: no real retention or ad-abandonment data · skip artefacts in the heatmap around sponsor reads · popular channels only · the 11% holds the ad count fixed, not watch time.</p>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:8px"><p style="font-family:'Space Grotesk',Arial,sans-serif;font-size:40px;font-weight:700">Thanks for watching</p><p style="font-size:26px;color:#E8B04B">Shivam Bhatt · Anastasios Vemmos · Benito Jimenez Jaso · Laura Nungo Pinzon · Daniel Nachum · Eloy Bonniol</p></div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>14 / 14</span></div>
+
+</section>
+</body></html>

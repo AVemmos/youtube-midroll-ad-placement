@@ -1,0 +1,18 @@
+<section id="course" >
+<div class="topbar"></div>
+<div class="head"><p class="eyebrow">Methods from the course</p><h2>Integer program, LP relaxation, branch and bound</h2></div>
+<div class="row" style="align-items:stretch;flex:none;height:440px">
+<div class="box" style="flex:1.2;justify-content:center">
+<h3>McCormick linearization of z<sub>t</sub> = y<sub>t</sub> · x<sub>t</sub></h3>
+<p class="math">z<sub>t</sub> ≤ x<sub>t</sub>     z<sub>t</sub> ≤ y<sub>t</sub></p>
+<p class="math">z<sub>t</sub> ≥ y<sub>t</sub> − (1 − x<sub>t</sub>)     z<sub>t</sub> ≥ 0</p>
+<p class="note">Not covered in the course. Exact because x<sub>t</sub> is binary.</p>
+</div>
+<div class="panel" style="flex:1">
+<div class="kpi"><span class="num">tens of s</span><span class="lbl">to solve at 100 slots (HiGHS via SciPy)</span></div>
+<div class="kpi"><span class="num">&gt; 60 s</span><span class="lbl">at 150 slots: optimality not proven within a minute</span></div>
+<p class="small">Why: the LP relaxation is weak.</p>
+</div>
+</div>
+<div class="foot"><span>IEOR 240 · Where should mid-roll ads go?</span><span>5 / 14</span></div>
+</section>

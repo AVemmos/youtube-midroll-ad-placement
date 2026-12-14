@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engagement Curve Explorer</title>
+<meta name="claude:search" content="An interactive explorer of YouTube engagement curves for 168 long-form videos from 14 channels. Pick a video to see its most-replayed interest curve over time, with chapter breaks, sponsor segments and optimal versus evenly spaced ad positions, the model's per-moment ad quit rate and natural drift, and the simulated audience curves, or browse a grid of every curve. Works like a data viewer or small-multiples chart for an ad-placement optimization project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a clear data viewer for a class project, honest and calm
+   IDEA a video timeline scrubber: the engagement curve sits where a player's progress bar would be
+   PICTURE one large interest curve with chapter ticks, sponsor bands and ad pins; below, every curve as a small multiple
+   COLOUR white / night ground, ink text, blue curve (#257de0), orange sponsor bands, ink ad pins
+   TYPE Space Grotesk headings + Inter text
+   LAYOUT laptop: title and controls row, big chart full width, stats strip, then the grid; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12151b);--ink:light-dark(#15171d,#e8eaef);--mut:light-dark(#5b6170,#9aa1b0);--line:light-dark(#e3e5ea,#272c36);--soft:light-dark(#f5f6f8,#181c24);--blue:light-dark(#257de0,#4c9bf0);--fill:light-dark(#257de033,#4c9bf033);--org:light-dark(#f47230,#ff8a4c);--orgf:light-dark(#f4723026,#ff8a4c2e);--red:light-dark(#d93a26,#ff6b52);--gray:light-dark(#a3a8b3,#5d6472)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.6vw,44px);line-height:1.05}
+h2{font-size:24px;line-height:1.2;margin-bottom:10px}
+.sub{color:var(--mut);margin:6px 0 0;max-width:70ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin-top:18px}
+.ctl label{display:grid;gap:3px;font-size:13px;color:var(--mut)}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
+#vid{width:min(520px,100%)}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--mut)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.nav{display:flex;gap:8px}
+.tg{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--mut);margin-top:12px}
+.tg label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}
+.tg input{width:18px;height:18px;accent-color:var(--blue)}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-top:22px}
+.head h2{margin:0;font-size:22px}
+.head a{color:var(--blue);font-size:14px;white-space:nowrap}
+.fig{position:relative;height:clamp(300px,46vh,460px);margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-110%);display:none;z-index:2}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-top:14px}
+.st{background:var(--soft);border-radius:10px;padding:10px 14px}
+.st b{display:block;font-family:'Space Grotesk',Inter,sans-serif;font-size:24px;white-space:nowrap}
+.st span{font-size:13px;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.panel{margin-top:22px}
+.panel h3{font:700 19px/1.25 'Space Grotesk',Inter,sans-serif;margin:0}
+.panel .leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mut);margin:4px 0 0}
+.panel .leg span{display:inline-flex;align-items:center;gap:6px}
+.panel .why{font-size:14px;color:var(--mut);margin:6px 0 0;max-width:80ch}
+.fig.sm{height:clamp(220px,30vh,300px)}
+.ln{display:inline-block;width:18px;height:0;border-top:3px solid}
+.said{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.said h3{font:700 17px/1.25 'Space Grotesk',Inter,sans-serif;margin:0 0 4px}
+#said{margin:0;font-size:16px;line-height:1.5;min-height:3em;max-width:90ch}
+#said .now{background:var(--fill);border-radius:3px;padding:0 2px}
+#spk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:12px}
+#spk button{display:block;text-align:left;height:auto;padding:10px 12px;border-radius:8px;font-size:14px;line-height:1.45;color:var(--ink)}
+#spk button b{display:block;font-size:13px;color:var(--mut);margin-bottom:3px}
+.grid-band{background:var(--soft);border-top:1px solid var(--line)}
+.chan{margin-top:18px}
+.chan h3{font:600 15px/1.3 Inter,sans-serif;margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.card{display:block;text-align:left;padding:6px 8px 8px;border-radius:8px;background:var(--bg);min-height:0;height:auto}
+.card.on{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.card svg{display:block;width:100%;height:42px}
+.card span{display:block;font-size:13px;line-height:1.3;color:var(--mut);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.load{padding:40px;text-align:center;color:var(--mut)}
+@media(max-width:600px){.fig{height:300px}#vid{width:100%}.ctl label{width:100%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1 id="h1">Engagement curves for 3,466 YouTube videos</h1>
+<p class="sub">Each curve is YouTube’s public “most replayed” graph: how often each moment gets watched, scaled 0 to 1. This is the interest signal our ad-placement model optimizes against.</p>
+<div class="ctl">
+<label for="gen">Genre<select id="gen"></select></label>
+<label for="ch">Channel<select id="ch"></select></label>
+<label for="vid">Video<select id="vid"></select></label>
+<span class="nav"><button id="prev" aria-label="Previous video">← Prev</button><button id="next" aria-label="Next video">Next →</button></span>
+</div>
+<div class="tg">
+<label><input type="checkbox" id="tChap" checked><span class="sw" style="border-top:2px dotted var(--mut);height:0;width:16px"></span>Chapter starts</label>
+<label><input type="checkbox" id="tSp" checked><span class="sw" style="background:var(--orgf);border:1px solid var(--org)"></span>Sponsor / self-promo segments</label>
+<label><input type="checkbox" id="tOpt" checked><span class="sw" style="background:var(--ink);width:4px"></span>Optimal ads (DP)</label>
+<label><input type="checkbox" id="tTx"><span class="sw" style="background:var(--ink);border-radius:2px;width:12px;height:12px;opacity:.15"></span>Only videos with a transcript</label>
+<label><input type="checkbox" id="tEven"><span class="sw" style="border-left:2px dashed var(--mut);width:4px;height:12px"></span>Evenly spaced ads</label>
+</div>
+<div class="head"><h2 id="vt">Loading…</h2><a id="yt" href="#" target="_blank" rel="noopener">Open on YouTube</a></div>
+<div class="fig" id="fig"><svg id="chart" role="img" aria-label="Engagement curve of the selected video"></svg><div class="tip" id="tip"></div></div>
+<div class="said" id="saidBox"><h3>What’s being said</h3><p id="said" aria-live="polite"></p><div id="spk"></div></div>
+<div class="panel"><h3>What an ad would cost at each moment</h3>
+<p class="leg"><span><i class="ln" style="border-color:var(--red)"></i>Viewers who quit if an ad starts here (q)</span><span><i class="ln" style="border-color:var(--gray)"></i>Viewers who drift away on their own per slot (h)</span><span><i class="sw" style="background:var(--line)"></i>No ads allowed</span></p>
+<p class="why">Both come from the interest curve above: boring stretches raise drift, and an exciting next minute or a chapter break lowers the cost of an ad. The optimizer places ads in the dips of the red line.</p>
+<div class="fig sm"><svg id="c2" role="img" aria-label="Ad quit rate and natural drift per moment"></svg><div class="tip" id="tip2"></div></div></div>
+<div class="panel"><h3>Audience still watching</h3>
+<p class="leg"><span><i class="ln" style="border-color:var(--gray)"></i>No ads</span><span><i class="ln" style="border-color:var(--mut);border-top-style:dashed"></i>Evenly spaced ads</span><span><i class="ln" style="border-color:var(--blue)"></i>Optimal ads</span></p>
+<p class="why">Each step down at an ad is viewers who quit. The area under each curve is watch time; the height at each ad is how many people see it.</p>
+<div class="fig sm"><svg id="c3" role="img" aria-label="Share of the audience still watching under three plans"></svg><div class="tip" id="tip3"></div></div></div>
+<div class="stats" id="stats"></div>
+<p class="note">Optimal and evenly spaced plans use the same number of ads (about one per 4 minutes, at most 8), λ = 10. “Gain” is the optimal plan’s extra ad impressions over evenly spaced, from our model. Sponsor segments are crowdsourced (SponsorBlock).</p>
+</div></header>
+
+<section class="band grid-band"><div class="wrap">
+<h2>Every curve at a glance</h2>
+<p class="sub" style="margin-top:0" id="gsub">Grouped by channel. Click any curve to open it above. Notice the spikes: these are the moments people rewind to.</p>
+<div id="grid"><p class="load" id="load">Loading data…</p></div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mmss=s=>{s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const fmtV=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+'M':n>=1e3?Math.round(n/1e3)+'K':String(n||0);
+let D=[],cur=0,chans=[],genres=[];const G={},TX={};const gslug=g=>g.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+const s=$('chart'),tip=$('tip');
+function list(){const g=$('gen').value,c=$('ch').value,tx=$('tTx').checked;return D.map((v,i)=>i).filter(i=>(g==='all'||D[i].g===g)&&(c==='all'||D[i].ch===c)&&(!tx||D[i].tx))}
+function fillChannels(){const g=$('gen').value,tx=$('tTx').checked,L=D.filter(v=>(g==='all'||v.g===g)&&(!tx||v.tx));chans=[...new Set(L.map(v=>v.ch))].sort((a,b)=>a.localeCompare(b));
+  const prev=$('ch').value;$('ch').innerHTML=`<option value="all">All channels (${L.length})</option>`+chans.map(c=>`<option>${esc(c)}</option>`).join('');$('ch').value=chans.includes(prev)?prev:'all'}
+async function detail(v){const k=gslug(v.g);if(!G[k])G[k]=fetch('g/'+k+'.json').then(r=>r.json());const m=await G[k];Object.assign(v,m[v.id]);
+  if(v.tx&&!TX[v.id])TX[v.id]=fetch('tx/'+encodeURIComponent(v.id)+'.json').then(r=>r.json()).catch(()=>null);v.lines=v.tx?await TX[v.id]:null;return v}
+function fillVideos(){const L=list();$('vid').innerHTML=L.map(i=>`<option value="${i}">${esc(D[i].t)} (${mmss(D[i].d)})</option>`).join('');if(!L.includes(cur)&&L.length)cur=L[0];$('vid').value=cur}
+function draw(){
+  if(!D.length||!D[cur].q)return;const v=D[cur],W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const m={l:44,r:16,t:30,b:38},iw=W-m.l-m.r,ih=H-m.t-m.b,n=v.c.length,X=t=>m.l+t/v.d*iw,Y=y=>m.t+(1-y)*ih;
+  let h='';
+  for(let g=0;g<=4;g++){const y=Y(g/4);h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-8}" y="${y+4}" text-anchor="end" font-size="13" fill="var(--mut)">${(g/4).toFixed(g%2?2:1).replace('.00','').replace(/\.50$/,'.5')}</text>`}
+  const step=v.d>2400?600:v.d>1200?300:120,small=W<520;
+  for(let t=0;t<=v.d;t+=step*(small?2:1))h+=`<text x="${X(t)}" y="${H-12}" text-anchor="middle" font-size="13" fill="var(--mut)">${Math.round(t/60)} min</text>`;
+  if($('tSp').checked)for(const [a,b,c] of v.sp)h+=`<rect x="${X(a)}" y="${m.t}" width="${Math.max(2,X(b)-X(a))}" height="${ih}" fill="var(--orgf)" stroke="var(--org)" stroke-opacity="${c==='sponsor'?.9:.4}"/>`;
+  if($('tChap').checked)for(const [a] of v.chap)if(a>0)h+=`<line x1="${X(a)}" x2="${X(a)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--mut)" stroke-dasharray="2 4"/>`;
+  const pts=v.c.map((y,i)=>[X((i+.5)/n*v.d),Y(y)]);
+  h+=`<path d="M${pts[0][0]},${Y(0)} ${pts.map(p=>'L'+p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')} L${pts[n-1][0]},${Y(0)}Z" fill="var(--fill)"/>`;
+  h+=`<polyline points="${pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round"/>`;
+  if($('tEven').checked)for(const a of v.even)h+=`<line x1="${X(a)}" x2="${X(a)}" y1="${m.t-8}" y2="${m.t+ih}" stroke="var(--mut)" stroke-width="2" stroke-dasharray="6 4"/>`;
+  if($('tOpt').checked)v.opt.forEach((a,k)=>{h+=`<line x1="${X(a)}" x2="${X(a)}" y1="${m.t-8}" y2="${m.t+ih}" stroke="var(--ink)" stroke-width="2"/><circle cx="${X(a)}" cy="${m.t-12}" r="9" fill="var(--ink)"/><text x="${X(a)}" y="${m.t-8}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--bg)" style="stroke:none">${k+1}</text>`});
+  h+=`<line id="xh" y1="${m.t}" y2="${m.t+ih}" stroke="var(--ink)" stroke-opacity=".35" visibility="hidden"/><circle id="xd" r="5" fill="var(--blue)" stroke="var(--bg)" stroke-width="2" visibility="hidden"/>`;
+  h+=`<rect id="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent"/>`;
+  s.innerHTML=h;
+  const hit=s.querySelector('#hit'),xh=s.querySelector('#xh'),xd=s.querySelector('#xd');
+  const move=ev=>{const r=s.getBoundingClientRect(),px=Math.min(Math.max(ev.clientX-r.left,m.l),m.l+iw),t=(px-m.l)/iw*v.d,i=Math.min(n-1,Math.floor(t/v.d*n));
+    xh.setAttribute('x1',px);xh.setAttribute('x2',px);xh.setAttribute('visibility','visible');xd.setAttribute('cx',pts[i][0]);xd.setAttribute('cy',pts[i][1]);xd.setAttribute('visibility','visible');
+    const chap=[...v.chap].reverse().find(c=>c[0]<=t),sp=v.sp.find(q=>t>=q[0]&&t<=q[1]),ad=v.opt.findIndex(a=>Math.abs(X(a)-px)<6);
+    tip.textContent=`${mmss(t)} · interest ${v.c[i].toFixed(2)}${chap?' · '+chap[1]:''}${sp?' · '+sp[2]:''}${ad>=0?' · optimal ad '+(ad+1):''}`;
+    tip.style.display='block';tip.style.left=Math.min(Math.max(px,120),W-120)+'px';tip.style.top=Math.max(pts[i][1],40)+'px';said(t)};
+  hit.addEventListener('pointermove',move);hit.addEventListener('pointerleave',()=>{tip.style.display='none';xh.setAttribute('visibility','hidden');xd.setAttribute('visibility','hidden')});
+}
+function lines(sv,tp,ser,ymax,yfmt,ytick,opts){
+  const v=D[cur],W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;
+  const m={l:52,r:16,t:22,b:34},iw=W-m.l-m.r,ih=H-m.t-m.b,n=ser[0].vals.length,X=t=>m.l+t/v.d*iw,Y=y=>m.t+(1-y/ymax)*ih,T=i=>i/n*v.d;
+  let h='';
+  for(let g=0;g<=4;g++){const val=ymax*g/4,y=Y(val);h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l-8}" y="${y+4}" text-anchor="end" font-size="13" fill="var(--mut)">${ytick(val)}</text>`}
+  const step=v.d>2400?600:v.d>1200?300:120,small=W<520;
+  for(let t=0;t<=v.d;t+=step*(small?2:1))h+=`<text x="${X(t)}" y="${H-10}" text-anchor="middle" font-size="13" fill="var(--mut)">${Math.round(t/60)} min</text>`;
+  if(opts.blocked){let run=null;const out=[];v.ok.forEach(i=>{if(run&&i===run[1]+1)run[1]=i;else{if(run)out.push(run);run=[i,i]}});if(run)out.push(run);
+    for(const [a,b] of out)h+=`<rect x="${X(T(a))}" y="${m.t}" width="${Math.max(2,X(T(b+1))-X(T(a)))}" height="${ih}" fill="var(--line)" opacity=".7"/>`}
+  if($('tChap').checked)for(const [a] of v.chap)if(a>0)h+=`<line x1="${X(a)}" x2="${X(a)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--mut)" stroke-dasharray="2 4"/>`;
+  for(const se of ser)h+=`<polyline points="${se.vals.map((y,i)=>X(T(i)).toFixed(1)+','+Y(Math.min(y,ymax)).toFixed(1)).join(' ')}" fill="none" stroke="${se.color}" stroke-width="${se.w||2}" ${se.dash?'stroke-dasharray="6 4"':''} stroke-linejoin="round"/>`;
+  if(opts.pins&&$('tOpt').checked)v.opt.forEach((a,k)=>{const i=Math.min(n-1,Math.floor(a/v.d*n)),pv=opts.pins[i];h+=`<line x1="${X(a)}" x2="${X(a)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--ink)" stroke-width="1.5" opacity=".55"/><circle cx="${X(a)}" cy="${Y(Math.min(pv,ymax))}" r="6" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/><text x="${X(a)}" y="${m.t-6}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${k+1}</text>`});
+  h+=`<line class="xh" y1="${m.t}" y2="${m.t+ih}" stroke="var(--ink)" stroke-opacity=".35" visibility="hidden"/><rect class="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent"/>`;
+  sv.innerHTML=h;
+  const hit=sv.querySelector('.hit'),xh=sv.querySelector('.xh');
+  hit.addEventListener('pointermove',ev=>{const r=sv.getBoundingClientRect(),px=Math.min(Math.max(ev.clientX-r.left,m.l),m.l+iw),i=Math.min(n-1,Math.floor((px-m.l)/iw*n));
+    xh.setAttribute('x1',px);xh.setAttribute('x2',px);xh.setAttribute('visibility','visible');
+    tp.textContent=mmss(T(i))+' · '+ser.map(se=>se.name+' '+yfmt(se.vals[i])).join(' · ')+(v.ok.includes(i)?' · no ads allowed':'');
+    tp.style.display='block';tp.style.left=Math.min(Math.max(px,150),W-150)+'px';tp.style.top='30px'});
+  hit.addEventListener('pointerleave',()=>{tp.style.display='none';xh.setAttribute('visibility','hidden')});
+}
+function drawModel(){if(!D.length||!D[cur].q)return;const v=D[cur];
+  const qmax=Math.max(4,Math.ceil(Math.max(...v.q)/2)*2);
+  lines($('c2'),$('tip2'),[{vals:v.h,color:'var(--gray)',name:'drift',w:2},{vals:v.q,color:'var(--red)',name:'quit if ad',w:2.5}],qmax,x=>x.toFixed(1)+'%',x=>(Number.isInteger(x)?x:x.toFixed(1))+'%',{blocked:true,pins:v.q});
+  const ser=[{vals:v.cn,color:'var(--gray)',name:'no ads'}];if($('tEven').checked)ser.push({vals:v.ce,color:'var(--mut)',dash:1,name:'even'});ser.push({vals:v.co,color:'var(--blue)',name:'optimal',w:2.5});
+  lines($('c3'),$('tip3'),ser,1,x=>Math.round(100*x)+'%',x=>Math.round(100*x)+'%',{pins:v.co});
+}
+const ro=new ResizeObserver(()=>{draw();drawModel()});ro.observe(s);ro.observe($('c2'));ro.observe($('c3'));
+function lineAt(L,t){let k=0;for(let j=0;j<L.length;j++){if(L[j][0]<=t)k=j;else break}return k}
+function quote(L,t,before,after){return L.filter(l=>l[0]>=t-before&&l[0]<=t+after).map(l=>l[1]).join(' ')}
+function said(t){const v=D[cur],el=$('said');if(!v.lines){el.innerHTML='<span style="color:var(--mut)">'+(v.tx?'Transcript not available.':'No transcript downloaded for this video yet. Tick “Only videos with a transcript” to browse the ones that have one.')+'</span>';return}
+  if(t==null){el.innerHTML='<span style="color:var(--mut)">Hover over the curve to read what’s being said at that moment, or open one of the top spikes below.</span>';return}
+  const L=v.lines,k=lineAt(L,t),a=Math.max(0,k-2),b=Math.min(L.length,k+3);
+  el.innerHTML='<b>'+mmss(t)+'</b> · '+L.slice(a,b).map((l,j)=>a+j===k?'<span class="now">'+esc(l[1])+'</span>':esc(l[1])).join(' ')}
+function spikes(v){const n=v.c.length,sp=v.sp||[],out=[],idx=v.c.map((y,i)=>i).sort((a,b)=>v.c[b]-v.c[a]);
+  for(const i of idx){const t=(i+.5)/n*v.d;if(i<4||i>96||sp.some(q=>t>=q[0]-5&&t<=q[1]+5))continue;if(out.some(o=>Math.abs(o.i-i)<8))continue;if(v.c[i]<.3)break;out.push({i,t});if(out.length===3)break}
+  return out.sort((a,b)=>a.t-b.t)}
+function showSpikes(){const v=D[cur];if(!v.lines){$('spk').innerHTML='';return}
+  $('spk').innerHTML=spikes(v).map(o=>`<button data-t="${o.t}"><b>Spike at ${mmss(o.t)} · replayed ${v.c[o.i].toFixed(2)}</b>“${esc(quote(v.lines,o.t,10,8).slice(0,260))}…”</button>`).join('')||'<span style="color:var(--mut);font-size:14px">No clear spikes in this video.</span>'}
+async function show(){const v=D[cur];$('vt').textContent=v.ch+': '+v.t;$('yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(v.id);
+  const want=cur;await detail(v);if(want!==cur)return;said(null);showSpikes();$('vt').textContent=v.ch+': '+v.t;$('yt').href='https://www.youtube.com/watch?v='+encodeURIComponent(v.id);
+  const sp=v.sp.filter(q=>q[2]==='sponsor');
+  $('stats').innerHTML=[[mmss(v.d),'length'],[fmtV(v.views),'views'],[v.chap.length,'chapters'],[sp.length?mmss(sp[0][0]):'none','first sponsor read'],[v.opt.length,'ads (optimal & even)'],[(v.gain>=0?'+':'')+v.gain+'%','gain vs even spacing']].map(([b,l])=>`<div class="st"><b>${esc(b)}</b><span>${l}</span></div>`).join('');
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',+c.dataset.i===cur));draw();drawModel()}
+function spark(c){const n=c.length;return `<svg viewBox="0 0 ${n} 42" preserveAspectRatio="none" aria-hidden="true"><path d="M0,42 ${c.map((y,i)=>'L'+i+','+(40-38*y).toFixed(1)).join(' ')} L${n-1},42Z" fill="var(--fill)"/><polyline points="${c.map((y,i)=>i+','+(40-38*y).toFixed(1)).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`}
+function grid(){const g=$('gen').value,L=list();
+  if(g==='all'&&!$('tTx').checked){$('gsub').textContent='Pick a genre above to see every curve in it, grouped by channel. Click any curve to open it.';
+    $('grid').innerHTML='<div class="cards" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">'+genres.map(([gn,k])=>{const ex=D.find(v=>v.g===gn&&v.c[50]!=null&&v.gain>8)||D.find(v=>v.g===gn);return `<button class="card" data-g="${esc(gn)}">${spark(ex.c)}<span><b style="color:var(--ink)">${esc(gn)}</b> · ${k} videos</span></button>`}).join('')+'</div>';return}
+  $('gsub').textContent=`${L.length} videos, grouped by channel. Click any curve to open it above. Notice the spikes: these are the moments people rewind to.`;
+  const cs=[...new Set(L.map(i=>D[i].ch))];
+  $('grid').innerHTML=cs.map(ch=>`<div class="chan"><h3>${esc(ch)}</h3><div class="cards">${L.filter(i=>D[i].ch===ch).map(i=>{const v=D[i];return `<button class="card" data-i="${i}" title="${esc(v.t)}">${spark(v.c)}<span>${v.tx?'💬 ':''}${esc(v.t)}</span></button>`}).join('')}</div></div>`).join('');
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',+c.dataset.i===cur))}
+function pick(i){cur=i;if(!list().includes(i)){$('gen').value=D[i].g;fillChannels();$('ch').value=D[i].ch;fillVideos();grid()}$('vid').value=cur;show()}
+$('gen').onchange=()=>{fillChannels();fillVideos();grid();show()};
+$('tTx').onchange=()=>{fillChannels();fillVideos();grid();show()};
+$('ch').onchange=()=>{fillVideos();grid();show()};
+$('spk').onclick=e=>{const b=e.target.closest('button');if(b)said(+b.dataset.t)};
+$('vid').onchange=e=>{cur=+e.target.value;show()};
+$('prev').onclick=()=>{const L=list(),k=L.indexOf(cur);pick(L[(k-1+L.length)%L.length])};
+$('next').onclick=()=>{const L=list(),k=L.indexOf(cur);pick(L[(k+1)%L.length])};
+['tChap','tSp','tOpt','tEven'].forEach(id=>$(id).onchange=()=>{draw();drawModel()});
+$('grid').onclick=e=>{const b=e.target.closest('.card');if(!b)return;if(b.dataset.g){$('gen').value=b.dataset.g;fillChannels();fillVideos();grid();show();return}pick(+b.dataset.i);window.scrollTo({top:0,behavior:'smooth'})};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+fetch('index.json').then(r=>r.json()).then(d=>{D=d;const cnt={};D.forEach(v=>cnt[v.g]=(cnt[v.g]||0)+1);genres=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
+  $('h1').textContent=`Engagement curves for ${D.length.toLocaleString('en-US')} YouTube videos`;
+  $('gen').innerHTML=`<option value="all">All genres (${D.length.toLocaleString('en-US')})</option>`+genres.map(([g,k])=>`<option value="${esc(g)}">${esc(g)} (${k})</option>`).join('');
+  cur=Math.max(0,D.findIndex(v=>v.ch==='Real Engineering'&&v.t.includes('ISS')));
+  fillChannels();fillVideos();grid();show()}).catch(()=>{$('vt').textContent='Could not load the data file.';$('load')&&($('load').textContent='Could not load index.json.')});
+}
+</script>
+</body>
+</html>

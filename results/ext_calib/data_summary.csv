@@ -1,0 +1,58 @@
+item,n
+videos in videos_big.jsonl,3466
+no sponsor-category read,1577
+excluded (content < 3 min or build error),0
+any/content: placements,2430
+any/content: channels,124
+any/content: genres,13
+any/content: in 168-video set,153
+any/content: clamped lead (read in first minute),494
+any/content: clamped tail (read in last 30 s),524
+any/content: interior (not clamped),1412
+any/content: with chapters,1821
+any/content: chapter boundary exactly at choice,570
+any/content_nomask: placements,2430
+any/content_nomask: channels,124
+any/content_nomask: genres,13
+any/content_nomask: in 168-video set,153
+any/content_nomask: clamped lead (read in first minute),494
+any/content_nomask: clamped tail (read in last 30 s),524
+any/content_nomask: interior (not clamped),1412
+any/content_nomask: with chapters,1821
+any/content_nomask: chapter boundary exactly at choice,570
+any/raw: placements,2430
+any/raw: channels,124
+any/raw: genres,13
+any/raw: in 168-video set,153
+any/raw: clamped lead (read in first minute),496
+any/raw: clamped tail (read in last 30 s),119
+any/raw: interior (not clamped),1815
+any/raw: with chapters,1823
+any/raw: chapter boundary exactly at choice,517
+sponsor/content: placements,1889
+sponsor/content: channels,111
+sponsor/content: genres,13
+sponsor/content: in 168-video set,125
+sponsor/content: clamped lead (read in first minute),375
+sponsor/content: clamped tail (read in last 30 s),369
+sponsor/content: interior (not clamped),1145
+sponsor/content: with chapters,1403
+sponsor/content: chapter boundary exactly at choice,498
+sponsor/content_nomask: placements,1889
+sponsor/content_nomask: channels,111
+sponsor/content_nomask: genres,13
+sponsor/content_nomask: in 168-video set,125
+sponsor/content_nomask: clamped lead (read in first minute),375
+sponsor/content_nomask: clamped tail (read in last 30 s),369
+sponsor/content_nomask: interior (not clamped),1145
+sponsor/content_nomask: with chapters,1403
+sponsor/content_nomask: chapter boundary exactly at choice,498
+sponsor/raw: placements,1889
+sponsor/raw: channels,111
+sponsor/raw: genres,13
+sponsor/raw: in 168-video set,125
+sponsor/raw: clamped lead (read in first minute),367
+sponsor/raw: clamped tail (read in last 30 s),19
+sponsor/raw: interior (not clamped),1503
+sponsor/raw: with chapters,1405
+sponsor/raw: chapter boundary exactly at choice,447

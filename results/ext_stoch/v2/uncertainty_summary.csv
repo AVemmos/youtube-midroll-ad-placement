@@ -1,0 +1,177 @@
+set,metric,unit,mean,ci_lo,ci_hi,videos,channels,share_videos_positive
+U1,VSS (SAA - mean-param DP),"gain share, pct points",0.05126149054476977,0.02674153043399615,0.07776729174032795,1200,202,0.17833333333333334
+U1,VSS (SAA - mean-param DP),% of E[oracle],0.015513252775478914,0.007939423703237324,0.023212202284527365,1200,202,0.17833333333333334
+U1,SAA - nominal DP,"gain share, pct points",2.4303298101902815,2.2331560194134035,2.6227228118034174,1200,202,0.7983333333333333
+U1,SAA - nominal DP,% of E[oracle],0.6758232577328426,0.6147564674161075,0.7348339050583994,1200,202,0.7983333333333333
+U1,EVPI (oracle - SAA),"gain share, pct points",3.6891102511946756,3.548584855652395,3.8344567768433584,1200,202,1.0
+U1,EVPI (oracle - SAA),% of E[oracle],1.0267176850068738,0.9637232960292964,1.0929650367639079,1200,202,1.0
+U1,PoR (SAA - min-max regret),"gain share, pct points",1.9723212285580167,1.8549847755443059,2.080915989230926,1200,202,0.8758333333333334
+U1,PoR (SAA - min-max regret),% of E[oracle],0.5351459946988496,0.49874948155190496,0.5715159894267509,1200,202,0.8758333333333334
+U1,SAA - even spacing,"gain share, pct points",12.656563580409053,12.279333172350883,13.018844457312788,1200,202,1.0
+U1,SAA - even spacing,% of E[oracle],3.2723671868094124,3.1606714726429894,3.377093228504908,1200,202,1.0
+U1,gain share: Nominal DP,% of achievable gain,93.88055993861504,93.58989049835691,94.15920601698,1200,202,1.0
+U1,p95 regret: Nominal DP,"gain-share pct points, per-video p95 over draws",22.085069754375482,21.038803836643567,23.13111608508169,1200,202,1.0
+U1,max regret: Nominal DP,"gain-share pct points, per-video max over draws",36.20467605716017,34.55332964825033,37.938550206451396,1200,202,1.0
+U1,chapter share: Nominal DP,% of ads within 1 slot of a chapter start (videos with chapters),64.18430335097001,61.76982927736295,66.45275987066888,918,187,0.7325
+U1,identical to SAA plan: Nominal DP,% of videos,16.916666666666668,14.453159285349113,19.6478477344772,1200,202,0.16916666666666666
+U1,gain share: Mean-parameter DP,% of achievable gain,96.25962825826055,96.10557294102374,96.40563691879836,1200,202,1.0
+U1,p95 regret: Mean-parameter DP,"gain-share pct points, per-video p95 over draws",13.967951697723406,13.290751572823721,14.644996804737868,1200,202,1.0
+U1,max regret: Mean-parameter DP,"gain-share pct points, per-video max over draws",23.66949200650026,22.59939019260464,24.82672223790642,1200,202,1.0
+U1,chapter share: Mean-parameter DP,% of ads within 1 slot of a chapter start (videos with chapters),76.55812324929973,74.20462038347573,78.81306790320663,918,187,0.755
+U1,identical to SAA plan: Mean-parameter DP,% of videos,66.5,63.15320097244732,69.67406271548604,1200,202,0.665
+U1,gain share: SAA S=50,% of achievable gain,96.31088974880532,96.16554322315665,96.4514151443476,1200,202,1.0
+U1,p95 regret: SAA S=50,"gain-share pct points, per-video p95 over draws",13.117320923955136,12.541333402667052,13.654078483604545,1200,202,1.0
+U1,max regret: SAA S=50,"gain-share pct points, per-video max over draws",21.980484998995593,21.068112761470825,22.90632179246314,1200,202,1.0
+U1,chapter share: SAA S=50,% of ads within 1 slot of a chapter start (videos with chapters),75.68251374623924,73.32629261661846,77.98292226555006,918,187,0.7508333333333334
+U1,identical to SAA plan: SAA S=50,% of videos,100.0,100.0,100.0,1200,202,1.0
+U1,gain share: Min-max regret S=50,% of achievable gain,94.3385685202473,94.12125178077076,94.55618434379957,1200,202,1.0
+U1,p95 regret: Min-max regret S=50,"gain-share pct points, per-video p95 over draws",12.02927264370676,11.637625624677959,12.421840146336297,1200,202,1.0
+U1,max regret: Min-max regret S=50,"gain-share pct points, per-video max over draws",17.798692362676963,17.257564084845313,18.32626598528582,1200,202,1.0
+U1,chapter share: Min-max regret S=50,% of ads within 1 slot of a chapter start (videos with chapters),71.18282498184459,68.98225869419002,73.22517873447818,918,187,0.7525
+U1,identical to SAA plan: Min-max regret S=50,% of videos,9.25,7.356204710144928,11.27711913733419,1200,202,0.0925
+U1,gain share: Even spacing,% of achievable gain,83.65432616839627,83.3943636819502,83.92186262875617,1200,202,1.0
+U1,p95 regret: Even spacing,"gain-share pct points, per-video p95 over draws",28.331627475866977,27.869680239779463,28.787742820542814,1200,202,1.0
+U1,max regret: Even spacing,"gain-share pct points, per-video max over draws",38.989707130892945,38.233872832877154,39.71179317390363,1200,202,1.0
+U1,chapter share: Even spacing,% of ads within 1 slot of a chapter start (videos with chapters),26.659663865546218,24.880039919153287,28.2799378075694,918,187,0.5158333333333334
+U1,identical to SAA plan: Even spacing,% of videos,0.0,0.0,0.0,1200,202,0.0
+U1,noads share of oracle,% of E[oracle],73.27935615668763,72.4092525177453,74.14462006861142,1200,202,1.0
+U1,B&B nodes (exp),median / p95 / max,9.0,106.04999999999995,2223.0,1200,202,
+U1,"B&B time incl. DPs, s (exp)",median / p95 / max,0.01507002050493611,0.033065708963840736,0.14344958199944813,1200,202,
+U1,distinct per-scenario DP plans (of 50) (exp),median / p95 / max,24.0,36.0,43.0,1200,202,
+U1,B&B limit hit (exp),count / max certified gap %,0.0,,0.0,1200,202,
+U1,B&B nodes (regret),median / p95 / max,16.0,582.05,25132.0,1200,202,
+U1,"B&B time incl. DPs, s (regret)",median / p95 / max,0.015579250495648012,0.04117169730234308,0.97549195800093,1200,202,
+U1,distinct per-scenario DP plans (of 50) (regret),median / p95 / max,24.0,36.0,43.0,1200,202,
+U1,B&B limit hit (regret),count / max certified gap %,0.0,,0.0,1200,202,
+U2,VSS (SAA - mean-param DP),"gain share, pct points",0.05093826748050881,0.026372316547126736,0.07973690506586972,1200,202,0.1975
+U2,VSS (SAA - mean-param DP),% of E[oracle],0.015600665439310019,0.00804127637288501,0.024031194052020338,1200,202,0.1975
+U2,SAA - nominal DP,"gain share, pct points",2.3831682316027134,2.1865968009083834,2.58217101990821,1200,202,0.7791666666666667
+U2,SAA - nominal DP,% of E[oracle],0.6723961157391068,0.6108587875792878,0.7356231128803747,1200,202,0.7791666666666667
+U2,EVPI (oracle - SAA),"gain share, pct points",4.763675465987085,4.636882845408346,4.8908653833397375,1200,202,1.0
+U2,EVPI (oracle - SAA),% of E[oracle],1.3338715373564007,1.2668828361934947,1.4054869891947914,1200,202,1.0
+U2,PoR (SAA - min-max regret),"gain share, pct points",2.541280716918972,2.4175066354323906,2.6614585464461746,1200,202,0.935
+U2,PoR (SAA - min-max regret),% of E[oracle],0.6893792281413048,0.6498819762373448,0.7296128977120441,1200,202,0.935
+U2,SAA - even spacing,"gain share, pct points",13.332043958122336,12.947519665698708,13.708407775660804,1200,202,1.0
+U2,SAA - even spacing,% of E[oracle],3.4764680986958942,3.368933304155127,3.5809409650867403,1200,202,1.0
+U2,gain share: Nominal DP,% of achievable gain,92.85315630241021,92.58106908587412,93.11855610386921,1200,202,1.0
+U2,p95 regret: Nominal DP,"gain-share pct points, per-video p95 over draws",24.033079068366494,23.117770957086538,24.998538679022325,1200,202,1.0
+U2,max regret: Nominal DP,"gain-share pct points, per-video max over draws",42.27149960003164,40.86181081054,43.87126933586747,1200,202,1.0
+U2,chapter share: Nominal DP,% of ads within 1 slot of a chapter start (videos with chapters),64.18430335097001,61.76982927736295,66.45275987066888,918,187,0.7325
+U2,identical to SAA plan: Nominal DP,% of videos,17.083333333333332,14.634412461228937,19.91603232979815,1200,202,0.17083333333333334
+U2,gain share: Mean-parameter DP,% of achievable gain,95.1853862665324,95.04788795641554,95.31820383339058,1200,202,1.0
+U2,p95 regret: Mean-parameter DP,"gain-share pct points, per-video p95 over draws",17.294820131432235,16.747716992619782,17.859789139436778,1200,202,1.0
+U2,max regret: Mean-parameter DP,"gain-share pct points, per-video max over draws",32.7069572518331,31.742527956367653,33.69800871544461,1200,202,1.0
+U2,chapter share: Mean-parameter DP,% of ads within 1 slot of a chapter start (videos with chapters),73.97149600580973,71.68207701241154,76.25330110294851,918,187,0.745
+U2,identical to SAA plan: Mean-parameter DP,% of videos,63.333333333333336,60.289911494245345,66.37344651742792,1200,202,0.6333333333333333
+U2,gain share: SAA S=50,% of achievable gain,95.23632453401292,95.10913461666027,95.36311715459166,1200,202,1.0
+U2,p95 regret: SAA S=50,"gain-share pct points, per-video p95 over draws",16.28837750981429,15.836863417601904,16.73340344540068,1200,202,1.0
+U2,max regret: SAA S=50,"gain-share pct points, per-video max over draws",30.469891761881474,29.66716898412592,31.26377378252866,1200,202,1.0
+U2,chapter share: SAA S=50,% of ads within 1 slot of a chapter start (videos with chapters),73.62965556593008,71.35548918024699,75.76394691007269,918,187,0.7491666666666666
+U2,identical to SAA plan: SAA S=50,% of videos,100.0,100.0,100.0,1200,202,1.0
+U2,gain share: Min-max regret S=50,% of achievable gain,92.69504381709393,92.51454631461472,92.89356797780995,1200,202,1.0
+U2,p95 regret: Min-max regret S=50,"gain-share pct points, per-video p95 over draws",16.5483359047883,16.230114298052563,16.864621645542172,1200,202,1.0
+U2,max regret: Min-max regret S=50,"gain-share pct points, per-video max over draws",27.713254099536588,27.222751071226323,28.222710146321766,1200,202,1.0
+U2,chapter share: Min-max regret S=50,% of ads within 1 slot of a chapter start (videos with chapters),62.53255005705986,60.54307241014571,64.66394100936664,918,187,0.7475
+U2,identical to SAA plan: Min-max regret S=50,% of videos,5.166666666666667,3.708879441839444,6.707872957867583,1200,202,0.051666666666666666
+U2,gain share: Even spacing,% of achievable gain,81.9042805758906,81.6126595571822,82.19559900141054,1200,202,1.0
+U2,p95 regret: Even spacing,"gain-share pct points, per-video p95 over draws",31.7372047878288,31.29232649668692,32.18562323399598,1200,202,1.0
+U2,max regret: Even spacing,"gain-share pct points, per-video max over draws",42.68938183441736,42.016634519840814,43.35358881202903,1200,202,1.0
+U2,chapter share: Even spacing,% of ads within 1 slot of a chapter start (videos with chapters),26.659663865546218,24.880039919153287,28.2799378075694,918,187,0.5158333333333334
+U2,identical to SAA plan: Even spacing,% of videos,0.0,0.0,0.0,1200,202,0.0
+U2,noads share of oracle,% of E[oracle],72.90084044229692,72.01435990354986,73.76727557494436,1200,202,1.0
+U2,B&B nodes (exp),median / p95 / max,11.0,112.0,1272.0,1200,202,
+U2,"B&B time incl. DPs, s (exp)",median / p95 / max,0.015208375007205177,0.03429671635094564,0.08507170800294261,1200,202,
+U2,distinct per-scenario DP plans (of 50) (exp),median / p95 / max,28.0,39.0,46.0,1200,202,
+U2,B&B limit hit (exp),count / max certified gap %,0.0,,0.0,1200,202,
+U2,B&B nodes (regret),median / p95 / max,26.0,690.9499999999991,5842.0,1200,202,
+U2,"B&B time incl. DPs, s (regret)",median / p95 / max,0.0161879789957311,0.04930259229295188,0.2569590830098605,1200,202,
+U2,distinct per-scenario DP plans (of 50) (regret),median / p95 / max,28.0,39.0,46.0,1200,202,
+U2,B&B limit hit (regret),count / max certified gap %,0.0,,0.0,1200,202,
+U3,VSS (SAA - mean-param DP),"gain share, pct points",-0.01910337138001562,-0.04509094483951888,0.009536594731459711,1200,202,0.16333333333333333
+U3,VSS (SAA - mean-param DP),% of E[oracle],-0.004658802424550951,-0.011993061897888945,0.0034088531370958324,1200,202,0.16333333333333333
+U3,SAA - nominal DP,"gain share, pct points",2.2863605528590405,2.0920474286001918,2.4777509369127433,1200,202,0.7625
+U3,SAA - nominal DP,% of E[oracle],0.6464651915112514,0.5877477262805861,0.7088187189415117,1200,202,0.7625
+U3,EVPI (oracle - SAA),"gain share, pct points",4.891234643466358,4.759243244214627,5.014124922027948,1200,202,1.0
+U3,EVPI (oracle - SAA),% of E[oracle],1.3629000358233294,1.29425030229177,1.4345569842086532,1200,202,1.0
+U3,PoR (SAA - min-max regret),"gain share, pct points",2.7303363374781924,2.617159997015425,2.850765597835214,1200,202,0.9241666666666667
+U3,PoR (SAA - min-max regret),% of E[oracle],0.7472541216067632,0.7043947664026736,0.7933699350161817,1200,202,0.9241666666666667
+U3,SAA - even spacing,"gain share, pct points",13.231891225480537,12.848245479235288,13.622855597724755,1200,202,1.0
+U3,SAA - even spacing,% of E[oracle],3.448159077547992,3.34249509239819,3.551971871521053,1200,202,1.0
+U3,gain share: Nominal DP,% of achievable gain,92.8224048036746,92.5550250396153,93.07907709453838,1200,202,1.0
+U3,p95 regret: Nominal DP,"gain-share pct points, per-video p95 over draws",23.64651460481172,22.808889156107444,24.543547577799202,1200,202,1.0
+U3,max regret: Nominal DP,"gain-share pct points, per-video max over draws",46.89524669026314,45.5119736479122,48.33848704444085,1200,202,1.0
+U3,chapter share: Nominal DP,% of ads within 1 slot of a chapter start (videos with chapters),64.18430335097001,61.76982927736295,66.45275987066888,918,187,0.7325
+U3,identical to SAA plan: Nominal DP,% of videos,17.666666666666668,14.900486120896153,20.609676076232237,1200,202,0.17666666666666667
+U3,gain share: Mean-parameter DP,% of achievable gain,95.12786872791365,94.99965450728887,95.26235389701957,1200,202,1.0
+U3,p95 regret: Mean-parameter DP,"gain-share pct points, per-video p95 over draws",17.525667652706833,17.012605826574912,18.05770262371794,1200,202,1.0
+U3,max regret: Mean-parameter DP,"gain-share pct points, per-video max over draws",37.043981887401685,36.03576261441531,38.14863717544224,1200,202,1.0
+U3,chapter share: Mean-parameter DP,% of ads within 1 slot of a chapter start (videos with chapters),73.97149600580973,71.68207701241154,76.25330110294851,918,187,0.745
+U3,identical to SAA plan: Mean-parameter DP,% of videos,63.416666666666664,60.26298920377868,66.51587843046715,1200,202,0.6341666666666667
+U3,gain share: SAA S=50,% of achievable gain,95.10876535653365,94.98587507797205,95.24075675578538,1200,202,1.0
+U3,p95 regret: SAA S=50,"gain-share pct points, per-video p95 over draws",16.762784504433256,16.328425324914512,17.163938350762628,1200,202,1.0
+U3,max regret: SAA S=50,"gain-share pct points, per-video max over draws",34.827310456190574,34.02761484905753,35.69481800889559,1200,202,1.0
+U3,chapter share: SAA S=50,% of ads within 1 slot of a chapter start (videos with chapters),74.14280527025625,71.82846586084433,76.24880577740787,918,187,0.745
+U3,identical to SAA plan: SAA S=50,% of videos,100.0,100.0,100.0,1200,202,1.0
+U3,gain share: Min-max regret S=50,% of achievable gain,92.37842901905545,92.19895456712278,92.56891030641367,1200,202,1.0
+U3,p95 regret: Min-max regret S=50,"gain-share pct points, per-video p95 over draws",17.593158007529613,17.281776297309342,17.89678908566447,1200,202,1.0
+U3,max regret: Min-max regret S=50,"gain-share pct points, per-video max over draws",32.300364457943616,31.725448711496643,32.85903152238233,1200,202,1.0
+U3,chapter share: Min-max regret S=50,% of ads within 1 slot of a chapter start (videos with chapters),63.73651312376801,61.68077156348669,65.73501743489157,918,187,0.7466666666666667
+U3,identical to SAA plan: Min-max regret S=50,% of videos,5.916666666666667,4.41843365253078,7.604434257655651,1200,202,0.059166666666666666
+U3,gain share: Even spacing,% of achievable gain,81.8768741310531,81.58525122760847,82.17064697428872,1200,202,1.0
+U3,p95 regret: Even spacing,"gain-share pct points, per-video p95 over draws",31.926860060127826,31.503770716453623,32.35547400656213,1200,202,1.0
+U3,max regret: Even spacing,"gain-share pct points, per-video max over draws",45.752815313311146,45.10384341544372,46.45909226518918,1200,202,1.0
+U3,chapter share: Even spacing,% of ads within 1 slot of a chapter start (videos with chapters),26.659663865546218,24.880039919153287,28.2799378075694,918,187,0.5158333333333334
+U3,identical to SAA plan: Even spacing,% of videos,0.0,0.0,0.0,1200,202,0.0
+U3,noads share of oracle,% of E[oracle],72.91236403455981,72.03863018737373,73.78065656971425,1200,202,1.0
+U3,B&B nodes (exp),median / p95 / max,11.0,109.24999999999977,912.0,1200,202,
+U3,"B&B time incl. DPs, s (exp)",median / p95 / max,0.015362979509518482,0.03360879968604422,0.09587029200338293,1200,202,
+U3,distinct per-scenario DP plans (of 50) (exp),median / p95 / max,31.0,43.0,48.0,1200,202,
+U3,B&B limit hit (exp),count / max certified gap %,0.0,,0.0,1200,202,
+U3,B&B nodes (regret),median / p95 / max,21.0,459.2999999999997,4924.0,1200,202,
+U3,"B&B time incl. DPs, s (regret)",median / p95 / max,0.015928625005471986,0.04379835979416382,0.2660816660063574,1200,202,
+U3,distinct per-scenario DP plans (of 50) (regret),median / p95 / max,31.0,43.0,48.0,1200,202,
+U3,B&B limit hit (regret),count / max certified gap %,0.0,,0.0,1200,202,
+U4,VSS (SAA - mean-param DP),"gain share, pct points",-0.000183011405774397,-0.00039224335362704845,-3.1128135873394246e-05,1200,202,0.004166666666666667
+U4,VSS (SAA - mean-param DP),% of E[oracle],-5.9127881721596036e-05,-0.0001318827462207109,-6.561996058503132e-06,1200,202,0.004166666666666667
+U4,SAA - nominal DP,"gain share, pct points",1.5769664295662837,1.4431536486847965,1.722292055744052,1200,202,0.805
+U4,SAA - nominal DP,% of E[oracle],0.4453106289513757,0.40407024878597186,0.48739187974941783,1200,202,0.805
+U4,EVPI (oracle - SAA),"gain share, pct points",0.0075407590429565075,0.006571848841222243,0.008587542618739123,1200,202,0.5091666666666667
+U4,EVPI (oracle - SAA),% of E[oracle],0.0021294004061316466,0.0018423275295992713,0.0024400786129639826,1200,202,0.5091666666666667
+U4,PoR (SAA - min-max regret),"gain share, pct points",0.0033520853568783,0.002312587053083389,0.004623673963707449,1200,202,0.07833333333333334
+U4,PoR (SAA - min-max regret),% of E[oracle],0.0010081521231474848,0.0006887874449165081,0.0013803218961495531,1200,202,0.07833333333333334
+U4,SAA - even spacing,"gain share, pct points",10.904643881016435,10.602767340853381,11.179520007874924,1200,202,1.0
+U4,SAA - even spacing,% of E[oracle],2.8554337692801224,2.795475011264064,2.915410603225814,1200,202,1.0
+U4,gain share: Nominal DP,% of achievable gain,98.41549281139076,98.27023450845819,98.54889160366862,1200,202,1.0
+U4,p95 regret: Nominal DP,"gain-share pct points, per-video p95 over draws",1.7564536105079351,1.6169212874123349,1.91080477196316,1200,202,0.8483333333333334
+U4,max regret: Nominal DP,"gain-share pct points, per-video max over draws",1.8890443791610285,1.7439912643443938,2.0467525674342175,1200,202,0.865
+U4,chapter share: Nominal DP,% of ads within 1 slot of a chapter start (videos with chapters),64.18430335097001,61.76982927736295,66.45275987066888,918,187,0.7325
+U4,identical to SAA plan: Nominal DP,% of videos,19.25,16.37593014247653,22.136200753403234,1200,202,0.1925
+U4,gain share: Mean-parameter DP,% of achievable gain,99.99264225236283,99.99163097781098,99.99361220165237,1200,202,1.0
+U4,p95 regret: Mean-parameter DP,"gain-share pct points, per-video p95 over draws",0.04026545183993022,0.0353429262021336,0.04560998315440667,1200,202,0.36583333333333334
+U4,max regret: Mean-parameter DP,"gain-share pct points, per-video max over draws",0.10339438177866707,0.09127199848036112,0.11526101971857254,1200,202,0.5091666666666667
+U4,chapter share: Mean-parameter DP,% of ads within 1 slot of a chapter start (videos with chapters),56.60143687104471,54.25785306796019,58.97181347011018,918,187,0.7158333333333333
+U4,identical to SAA plan: Mean-parameter DP,% of videos,98.66666666666667,97.99829351649879,99.24812030075188,1200,202,0.9866666666666667
+U4,gain share: SAA S=50,% of achievable gain,99.99245924095706,99.99141245738127,99.99342815115878,1200,202,1.0
+U4,p95 regret: SAA S=50,"gain-share pct points, per-video p95 over draws",0.04046132203428875,0.0354657278080155,0.04577315339648994,1200,202,0.36583333333333334
+U4,max regret: SAA S=50,"gain-share pct points, per-video max over draws",0.10334111509001297,0.09098487786200907,0.11518370438703529,1200,202,0.5091666666666667
+U4,chapter share: SAA S=50,% of ads within 1 slot of a chapter start (videos with chapters),56.60662413113393,54.23303369624701,58.91418023087425,918,187,0.7166666666666667
+U4,identical to SAA plan: SAA S=50,% of videos,100.0,100.0,100.0,1200,202,1.0
+U4,gain share: Min-max regret S=50,% of achievable gain,99.98910715560017,99.98705986334714,99.99083608026157,1200,202,1.0
+U4,p95 regret: Min-max regret S=50,"gain-share pct points, per-video p95 over draws",0.04280768067435737,0.03726144163322683,0.04879375506523783,1200,202,0.36833333333333335
+U4,max regret: Min-max regret S=50,"gain-share pct points, per-video max over draws",0.10172075775610487,0.08979264515300946,0.11296916875699137,1200,202,0.5091666666666667
+U4,chapter share: Min-max regret S=50,% of ads within 1 slot of a chapter start (videos with chapters),57.51880381782342,55.059256824699816,59.8697855292934,918,187,0.72
+U4,identical to SAA plan: Min-max regret S=50,% of videos,91.91666666666667,90.36499600727967,93.42440905792951,1200,202,0.9191666666666667
+U4,gain share: Even spacing,% of achievable gain,89.0878153599406,88.81337915107713,89.38947187141214,1200,202,1.0
+U4,p95 regret: Even spacing,"gain-share pct points, per-video p95 over draws",11.588357870729105,11.27715889937161,11.87805257234233,1200,202,1.0
+U4,max regret: Even spacing,"gain-share pct points, per-video max over draws",12.059853583066756,11.742482704939091,12.363823045221451,1200,202,1.0
+U4,chapter share: Even spacing,% of ads within 1 slot of a chapter start (videos with chapters),26.659663865546218,24.880039919153287,28.2799378075694,918,187,0.5158333333333334
+U4,identical to SAA plan: Even spacing,% of videos,0.0,0.0,0.0,1200,202,0.0
+U4,noads share of oracle,% of E[oracle],72.4583993589728,71.55023178780485,73.34909382715313,1200,202,1.0
+U4,B&B nodes (exp),median / p95 / max,0.0,7.0,14.0,1200,202,
+U4,"B&B time incl. DPs, s (exp)",median / p95 / max,0.010244019991660025,0.018285936354368457,0.019805791016551666,1200,202,
+U4,distinct per-scenario DP plans (of 50) (exp),median / p95 / max,1.0,4.0,7.0,1200,202,
+U4,B&B limit hit (exp),count / max certified gap %,0.0,,0.0,1200,202,
+U4,B&B nodes (regret),median / p95 / max,0.0,7.0,18.0,1200,202,
+U4,"B&B time incl. DPs, s (regret)",median / p95 / max,0.01025527049205266,0.018267961849778656,0.019793583007412963,1200,202,
+U4,distinct per-scenario DP plans (of 50) (regret),median / p95 / max,1.0,4.0,7.0,1200,202,
+U4,B&B limit hit (regret),count / max certified gap %,0.0,,0.0,1200,202,

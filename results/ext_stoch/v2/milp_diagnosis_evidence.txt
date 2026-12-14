@@ -1,0 +1,13 @@
+round-1 exact_small.csv: 24 of 54 runs have status 1 with milp_s < 0.98*120
+stop times (s, rounded) -> count:
+milp_s
+14.0    6
+27.0    1
+46.0    1
+72.0    8
+86.0    7
+87.0    1
+round-1 scaling_flow.csv: 1 flow-MILP runs with status 1 and time < 0.98*60: scwlR0QHGOk T=200 6.8s
+sleep events 21:30-23:00 on 2026-12-12 (pmset): 16; Sleep entries: 21:46:27 (900s), 22:04:38 (136s), 22:13:22 (47s), 22:14:54 (14s), 22:18:30 (461s), 22:27:02 (399s), 22:34:33 (nans), 22:35:42 (126s)
+same-process test: two consecutive 10 s-limit solves (T=50, S=20) in one process took 10.02 s and 10.02 s
+clocks: python perf_counter = mach_absolute_time(); HiGHS (scipy _highspy/_core .so) imports std::chrono::steady_clock::now and system_clock::now
