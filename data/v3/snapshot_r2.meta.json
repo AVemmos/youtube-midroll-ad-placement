@@ -1,0 +1,7 @@
+{
+ "file": "data/v3/snapshot_r2.jsonl",
+ "n_videos": 7500,
+ "n_channels": 214,
+ "n_genres": 21,
+ "id_sha256": "788866f0665b33dd5b79739024b002374bf388fa26c0f22be385d1094e703729"
+}

@@ -15,6 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from model import ROOT
 
 SNAP = ROOT / "data" / "v3" / "snapshot_r2.jsonl"
+import snapshot_util; snapshot_util.ensure(SNAP)  # unpack the shipped .gz on first use
 META = ROOT / "data" / "v3" / "snapshot_r2.meta.json"
 OUT = ROOT / "results" / "ext_calib" / "v3"
 FIG = ROOT / "figs" / "ext_calib" / "v3"

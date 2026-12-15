@@ -1,0 +1,38 @@
+kind,reason_or_handle,count_or_error
+video_skip,no heatmap,296
+video_skip,members-only,29
+video_skip,age-restricted,4
+video_skip,other error,2
+channel_failed,AdamRagusea,ERROR: [youtube:tab] @AdamRagusea/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 4
+channel_failed,AdamSavagesTested,ERROR: [youtube:tab] @AdamSavagesTested/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPE
+channel_failed,AmpedUpOnMusic,ERROR: [youtube:tab] @AmpedUpOnMusic/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPErro
+channel_failed,Atun-Shei,ERROR: [youtube:tab] @Atun-Shei/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404
+channel_failed,Bloomberg,ERROR: [youtube:tab] @Bloomberg/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404
+channel_failed,BradMondoNYC,ERROR: [youtube:tab] @BradMondoNYC: This channel does not have a videos tab
+channel_failed,CleetusMcFarland,ERROR: [youtube:tab] @CleetusMcFarland: This channel does not have a videos tab
+channel_failed,CodysLab,ERROR: [youtube:tab] @CodysLab/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404:
+channel_failed,DannyGonzalez,ERROR: [youtube:tab] @DannyGonzalez/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError
+channel_failed,DavidBruceComposer,ERROR: [youtube:tab] @DavidBruceComposer/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTP
+channel_failed,DonutMedia,ERROR: [youtube:tab] @DonutMedia/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 40
+channel_failed,DrMike,ERROR: [youtube:tab] @DrMike/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: N
+channel_failed,ExplosionsFire,ERROR: [youtube:tab] @ExplosionsFire/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPErro
+channel_failed,FilHenley,ERROR: [youtube:tab] @FilHenley/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404
+channel_failed,JennIm,ERROR: [youtube:tab] @JennIm: This channel does not have a videos tab
+channel_failed,LudwigAhgren,ERROR: [youtube:tab] @LudwigAhgren/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 
+channel_failed,MediaCrit,ERROR: [youtube:tab] @MediaCrit/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404
+channel_failed,NoahPetersen,ERROR: [youtube:tab] @NoahPetersen: This channel does not have a videos tab
+channel_failed,RuhiCenet,ERROR: [youtube:tab] @RuhiCenet: This channel does not have a videos tab
+channel_failed,SamChuiTravel,ERROR: [youtube:tab] @SamChuiTravel/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError
+channel_failed,ScienceForSport,ERROR: [youtube:tab] @ScienceForSport/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPErr
+channel_failed,SomeMoreNews,ERROR: [youtube:tab] @SomeMoreNews/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 
+channel_failed,SongExploder,ERROR: [youtube:tab] @SongExploder: This channel does not have a videos tab
+channel_failed,Sseth,ERROR: [youtube:tab] @Sseth: This channel does not have a videos tab
+channel_failed,TifoFootball_,ERROR: [youtube:tab] @TifoFootball_/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError
+channel_failed,Wisecrack,ERROR: [youtube:tab] @Wisecrack/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404
+channel_failed,babishculinaryuniverse,ERROR: [youtube:tab] @babishculinaryuniverse/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <
+channel_failed,caseyneistat,ERROR: [youtube:tab] @caseyneistat/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 
+channel_failed,gusjohnson,ERROR: [youtube:tab] @gusjohnson/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 40
+channel_failed,maggiemaesfishtank,ERROR: [youtube:tab] @maggiemaesfishtank/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTP
+channel_failed,matarmstrong,ERROR: [youtube:tab] @matarmstrong: This channel does not have a videos tab
+channel_failed,natachaoceane,ERROR: [youtube:tab] @natachaoceane: Failed to resolve url (does the playlist exist?)
+channel_failed,safiyany,ERROR: [youtube:tab] @safiyany: This channel does not have a videos tab

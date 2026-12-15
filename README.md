@@ -41,14 +41,21 @@ Method write-ups are in `notes/`, and `EXPANSION.md` summarizes the extension wo
 ```
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python src/experiments.py bench      # original 168-video experiments
+
+python src/experiments.py bench          # original 168-video study, a few seconds
+python src/ext_scale_run.py all          # 7,500-video benchmark (headline numbers, Section 4), a few minutes
+python -W ignore src/ext_calib_v3.py quick   # real-data analysis (sponsor reads, placebos)
 ```
 
-`data/` holds the original 168-video dataset. The 11,890-video v3 snapshot is not included because of its size; `src/fetch_v3.py` rebuilds it from public sources: YouTube's "most replayed" heatmap and chapters (via yt-dlp) and SponsorBlock segments. No login or cookies are used. Computed results are in `results/` and figures in `figs/`.
+Commands for the flow/Lagrangian and stochastic results are in `notes/ext_flow.md` and `notes/ext_stoch.md`. Outputs go to `results/` and `figs/`; the committed versions are the ones the report cites, and every number in the report names its source CSV.
+
+**Data.** `data/` holds the original 168-video dataset, and `data/v3/snapshot_r2.jsonl.gz` the frozen 7,500-video snapshot (unpacked automatically on first use; scripts check its sha256). Both contain only public metadata: YouTube's "most replayed" heatmap and chapters (via yt-dlp) and SponsorBlock segments. `src/fetch_v3.py` shows how they were collected; no login or cookies are used.
 
 To rebuild the report, run `python report/final/build/build_final.py`; this needs Google Chrome to print the PDF.
 
 `explorer/index.html` is a small browser for the per-video data (chapters, sponsor segments, heatmap and the optimal plan).
+
+`notes/` and `EXPANSION.md` are the working notes. "Round 1" is our first version (168 videos), "round 2" the re-run on 7,500 videos.
 
 ## License
 

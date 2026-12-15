@@ -77,7 +77,7 @@ def dc(key, item):
 dc("sb_any", "videos with >=1 SponsorBlock segment (sponsor or selfpromo)")
 dc("n_reads", "sponsor reads"); dc("read_videos", "videos with >=1 sponsor read"); dc("read_channels", "channels with >=1 sponsor read")
 tr = len(list((ROOT / "data/v3/transcripts").glob("*.json"))) if (ROOT / "data/v3/transcripts").exists() else None
-put("transcripts_doc", 104, D, "EXPANSION.md section 1", "integrator count (not a round-2 CSV)")
+put("transcripts_doc", 104, D, "EXPANSION.md section 1", "counted from the transcript files (not a results CSV)")
 
 # ------------------------------------------------------------------ measured: creators
 RG = "results/ext_calib/v3/regimes.csv"

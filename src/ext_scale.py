@@ -12,6 +12,7 @@ from model import Params, build, evaluate, even_spacing, chapter_breaks, interes
 
 ROOT = model.ROOT
 SNAP = ROOT / "data" / "v3" / "snapshot_r2.jsonl"
+import snapshot_util; snapshot_util.ensure(SNAP)  # unpack the shipped .gz on first use
 SNAP_META = ROOT / "data" / "v3" / "snapshot_r2.meta.json"
 RES = ROOT / "results" / "ext_scale"
 FIG = ROOT / "figs" / "ext_scale"

@@ -1,7 +1,7 @@
 .DS_Store
 __pycache__/
 .venv/
-data/v3/
+data/v3/snapshot_r2.jsonl
+data/v3/transcripts/
 data/transcripts/
 data/videos_big.jsonl
-*.log.tmp

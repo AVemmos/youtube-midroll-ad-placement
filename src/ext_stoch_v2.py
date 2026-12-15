@@ -20,6 +20,7 @@ from model import Params, build, solve_dp, even_spacing, load_videos, ROOT
 
 OUT = ROOT / "results" / "ext_stoch" / "v2"
 SNAP = ROOT / "data" / "v3" / "snapshot_r2.jsonl"
+import snapshot_util; snapshot_util.ensure(SNAP)  # unpack the shipped .gz on first use
 SNAP_META = ROOT / "data" / "v3" / "snapshot_r2.meta.json"
 N_OOS, S_TR = 200, 50
 NPROC = int(os.environ.get("STOCH_NPROC", 4))

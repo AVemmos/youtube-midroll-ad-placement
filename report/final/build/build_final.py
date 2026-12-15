@@ -1,7 +1,7 @@
-"""Build report/final/report_final.html and report_final.pdf from the round-2 number registry.
+"""Build report/final/report_final.html and report_final.pdf from the number registry.
 
 Run from the repository root: python report/final/build/build_final.py
-Every number in the document comes from registry.R (read from round-2 CSVs).
+Every number in the document comes from registry.R (read from the results CSVs).
 """
 import base64, html, pathlib, re, shutil, subprocess, sys
 import registry as REG
@@ -308,7 +308,7 @@ channel's usual regime, against {v('modal_perm',1,100)}% when regimes are permut
 <p><b>Viewers skip sponsor reads</b> {MEA}. The established viewer fact is a <b>landing spike</b>: in the 30 s after a read, the replay level
 exceeds that of same-length placebo windows in the same video by {ci('spike',3,sign=True)} on the 0–1 replay scale ({R['spike_reads']['value']:,.0f} reads,
 {n('spike')}); matched placebos in videos without segments give {v('spike_noseg',3,sign=True)} (Figure 2). Inside the read the replay level is lower than in
-placebos by {ci('dip',3)} log points (baseline definition under review).</p>
+placebos by {ci('dip',3)} log points (this estimate depends on how the baseline is defined, so we do not rely on it).</p>
 <figure><img src="{img('fig2_avoidance.png')}" alt="Replay level around sponsor reads vs placebos"><figcaption><b>Figure 2.</b> Mean replay level around
 real sponsor reads and placebo windows, relative to each window's local baseline (log scale; reads with a two-sided baseline). Inside the
 read the x-axis is the share of the read's length. The landing-spike statistic in the text uses the 0–1 replay scale and 2,140 reads with
@@ -452,7 +452,7 @@ CIs are 95% channel-cluster bootstrap intervals unless stated.</p>
 
 <h2>A. Data collection, audit and selection</h2>
 <p>Snapshot: {i('n_videos')} videos, {i('n_channels')} channels, {i('n_genres')} genres; sha256 of the sorted, newline-joined video ids:
-<code style="font-size:7pt">{R['snap_sha']['value']}</code>. Every round-2 loader asserts this hash. {i('from_big')} videos come from an earlier
+<code style="font-size:7pt">{R['snap_sha']['value']}</code>. Every analysis script checks this hash before it runs. {i('from_big')} videos come from an earlier
 collection and {i('new_v3')} are new. Collection: yt-dlp over {i('handles')} hand-picked channel handles in 21 genres; per channel, the most recent
 8–60 min uploads in recency order, keeping those with a most-replayed heatmap, up to {i('per_channel_cap')}. Of {i('tried_v3')} newly tried videos,
 {v('skip_noheat')}% were skipped for lack of a heatmap, {v('skip_members')}% were members-only. Median views per video {v('views_p50',2)}M; median
@@ -540,7 +540,7 @@ Channel habit: {v('modal',1,100)}% of videos follow the channel's modal regime v
 segments and their 45 s landing zones); dip = log((mean level inside + 0.05)/(b + 0.05)); spike = mean level over [e, e + 30) minus b. Placebos use the
 same window rules: five random same-length windows per read in the same video, or one same-position window in a same-genre video with no segment.</p>
 <table><thead><tr><th>Sample</th><th>Outcome</th><th class="l">Placebo</th><th>Reads / videos / channels</th><th>Real − placebo</th></tr></thead><tbody>{''.join(pl_rows)}</tbody></table>
-<div class="tcap"><b>Table E1.</b> Placebo-controlled avoidance. The dip's baseline definition (it includes a post-read window that may still be elevated) is under review.
+<div class="tcap"><b>Table E1.</b> Placebo-controlled avoidance. The dip's baseline definition (it includes a post-read window that may still be elevated) is a limitation: we report the dip but do not rely on it.
 Source: <code>results/ext_calib/v3/placebo.csv</code>.</div>
 <table><thead><tr><th>Mechanism</th><th>Assumed</th><th>Creator choices {MOD}</th><th class="l">Verdict</th><th>Viewer avoidance</th><th class="l">Verdict</th></tr></thead><tbody>{''.join(ev_rows)}</tbody></table>
 <div class="tcap"><b>Table E2.</b> Mechanism evidence. Creator column: the report's objective fitted to {n('alpha_sym')} mid-video first reads (conditional logit with a channel
@@ -624,7 +624,7 @@ skip artefacts in the raw heatmaps move the simulated numbers.</li>
 </ul>
 
 <h2>K. Number registry</h2>
-<p>Every number in this report is generated from the registry below, which is read from the named round-2 CSV with the given row filter (no hand-typed numbers).
+<p>Every number in this report is generated from the registry below, which is read from the named results CSV with the given row filter (no hand-typed numbers).
 Values are shown to 4 significant figures.</p>
 <table class="reg"><colgroup><col style="width:11%"><col style="width:7%"><col style="width:6%"><col style="width:6%"><col style="width:5%"><col style="width:5%"><col style="width:8%"><col style="width:22%"><col style="width:30%"></colgroup><thead><tr><th>key</th><th>value</th><th>lo</th><th>hi</th><th>videos</th><th>channels</th><th class="l">label</th><th class="l">source</th><th class="l">row filter</th></tr></thead>
 <tbody>{''.join(reg_rows)}</tbody></table>

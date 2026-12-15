@@ -1,12 +1,14 @@
-# EXPANSION: what the enlarged study shows (state after round 2, 2026-12-13)
+# EXPANSION: what the enlarged study shows (2026-12-13)
+
+The project ran in two passes. **Round 1** is our first version (168 videos, 14 channels). **Round 2** re-ran every analysis on the 7,500-video snapshot and re-checked the round-1 claims. The notes in `notes/` use the same terms; a "track" is one line of work (scale benchmark, real-data calibration, stochastic planning, flow formulation).
 
 This file is organised by kind of evidence, not by track. Each number gives its source CSV, the sample
 (N videos / N channels) and a label:
 **[measured]** means computed from real data with no viewer-model assumption.
 **[simulated]** means it comes from `src/model.py` under assumed viewer parameters and is not a measurement of YouTube.
 Unless a section says otherwise, brackets are 95% channel-cluster bootstrap CIs (channels resampled, B = 1000).
-Every number here was checked by an independent verifier rerun in round 2. The integrator also re-read the key CSVs
-with a script, and the transcript count in section 1 comes from that script. Track notes with full detail:
+Every number here was re-checked by an independent rerun in round 2, and the key CSVs were re-read with a script;
+the transcript count in section 1 comes from that script. Track notes with full detail:
 `notes/ext_scale.md`, `notes/ext_calib.md`, `notes/ext_stoch.md`, `notes/ext_flow.md`, `notes/data_v3.md`.
 
 ---
@@ -31,9 +33,9 @@ Sponsor segments come from SponsorBlock and chapters from the video metadata.
 * The results therefore describe popular, recent, mid-length videos from large channels.
 
 **Transcripts, actual coverage.** 104 of the 7,500 snapshot videos (1.4%) have a transcript file in
-`data/v3/transcripts/`. This was counted by the integrator. The audit's "6.1% with a transcript field" (458 videos) counts
+`data/v3/transcripts/`. This was counted with a script. The audit's "6.1% with a transcript field" (458 videos) counts
 408 records whose field only says `deferred`. That is far below the 1,000 needed before a transcript (topic-boundary) track
-can start. No round-2 result depends on transcripts.
+can start. No round-2 result depends on transcripts, and transcripts are not redistributed in this repository.
 
 ---
 
