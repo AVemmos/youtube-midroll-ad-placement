@@ -43,8 +43,8 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 python src/experiments.py bench          # original 168-video study, a few seconds
-python src/ext_scale_run.py all          # 7,500-video benchmark (headline numbers, Section 4), a few minutes
-python -W ignore src/ext_calib_v3.py quick   # real-data analysis (sponsor reads, placebos)
+python src/ext_scale_run.py all          # 7,500-video benchmark (headline numbers), about 7 min
+python -W ignore src/ext_calib_v3.py quick   # real-data analysis (sponsor reads, placebos), 30-45 min
 ```
 
 Commands for the flow/Lagrangian and stochastic results are in `notes/ext_flow.md` and `notes/ext_stoch.md`. Outputs go to `results/` and `figs/`; the committed versions are the ones the report cites, and every number in the report names its source CSV.
